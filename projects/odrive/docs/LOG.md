@@ -5,6 +5,21 @@ Newest first. Every working session appends here: attempts, dead ends, tool quir
 decisions reversed. Keep entries short; link files/commits/run IDs.
 
 
+## 2026-09-16 — Correct footprint status after consolidation review
+
+Split the grouped geometry-specification row in
+[power status](v4-power-implementation.md#specifications-and-tool-boundaries).
+Saved PCB inspection confirms 15 PG-TSON-8-3 footprints in mono and 12 in
+modular, three Kelvin-shunt footprints in modular and none in mono, and no
+LTO100 footprint in either PCB. The previous blanket uninstalled wording was
+incorrect; CAD incorporation and physical qualification are now distinguished
+per specification and variant. No CAD, firmware, specification or tool changed.
+
+Started from clean `c5561ea`; preserved it in the verified local Git bundle
+`/tmp/odrive-review-fix-c5561ea.bundle`. Host process inspection found no process
+rooted in the worktree and no KiCad editor. Documentation link/hash and whitespace
+checks were repeated; hardware validation was not rerun.
+
 ## 2026-09-16 — Documentation consolidation, implementation frozen
 
 Baseline: clean `feat/odrive-modular` at `dbed43c3009402fa26e85525a2922b453cf58788`.
