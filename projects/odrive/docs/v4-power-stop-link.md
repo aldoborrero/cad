@@ -1,5 +1,9 @@
 # Modular power PCB — stop and controller-link inputs
 
+> Circuit record with checkpoint-specific measurements. For aggregate saved-board
+> state and open work use [implementation status](v4-power-implementation.md).
+> A schematic/logic result does not establish physical shutdown or timing.
+
 Status: 30 additional components implemented and placed, not routed. The complete
 protection chain remains unfinished. See [PCB status](v4-power-implementation.md).
 
@@ -41,8 +45,12 @@ STOP_PRESENCE_OK    = STOP_OK AND PRESENCE_OK                  (U623)
 LINK_OK             = STOP_PRESENCE_OK AND CTRL_ALIVE_OK       (U624)
 WAKE_CONDITIONS_OK   = LINK_OK AND WAKE_FAULTS_OK               (U625)
 WAKE_WITH_WD        = WAKE_CONDITIONS_OK AND WD_WAKE_OK        (U644)
-WAKE_READY          = RAILS_OK AND WAKE_WITH_WD                (U616)
+WAKE_READY          = POWER_INTERFACE_OK AND WAKE_WITH_WD       (U616)
 ```
+
+The original stop/link increment used RAILS_OK at U616. The
+[controller-supply increment](v4-power-control-supply.md) replaced it with
+POWER_INTERFACE_OK; the equation above reflects the saved circuit.
 
 Loss of any input disables the driver through U613 and clears stored arm through
 U615. Returning healthy levels does not re-arm a held request. There is no
@@ -73,7 +81,8 @@ claimed.
 
 ## Verification
 
-The saved-netlist Boolean checker now passes 39,680 sequence observations across
+At the earlier stop/link validation checkpoint, the Boolean checker passed
+39,680 sequence observations across
 all PWM patterns and all four initial arm/acknowledgement states. It tests each stop/link input
 independently, checks driver disable and loss of arm, and changes PWM commands
 while a recovered held request must remain masked. Twenty-eight deliberately

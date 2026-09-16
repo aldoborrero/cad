@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — logic ground reference and returns
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 The logic section now shares an In1.Cu GND reference with the local 12 V and
 5 V supplies. Added 97 short trace segments and 87 through-vias, retaining all
 2244 preceding tracks/vias exactly. Missing connections fall from 493 to 395.

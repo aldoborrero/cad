@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — independent overvoltage detection
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 > A [reference-compensated firmware conversion component](v4-mono-56v-bus-measurement.md)
 > now exists with host tests. The fixed-reference screen below remains historical;
 > the expanded calibrated screen still rejects 58 V coordination. ADC acquisition,

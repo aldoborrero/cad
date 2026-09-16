@@ -159,33 +159,12 @@ each row. The [connector implementation](v4-power-connector.md) records the
 manufacturer land pattern, board orientation, support holes and remaining
 electrical/mechanical qualification. This is a prototype selection.
 
-| Odd / even | Odd signal | Even signal |
-|---|---|---|
-| 1 / 2 | PWM_AH | signal return |
-| 3 / 4 | PWM_AL | signal return |
-| 5 / 6 | PWM_BH | signal return |
-| 7 / 8 | PWM_BL | signal return |
-| 9 / 10 | PWM_CH | signal return |
-| 11 / 12 | PWM_CL | signal return |
-| 13 / 14 | SCLK | signal return |
-| 15 / 16 | MOSI | MISO |
-| 17 / 18 | DRV_CS_N | signal return |
-| 19 / 20 | ARM_REQ | ARM_FB |
-| 21 / 22 | CTRL_ALIVE | FAULT_N |
-| 23 / 24 | WD_KICK | P_ALIVE |
-| 25 / 26 | BRAKE_REQ | BRK_OK |
-| 27 / 28 | FAULT_ACK | signal return |
-| 29 / 30 | I_A | quiet signal return |
-| 31 / 32 | I_B | quiet signal return |
-| 33 / 34 | I_C | quiet signal return |
-| 35 / 36 | I_MID | quiet signal return |
-| 37 / 38 | VBUS_A | quiet signal return |
-| 39 / 40 | TEMP_PWR | TEMP_BRK |
-| 41 / 42 | +5V_C | supply return |
-| 43 / 44 | +5V_C | supply return |
-| 45 / 46 | PRESENCE_OUT | PRESENCE_RETURN |
-| 47 / 48 | DRV_WAKE_REQ | signal return |
-| 49 / 50 | reserved — NC | signal return |
+The authoritative intended contact-to-net map is the `J601` component's
+`nets` object in [v4-power-circuits.json](../spec/v4-power-circuits.json).
+Use it with the signal behavior in section 2 and the CAD aliases below; do not
+maintain a second manual 50-contact table. The saved connector schematic/PCB
+are implementation evidence, and the checkpoint's `connector_geometry_check`
+records the earlier measured orientation and land geometry.
 
 All returns share the defined signal reference; “quiet” describes placement and
 current routing, not galvanic isolation. No DC bus, motor phase, gate or raw
@@ -226,7 +205,9 @@ from 12 V. Adding 0.20 A fan, 0.05 A local analog/protection and 0.02 A brake
 drive allowances gives 0.515 A; 25% reserve gives 0.643 A. VM is separate.
 Thus LM5164's 1 A class is worth evaluating; current limit/ripple, hot loss,
 startup and load-step stability remain separate gates. Recompute for the real
-encoder, fan, gate count and controller. See the
+encoder, fan, gate count and controller. This study uses a 200 mA fan allowance;
+the implemented draft records 150 mA. Neither is a measured or approved load.
+Reconciliation is tracked in [open decisions](v4-power-implementation.md#open-decisions-and-unresolved-technical-conflicts). See the
 [LM5164 manufacturer data](https://www.ti.com/lit/ds/symlink/lm5164.pdf).
 
 Release requires actual receivers/protection parts, maximum injection currents,

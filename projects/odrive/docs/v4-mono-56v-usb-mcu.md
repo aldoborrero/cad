@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — local MCU USB fanout and stackup review
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 R122 and R123 now sit beside the STM32, with their MCU-side pads connected
 to PA11/PA12. The two short paths have equal centerline length and no new
 vias. The long connections from these parts to U33 remain open. Both resistor
@@ -28,7 +32,7 @@ it does not establish impedance, complete-pair skew or physical USB compliance.
 ## Fabrication stackup is not defined
 
 The actual saved board has four copper layers and 1.6 mm board thickness,
-but `m_HasStackup` is false. The historical layer-allocation table in HANDOFF
+but `m_HasStackup` is false. The [historical layer-allocation table](routing-strategy.md#historical-layer-allocation)
 is not a fabrication dielectric/copper stackup and does not describe the
 current seven GND zones. No copper-weight selection is inferred from it.
 

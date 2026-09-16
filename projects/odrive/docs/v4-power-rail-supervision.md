@@ -1,5 +1,9 @@
 # Modular power PCB — rail supervision
 
+> Circuit record with checkpoint-specific measurements. For aggregate saved-board
+> state and open work use [implementation status](v4-power-implementation.md).
+> A schematic/logic result does not establish physical shutdown or timing.
+
 Status: schematic implemented and 17 additional components placed; new wiring
 is not routed. See the [PCB checkpoint](v4-power-implementation.md).
 

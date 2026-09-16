@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — conditional brake OC and mounting direction
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 > Later checkpoint: [specific land and geometric placement preflight](v4-mono-56v-brake-mount.md)
 > are prepared. No resistor or mounting has been adopted in the controller.
 

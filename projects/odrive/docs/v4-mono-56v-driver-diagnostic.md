@@ -1,5 +1,9 @@
 # Integrated DRV8353 diagnostic image, with COAST retained
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 ## Implemented behavior
 
 The optional driver diagnostic now links reset/startup, ADC1/DMA bus supervision,

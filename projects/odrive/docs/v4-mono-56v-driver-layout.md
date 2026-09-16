@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — driver placement checkpoint
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 This placement checkpoint is superseded by
 [initial driver routing](v4-mono-56v-driver-routing.md), which also moves four
 buck parts and records the current counts.

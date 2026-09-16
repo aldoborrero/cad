@@ -5,6 +5,75 @@ Newest first. Every working session appends here: attempts, dead ends, tool quir
 decisions reversed. Keep entries short; link files/commits/run IDs.
 
 
+## 2026-09-16 — Documentation consolidation, implementation frozen
+
+Baseline: clean `feat/odrive-modular` at `dbed43c3009402fa26e85525a2922b453cf58788`.
+The queried open PR #10 head matched; local `main` was an ancestor. No later
+local work was present to overwrite. Host process inspection found no KiCad
+editor or process rooted in this worktree; other Codex sessions existed at the
+repository root, so this is a bounded concurrency check, not an exclusive lock.
+The September 9 KiCad lock files were preserved. Worktree contents remained
+stable during inventory. ESPmmWave and marble-run were not edited.
+
+Before modifications, created and verified a complete-history bundle at
+`/tmp/odrive-consolidation-20260916T094529Z/initial.bundle`, with initial Git
+status and tracked-file SHA-256 manifest. A second manifest covers 1,568 ignored
+files, including local evidence and editor history. This local backup is not a
+build input and may not survive temporary-directory cleanup. The original tree
+also remains recoverable through the branch's Git history. Restore into a separate
+checkout if needed; do not reset an active worktree. No ignored file was removed.
+
+Inventory covered the project README, every document in this directory, all
+eight `spec/*.json` files, the validation/analysis tools and legacy workflow,
+F405 firmware build instructions and source inventory, all four CAD variants,
+and the shared Konnect/Backplane docs and relevant Nix package/check definitions.
+The project [source map](../README.md) now distinguishes intent, implementation
+and validation. Classification and dispositions:
+
+| Class | Finding / sources | Consolidation or retention |
+|---|---|---|
+| a — exact duplicate | `kicad/odrive-v3.5/README.md` and `kicad/odrive-v4/README.md` were identical untouched template manuals | Removed both; actual variant roles and directories are in the project README. v3.5 has a blank PCB scaffold, not a reconstructed PCB. No CAD variant removed. |
+| b — partial overlap | README, old `HANDOFF.md`, former `v4-modular-56v-handoff.md`, architecture and component study repeated scope/partition/candidates | Rewrote README as a map and HANDOFF as the sole resume procedure; removed the modular handoff after assigning its useful content to architecture, components and mono recovery. No second archive copy. |
+| c — superseded version | Old handoff called mono active/204 opens; modular handoff claimed no power project; study required an architecture-only first milestone | Current power status follows actual sources and recorded evidence. Historical targets, pre-rebase `cef2226`, old branch/workspace paths and copy-ready prompts no longer direct work. Current phase remains documentation only. |
+| b — partial overlap | `bom-availability.md` and `bom-variants.md` described the same old dual-axis sourcing exercise | Merged unique availability observations into English `bom-variants.md`, then removed `bom-availability.md`. Retained prices/estimates as dated history; withdrew unsupported current-availability/substitution approval language. |
+| e — unresolved historical conflict | Old availability prose says 26 FETs; variant BOM says 28 while its ref ranges name 26; assembly freshness not demonstrated by retained source metadata in those notes | Preserved observations with explicit caveats in the merged historical BOM. Do not use it as the modular BOM or a current assembly quote. |
+| b — partial overlap | Manual modular procurement table repeated JSON MPN/stock/price rows; ICD repeated the structured J601 contact map | Replaced both manual tables with direct links to their JSON sources; retained interpretation, signal behavior, timing budgets and geometry evidence. JSON contracts are unchanged. |
+| b — partial overlap | `v4-mono-56v-implementation.md` repeated detailed checkpoint reports and firmware summaries | Replaced repeated milestone prose with a grouped evidence index; retained initial pin-repair provenance, stopped-variant status and release gaps. Detailed reports and LOG retain measurements. |
+| c + d — superseded plan, useful evidence | Old executable `routing-strategy.md` contradicted measured freerouting failures; old handoff held useful traps and experiment results | Replaced the plan with measured historical routing lessons/experiments and layer-allocation provenance from the handoff. Earlier commands/plans remain in Git, not a current routing procedure. |
+| d — useful historical evidence | `v3.5-weaknesses.md`, `v4-design.md`, `firmware-port.md`, all detailed `v4-mono-56v-*.md` reports | Kept in place and explicitly scoped to their variants/checkpoints. The firmware calibration-to-timing handoff is an ownership contract, not a session handoff. |
+| b + d — overlap with distinct evidence | `v4-power-*.md` reports repeated evolving totals and local circuit details | Aggregate state lives in power implementation status; individual reports retain scoped circuit rationale and incremental measurements. No reset of chronological LOG figures to present counts. |
+| e → resolved from files | Stop/link report's U616 equation used RAILS_OK, while controller-supply report used POWER_INTERFACE_OK | Contract U616 pin 1 and saved XML (hash matching native checkpoint) both use POWER_INTERFACE_OK; corrected the equation and retained the reason for the change. |
+| b — shared-tool overlap | Handoffs/power status duplicated package patch, launch and validation guidance now maintained in repository `docs/` | Current instructions link shared Konnect/Backplane docs; project-specific corruption/recovery provenance remains in power status and historical log. Nix and shared docs unchanged. |
+| c + d — legacy tools | `workflow/e2e.js` has old workspace defaults and mutating phases; `cell_eval.py` expects absent `tools/cellnet.json` | Preserved and excluded from resume instructions. Historical inputs and routing evaluators are not declared modular validation tools. |
+| b — apparent code overlap | Native/parity wrapper; watchdog/arm models; mono enable/brake models; firmware checker/image builder | Identified imports, consumers and differing scopes in power status. No interchangeable duplicate script confirmed; any refactor is a separate task. |
+| e — open technical decisions | Interface length/receiver thresholds, 150 vs 200 mA fan allocation, 4 vs 8 W shunt descriptions, rail guarantees/recovery, DNP text vs flags, application and protection bounds | Sources and closure evidence are listed once in [open decisions](v4-power-implementation.md#open-decisions-and-unresolved-technical-conflicts); no new component or architecture approval. |
+| d + e — evidence and reproducibility | Checkpoint's 24 source hashes match; native XML hash and recorded models match local evidence; geometry subrecords use earlier board hashes; modular contract consumer is scratch-only | Distinguish recorded passes from fresh tests and incomplete tooling portability. No model, CAD or physical validation rerun for this documentation change. |
+
+The audit found no reason to merge or remove the distinct hardware variants.
+No new archive directory was created. Firmware behavior, CAD, JSON, validation
+scripts and Nix packages remain frozen. The next implementation gate is defined
+in [power status](v4-power-implementation.md#outstanding-work); it was not executed.
+
+Verification for this documentation change: 528 local Markdown links/anchors
+resolve; `git diff --check` and `shellcheck bin/cad` pass. `nix fmt --
+--fail-on-change` over the 65 remaining changed Markdown files succeeds, with
+zero formatter inputs because the repository config has no Markdown formatter.
+All 287 tracked non-Markdown files and all 1,568 inventoried ignored files retain
+their initial hashes; all 24 checkpoint source hashes match. The saved XML hash
+also matches the native checkpoint. The complete diff was reviewed, including
+exact scope-only comparison for 42 retained mono reports. No CAD exports,
+ERC/DRC, firmware builds, simulation or physical validation were rerun.
+Local manifests, full diff and `documentation-verification.json` are beside the
+initial bundle. Checks establish document consistency and source preservation,
+not additional hardware acceptance.
+
+Commit preparation: the reviewed documentation was staged, but commit creation
+failed because the configured SSH/FIDO signing key was unavailable. Signing
+configuration was preserved; no unsigned commit, push or merge was performed
+at that point. The user subsequently authorized committing this consolidation
+with the per-command `--no-gpg-sign` option, keeping Git's signing configuration
+unchanged. This authorization does not include a push or merge.
+
 ## 2026-09-15 — Commit the independent tool packages
 
 - User authorized proceeding with the prepared commits after the signing-key
@@ -469,7 +538,7 @@ decisions reversed. Keep entries short; link files/commits/run IDs.
   this documentation task did not rerun DRC or change CAD.
 - Explicitly recorded the dirty-worktree transfer risk, patched Konnect workflow,
   missing requirements and the distinction between proposed parts and a validated
-  BOM. See [modular handoff](v4-modular-56v-handoff.md).
+  BOM. See [architecture study](v4-modular-56v-study.md).
 
 ## 2026-09-08 — MCU USB fanout and stackup review
 

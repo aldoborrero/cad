@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — brake overcurrent interlock
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 > The subsequent [brake-to-motor link](v4-mono-56v-enable-interlock.md) makes
 > `BRK_OK` global, inhibits motor permission through U59/U57, and provides PC7
 > readback through R213. The OR-AND memory below is unchanged. Counts in this

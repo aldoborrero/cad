@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — local arm logic and bus-measurement routing
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 For the latest board state, see the subsequent
 [interlock distribution checkpoint](v4-mono-56v-interlock-distribution.md).
 The measurements below describe the preserved arm/divider checkpoint.

@@ -1,5 +1,10 @@
 # ODrive mono 56 V firmware components
 
+> Scope: preserved STM32F405 mono components and diagnostics. This is not a
+> modular STM32G474 port. [Project status](../../docs/v4-power-implementation.md)
+> and [the current handoff](../../docs/HANDOFF.md) define the active phase;
+> reported firmware test results below were not rerun during consolidation.
+
 This directory contains the beginning of the mono firmware implementation.
 It is **not an implemented ODrive motor-control board port**. A standalone
 [diagnostic image](../../docs/v4-mono-56v-diagnostic-image.md) now links startup,
@@ -101,10 +106,10 @@ python3 projects/odrive/tools/check_mono_firmware.py \
 ```
 
 Use `--cmake /path/to/cmake` if it is not on PATH. No sources or toolchains are
-fetched automatically. In this NixOS workspace the verified Clang is
-`/nix/store/rm8isfm4fd14is3fv3h4m459rbiy91bx-clang-21.1.8/bin/clang`.
-The verified GCC binary is
-`/nix/store/iv3vf37ki8n3g2kchylx2zy8wag499k6-arm-none-eabi-gcc-wrapper-15.3.0/bin/arm-none-eabi-gcc`.
+fetched automatically. Resolve explicit toolchain paths in the current
+environment; historical Nix store paths are not portable instructions. Preserve compiler versions with each
+new validation result. The recorded checkpoint used GNU ARM GCC 15.3 and Clang
+21.1.8; its exact commands and hashes remain in local evidence.
 The tool runs all 52 host tests, including 15 current diagnostic scenarios,
 14 timing diagnostic scenarios and nine driver diagnostic scenarios.
 Component suites cover conversion, supervision, SPI, wake, current zero and

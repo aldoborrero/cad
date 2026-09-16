@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — logic-supply recovery
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 The subsequent [part-selection checkpoint](v4-mono-56v-logic-parts.md) supersedes
 the generic inductors/U21, R118/R215 values and PCB counts below. This document
 records the preceding recovery and the feedback-to-ground repair.

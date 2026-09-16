@@ -1,5 +1,9 @@
 # Mono 56 V continuous PWM cycle ownership
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 ## Implemented scope
 
 `firmware/mono56/include/pwm_cycle.hpp` and `src/pwm_cycle.cpp` own a continuously

@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — brake load and cooling screen
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 > Expanded checkpoint: [conditional OC and mounting direction](v4-mono-56v-brake-oc.md)
 > adds tolerances, a provisional 4.7 Ω external-load case and a cooled TO-247
 > default-resistor proposal. The nominal calculations below remain historical

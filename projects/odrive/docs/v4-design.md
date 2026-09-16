@@ -1,7 +1,10 @@
 # ODrive v4 — Electrical Design Document
 
+> Historical scope: earlier dual-axis v4 design intent. This is not the modular specification
+> or proof of implementation. See the [project map](../README.md) for current sources.
+
 **Status:** historical dual-axis proposal; electrical qualification incomplete.
-For the active mono 56 V design, use the
+For the stopped mono 56 V recovery, use the
 [implementation and acceptance record](v4-mono-56v-implementation.md).
 Its [enable interlock](v4-mono-56v-enable-interlock.md) supersedes the direct
 PB12/OV enable equation and changes PC6 to feedback. The dedicated driver supply,

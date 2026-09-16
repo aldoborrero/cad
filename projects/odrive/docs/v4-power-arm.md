@@ -1,5 +1,9 @@
 # Modular power PCB — arm memory and PWM masking
 
+> Circuit record with checkpoint-specific measurements. For aggregate saved-board
+> state and open work use [implementation status](v4-power-implementation.md).
+> A schematic/logic result does not establish physical shutdown or timing.
+
 Status: implemented schematic and placed components, 2026-09-09. The new logic
 is not routed and the complete protection chain remains unfinished. Read with
 [PCB implementation status](v4-power-implementation.md).

@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — local driver power connections
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 For the latest board counts and placement, see the subsequent
 [interlock placement and brake-signal checkpoint](v4-mono-56v-interlock-layout.md).
 The measurements below describe the preserved driver-power checkpoint.

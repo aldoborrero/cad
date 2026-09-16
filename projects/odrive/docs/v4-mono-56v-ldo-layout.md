@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — local 3.3 V regulator layout
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 U22's digital 3.3 V regulator and U23's analog 3.3 V regulator now have their
 local input, enable, output-capacitor and return connections. The 5 V source
 feeds, connections to their consumers and continuous reference planes remain

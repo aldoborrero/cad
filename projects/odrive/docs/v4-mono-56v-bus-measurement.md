@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — reference-compensated bus measurement
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 > A [two-rank ADC1 acquisition component](v4-mono-56v-adc-acquisition.md) now
 > feeds this conversion and compiles for ARM. The original integration discussion
 > below describes the earlier conversion-only step. The board scheduler, remaining

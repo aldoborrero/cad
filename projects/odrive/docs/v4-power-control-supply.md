@@ -1,5 +1,9 @@
 # Modular power PCB — protected controller supply
 
+> Circuit record with checkpoint-specific measurements. For aggregate saved-board
+> state and open work use [implementation status](v4-power-implementation.md).
+> A schematic/logic result does not establish physical shutdown or timing.
+
 Status: implemented engineering draft, 2026-09-09; electrical and physical
 qualification remain incomplete. The `control-supply.kicad_sch` sheet adds
 21 components and supplies J601 contacts 41/43 through a distinct P5V_C net.

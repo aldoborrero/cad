@@ -1,12 +1,14 @@
 # Modular power PCB — implementation checkpoint
 
-Status: **incomplete engineering draft**, 2026-09-09. The user subsequently
-requested PCB implementation, superseding the architecture-only milestone.
-The active task remains completion of the modular power PCB.
+Status: **incomplete engineering draft**. Sources and recorded checks are from
+2026-09-09; documentation reconciled against `dbed43c` on 2026-09-16. This is
+the primary implementation/evidence/open-work index. Implementation is paused
+for the current documentation-only phase; [HANDOFF](HANDOFF.md) owns session
+instructions. No custom control-board project or G474 firmware port exists.
 
 Project: [`odrive-v4-power.kicad_pro`](../kicad/odrive-v4-power/odrive-v4-power.kicad_pro).
-Worktree `.worktrees/odrive-modular`, branch `feat/odrive-modular`, base `cef2226`.
-The mono project and firmware remain unchanged.
+The [architecture study](v4-modular-56v-study.md) owns intent and application
+requirements; the [ICD](v4-modular-56v-interface.md) owns interface behavior.
 
 ## Implemented sources
 
@@ -22,7 +24,7 @@ fabricator-selected dielectric/copper stackup, cooling solution or current ratin
 | Acquisition | Three in-phase CSS4J-4026R-1L00F four-terminal shunts and INA241A2IDR amplifiers, shared OPA320 midpoint buffer, provisional filters and test pads |
 | DC input/link | Eight UHW2A221MHD bulk capacitors, two series 10 kΩ / 1 W parked-bus bleed resistors and test pads; input protection, connectors and precharge remain to implement |
 | Brake | Empty child sheet; load interface, autonomous voltage control and protection remain to implement |
-| Auxiliary rails | LM5164 12 V, LMR51430XF 5 V, separate TLV75533 digital and TPS7A2033 analog 3.3 V rails, TPS3840 digital and two independently powered TPS3808 rail monitors, combined rail qualification, fan connector and test pads |
+| Auxiliary rails | LM5164 12 V, LMR51430XF 5 V, separate TLV75533 digital and TPS7A2033 analog 3.3 V rails, TPS3840 digital and two TPS3808 rail monitors powered from digital 3.3 V, combined rail qualification, fan connector and test pads |
 | Interface/interlocks | Six PWM masks, edge-triggered arm memory, separate qualified driver wake and buffered arm feedback; local stop/presence/CTRL_ALIVE receivers; window watchdog and parallel driver inhibition; retained acknowledgement and open-drain fault output; 50-contact main connector and two insulating supports; protected controller supply and P_ALIVE; signal protection and analog fault qualifiers remain to implement |
 
 The driver retains local VDS monitoring. Its unused current-amplifier SP/SN
@@ -46,7 +48,6 @@ losses, current sharing, copper and cooling must justify the final device count.
 The component choices and procurement limitations remain in the
 [component study](v4-modular-56v-components.md).
 
-
 The auxiliary source is separate from the driver's VM converter. U500 uses
 Type-3 ripple injection, nominally 12.108 V before ripple offset; U501 is the
 500 kHz FPWM LMR51430XF variant with 6.8 µH and two 22 µF output capacitors.
@@ -68,20 +69,12 @@ source removed, the nominal 56-to-5 V decay is 85.1 s, excluding tolerances,
 leakage and continued motor generation. This is a parked-bus bleed, not a
 regenerative brake or a guaranteed discharge time.
 
-The [arm/PWM implementation](v4-power-arm.md) adds 50 components. The subsequent
-rail-supervision block adds 17 more, followed by 30 components for
-[stop/link qualification](v4-power-stop-link.md). The combined saved Boolean
-network now includes [retained acknowledgement](v4-power-fault-memory.md), adding
-39 components. It passes 42,752 sequence observations and rejects 31 bypass mutations. Remaining
-physical qualifiers and new logic routing remain open. The watchdog adds 57
-components; its bounded-width model passes 6,400 observations in 512 cases and
-rejects nine altered-netlist cases. This excludes propagation and startup.
-
-The [main connector](v4-power-connector.md) implements all 50 contact
-assignments. The [protected controller supply](v4-power-control-supply.md) adds
-21 components, now generates P5V_C and P_ALIVE, and qualifies both wake and
-retained acknowledgement with branch status. Several brake/analog outputs and
-signal protection circuits remain incomplete.
+The detailed circuit rationale and increment-specific evidence are maintained in
+[arm/PWM](v4-power-arm.md), [rail supervision](v4-power-rail-supervision.md),
+[stop/link](v4-power-stop-link.md), [watchdog](v4-power-watchdog.md),
+[retained acknowledgement](v4-power-fault-memory.md),
+[connector](v4-power-connector.md) and [controller supply](v4-power-control-supply.md).
+Their historical whole-board counts are not competing current status reports.
 
 ## Placement and routing
 
@@ -90,33 +83,17 @@ upper-right area, with their driver below. The current amplifiers are on the
 underside near the shunts. Space remains for the unfinished power-management
 and interface blocks; the outline is provisional.
 
-There are 84 F.Cu trace segments connecting each MOSFET gate to its individual
-series resistor and gate-source resistor, and connecting the latter to the local
-source pad. These are only the transistor-side connections. Driver-to-resistor
-routes, switching-current copper, Kelvin acquisition, supplies and returns remain
-unrouted. There are also 30 local LDO bypass/supply/return segments and six ground vias.
-The watchdog timer cells add 72 B.Cu segments for SET/DIV, local reference
-returns and the supply side of bypass capacitors, bringing the earlier total to 186. The controller branch now adds 129 local segments and 23 vias for
-capacitor supplies/returns, voltage dividers, PG and P_ALIVE logic. The PCB
-total is now 740 segments and 113 vias. The watchdog routing passes add a net
-425 segments and 84 vias for distribution, timer/memory and supervisor/wake signals. The digital
-LDO output feeds all four timers, their divider networks, the receiver, the
-watchdog gates and both edge-memory DFFs, plus the controller-supply logic.
-Their bypass returns and seven watchdog pull-down returns join the ground
-network. The receiver input filter, common trigger, short-window D inputs,
-late-window OR inputs, inverted DFF clock, shared DFF clear and Q pull-down
-connections are routed. The window-combining gates, their pull-downs, WD_OK
-fanout and the ARM_NOT_REQ-to-wake gate connection are also routed. Twenty-one
-watchdog/distribution groups and the thirteen
-controller-supply groups pass native copper-graph traversal. R627, still
-unrouted at the time, moved from (92, 86) to (92, 92) mm to free DFF escape routing. C616
-moved from (88, 89) to (91.2, 83) mm and its U616 bypass/return is now routed.
-U504 supply/ground and supervisor-to-DFF clear, U625-to-U644, U644-to-U616 and
-R627 return connections are also routed.
-In1.Cu contains ground traces, not a completed ground plane. External watchdog input/permission
-paths, upstream converters,
-global power/interface paths and power-stage copper remain open. The 637 native
-unconnected graph edges are outstanding work, not accepted exceptions.
+The saved PCB contains 740 segments and 113 vias. Local transistor-side gate
+connections, LDO bypasses, controller-supply subnets and watchdog distribution,
+timers, memories and supervisor/wake links have partial routing. Driver-to-gate
+resistor paths, switching-current copper, Kelvin acquisition, upstream converters,
+global interface paths and reference distribution remain incomplete. In1.Cu
+contains ground traces, not a completed ground plane.
+
+The [watchdog routing record](v4-power-watchdog.md) preserves the incremental
+placement changes, rejected routes and measured continuity groups. The native
+checkpoint reports 637 unconnected graph edges: outstanding work, not accepted
+exceptions. Local copper continuity is not powered-circuit qualification.
 
 The initial QFN footprint contained twenty-five 0.2 mm drilled thermal pads,
 below the project's 0.3 mm minimum drill. It was replaced with the corresponding
@@ -124,10 +101,20 @@ footprint without drilled thermal pads. **The driver's thermal-via pattern is
 now absent and must be designed**, including paste, via filling/capping and
 fabricator capability. Removing those holes is not thermal qualification.
 
-## Verification at this checkpoint
+## Recorded validation and evidence limits
 
-- Native KiCad XML netlist: 382 components and 216 nets; every specified connected
-  pin matches the independent [circuit contract](../spec/v4-power-circuits.json).
+The machine-readable result is [v4-power-checkpoint.json](../spec/v4-power-checkpoint.json).
+On 2026-09-16 all 24 entries in its `source_sha256` map matched the saved files,
+including the PCB; its `native_connectivity_check.source_sha256` also matched.
+This establishes source correspondence, not an independent rerun of the checks.
+The nested connector/controller-supply geometry records carry earlier PCB hashes;
+they are incremental evidence, not fresh whole-board geometry passes. Keep each
+record's scope and hash; do not silently update timestamps or historical results.
+
+- Recorded native KiCad XML netlist: 382 components and 216 nets; the local
+  saved-source audit reported no mismatches against the
+  [circuit contract](../spec/v4-power-circuits.json). Its scratch-only consumer
+  and reproducibility limitation are documented below.
 - PCB/netlist parity: all 1,175 numbered copper pads match, including repeated
   MOSFET source/drain lands and the driver's exposed pad. Reference sets, missing
   pads, values and library IDs are checked as well. All saved UUIDs are unique.
@@ -140,7 +127,7 @@ fabricator capability. Removing those holes is not thermal qualification.
   complete warning totals. Their causes remain unresolved.
 - KiCad 10.0.4 caps most DRC categories at 199, and clearance/unconnected
   categories at 499 in its [DRC engine source](https://gitlab.com/kicad/code/kicad/-/raw/10.0.4/pcbnew/drc/drc_engine.cpp).
-  Earlier checkpoint warning totals were therefore lower bounds. The new
+  Earlier checkpoint warning totals were therefore lower bounds. The
   [native audit](../tools/check_pcb_native.py) supplies the uncapped connection
   count and a second pad-parity check. Missing-courtyard, track-centering on
   vias, tuning geometry, footprint-filter and footprint-type checks are
@@ -152,17 +139,30 @@ fabricator capability. Removing those holes is not thermal qualification.
   generated under the project's ignored `exports/` directory. The STEP contains
   the board body, not a verified populated assembly; no component 3D models are
   currently attached to the PCB.
+- Arm/PWM model: 42,752 observations and 31 rejected bypass mutations.
+  Watchdog: 512 cases / 6,400 observations and nine rejected mutations. These
+  use powered Boolean logic and ideal bounded-width timers. Analog supervisors,
+  eFuse behavior, protection-source generation, supply ramps, propagation,
+  setup/hold, metastability, component faults and physical shutdown are excluded.
+  They do not validate regenerative-energy management or a complete fault chain.
 - Mono PCB still hashes to
   `0318f695204e05bd717395df5c9b26dcff41d8943abe5f837eaf15bec4e1bc4b`.
 
 ## Outstanding work
 
-Finish input protection, braking, analog fault qualifiers and the physical interface
-before final placement/routing.
-Implement the hardware shutdown and independent braking behavior specified in
-the [interface draft](v4-modular-56v-interface.md). Close the motor/source,
-phase-current, regeneration and cooling envelope before claiming component or
-conductor ratings.
+The next implementation milestone, once implementation resumes, is a complete
+power protection schematic with explicitly bounded inputs and acceptance tests.
+First obtain or bound R1–R6 in the [requirements register](v4-modular-56v-study.md#2-requirements-register)
+(source, phase current, motor, encoder, regeneration and cooling). Resolve the
+fault/threshold and interface decisions below; then implement input protection,
+precharge/connectors, autonomous braking and the real OC/OV/thermal/brake
+qualifiers before final placement and routing. Do not bypass the pulled-low
+CORE_PROTECTIONS_OK or WAKE_PROTECTIONS_OK inputs to demonstrate arming.
+
+Follow validation gates V1–V7 in the architecture study: netlist/physical-pin
+review and worst-case budgets, controller fixture, limited-energy rail/fault and
+switching tests, then control loops and full-envelope physical qualification.
+No such implementation or physical test is performed in this consolidation.
 
 C300–C302 are labelled DNP in their values and assembly notes, but the current
 Konnect component editor does not expose native schematic population flags.
@@ -176,46 +176,76 @@ stackup, thermal vias, fault-threshold coordination, schematic field layout,
 library parity and silkscreen. No Gerber/assembly release, fabrication order,
 motor test or 56 V energization is authorized by this checkpoint.
 
-## Tool continuity
+## Open decisions and unresolved technical conflicts
 
-All KiCad source and library mutations used Konnect MCP. Native CLI exports and
-read-only source/netlist inspection were used for independent checks.
-The local stdio helper and journal are in ignored
-`.scratch/modular-implementation/`; they are evidence, not build inputs.
-Several creation/routing scripts were already applied and must not be replayed.
-The current KiCad project files are the source of truth.
+| Issue and sources | What is established / evidence needed to close |
+|---|---|
+| [ICD](v4-modular-56v-interface.md) ≤50 mm total signal path vs [connector placement](v4-power-connector.md) | Existing P-side distances already exceed the assumption. Establish the actual combined PCB/cable path budget and measured analog/digital margins; do not label the current link qualified. |
+| ICD VIH ≥2.0 V allocation vs [Schmitt receivers](v4-power-stop-link.md) | Exact transmitter/receiver supply and temperature corners are not closed. Resolve with guaranteed limits and injection/loading review. |
+| ICD 200 mA illustrative fan allowance vs this draft's 150 mA fan allocation | Different assumptions, neither measured or approved. Reconcile the auxiliary supply budget against the actual fan and transient loads. |
+| [CSS4J rating](v4-modular-56v-components.md#2-sensing-and-torque-accuracy): manufacturer 8 W vs cached 4 W description | Supplied revision/terminal-temperature derating remains unconfirmed; retain the conservative study screen without declaring a board rating. |
+| [Controller supply](v4-power-control-supply.md) vs ICD 4.75 V minimum | PG falling thresholds do not guarantee 4.75 V at C; OV recovery can require power removal. Qualify voltage drop, transients, thresholds and restart policy. |
+| C300–C302 DNP text vs native assembly flags | Sources retain ordinary population flags. Notes are not a valid assembly exclusion; resolve via supported CAD workflow before generating an assembly BOM. |
+| Application/protection choices | R1–R9, sensor/ADC/isolation choice, parallel FET count, current rating, source/brake/TVS/fuse coordination and passive backup energy are still open. Draft implementation does not approve them. |
 
-Konnect's `flip_component` has no live IPC mutation path in the installed build.
-The dedicated, saved editor was closed before those file-mode changes, then
-reopened. PCB synchronization refuses a footprint-ID change; the still-unrouted
-U200 footprint was removed through MCP, re-added from the revised schematic and
-returned to its saved position. The first-run KiCad setup dialog initially held
-the API unready; the isolated X11 session completed that setup. Recheck process
-and socket state rather than reusing a historical PID.
+No conflict is resolved by choosing the newest prose. The U616 wake equation
+was resolved from the circuit contract and saved netlist: it uses
+POWER_INTERFACE_OK, including controller-branch status, as documented in the
+controller-supply report. The earlier RAILS_OK-only equation is superseded.
 
-### Identifier corruption and recovery
+## Specifications and tool boundaries
 
-The first pad-net-only audit did not cover missing pads or value parity. The
-expanded check found a missing R211 pad and a stale R302 value, alongside two
-collisions involving Datasheet/Description field UUIDs. A narrow Konnect repair
-changed only those two metadata identifiers; byte-for-byte comparison verified
-that everything else, including copper, was preserved. R211 was restored by
-MCP footprint removal and schematic sync, preserving every existing trace.
-Library refresh had refused its unsupported KiLib_Generator property.
+Keep these formats and files intact. An intended-net contract can agree with a
+schematic while both miss a physical failure mode. Source fields/MPNs describe
+the draft; a production BOM still requires native population flags, exact passive
+parts, qualification and fresh assembly eligibility.
 
-A later batch import reproduced duplicate child identifiers in two capacitor
-instances. The Konnect footprint builder now assigns explicit fresh UUIDs to
-new instances, pads, graphics, text and all four mandatory text fields before
-IPC CreateItems. The offending unrouted capacitor was removed through MCP;
-a two-capacitor reimport using the corrected builder passes UUID uniqueness,
-complete netlist parity and a subsequent no-op synchronization. This is an
-observed KiCad 10.0.4/import interaction; no universal upstream root-cause or
-all-version fix is claimed.
+| JSON | Role and identified consumer |
+|---|---|
+| [v4-power-circuits.json](../spec/v4-power-circuits.json) | Intended modular component **list**, including `reference`, `sheet`, `lib_id`, `value`, `footprint`, `nets` (`null` for NC), schematic placement and optional fields. Local `.scratch/modular-implementation/build_*.py` scripts used it for construction; `audit_saved_power.py` compares refs/values/footprints/nets with exported XML. Do not replay builders. No tracked standalone consumer of this format was found. |
+| [v4-power-checkpoint.json](../spec/v4-power-checkpoint.json) | Recorded results and source hashes, produced by local `save_checkpoint.py`; older `update_checkpoint.py` also rewrites it and contains obsolete prose updates. Neither is a current resume command. `base_commit` is pre-rebase provenance; nested hashes identify individual runs. |
+| [v4-mono-56v-pin-contract.json](../spec/v4-mono-56v-pin-contract.json) | Mono `scope` plus component **map** keyed by reference; functions/types/fields/nets/NC assertions consumed by `check_pin_contract.py`. Its `--contract` option does **not** make the differently shaped modular JSON compatible. |
+| [v4-mono-56v-brake-load.json](../spec/v4-mono-56v-brake-load.json) | Conditional loads, OC and mounting assumptions consumed by `analyze_brake_load.py --spec`; preserves screening/release boundaries. |
+| [v4-mono-56v-shunts.json](../spec/v4-mono-56v-shunts.json), [brake footprint](../spec/v4-mono-56v-brake-footprint.json), [land pattern](../spec/pg-tson-8-3-land-pattern.json) | Structured candidate/package evidence linked by mono reports; no tracked runtime consumer found. Prepared geometry is not installed or qualified hardware. |
+| [v4-modular-56v-procurement.json](../spec/v4-modular-56v-procurement.json) | Dated retail/catalog evidence, not a generator input or approved BOM. Its source dates, arguments, categories, tiers and raw-response hash are preserved. |
 
-The package patch is
-[`konnect-field-uuid-repair.patch`](../../../nix/packages/konnect-field-uuid-repair.patch).
-The normal Konnect package checks, three repair tests and the IPC test suite
-pass; four upstream live/timeout tests remain explicitly ignored by that suite.
-The actual project import additionally exercised the live editor. `nix fmt`
-passes. The patch is a repository build input; scratch helper/source copies are
-not build inputs. Read-only evidence is under `.scratch/modular-implementation/`.
+The circuit-contract audit still depends on local scratch helpers, so its
+reported pass is not yet reproducible from a fresh checkout using tracked tools
+alone. Promoting a reviewed read-only consumer is a separate tooling task;
+changing schemas or copying all scratch scripts is not this consolidation.
+
+| Tools | Consumer / difference; disposition |
+|---|---|
+| `check_modular_arm.py`, `check_modular_watchdog.py` | Both consume native XML. Watchdog imports arm's `Circuit`; it adds timer interpretation and window sequences. Keep both; a logic pass excludes the physical behaviors listed above. |
+| `check_pcb_native.py`, `check_pcb_parity.py` | Native wrapper reads saved PCB with matching `pcbnew`, rebuilds connectivity without saving and calls parity's `compare`. Parity consumes XML plus footprint/pad metadata. Shared functionality is already factored, not duplicate checks to delete. |
+| `check_pin_contract.py`, `check_enable_interlock.py`, `check_brake_interlock.py` | Mono assertions/logic; enable imports brake's `Circuit`. These differ from modular arm/fault semantics and reference sets. Keep separate. |
+| `analyze_driver_supply.py`, `analyze_logic_supply.py`, `analyze_ov_threshold.py`, `analyze_brake_load.py` | Distinct mono netlist-based engineering screens; references and assumptions are variant-specific. Do not apply to modular without review. |
+| `check_mono_firmware.py`, `build_mono_monitor.py` | Host/component/ARM compilation versus linked diagnostic-image generation; see the [firmware README](../firmware/mono56/README.md). No complete G4 controller is built. |
+| `route_eval.py`, `power_eval.py`, `cell_eval.py` | Historical mono routing/placement metrics with different scopes and hard-coded net/layout assumptions. `power_eval` is not ampacity proof. `cell_eval` expects absent `tools/cellnet.json`; preserved `cellnet-m0-mono.json` and `cell-layout-winner.json` are historical inputs, not an automatically compatible repair. |
+| `workflow/e2e.js` | Legacy multi-phase v3.5/dual-v4 automation with obsolete workspace defaults and mutation steps. Preserved, excluded from the current handoff. |
+
+Possible parser/test-helper overlap across mono and modular checkers requires
+variant fixtures and consumer review before refactoring. No validation script,
+executable JSON, workflow or firmware source was removed or changed here.
+
+## Tool continuity and repair provenance
+
+Maintained setup, patches and package checks belong in
+[Konnect patches](../../../docs/konnect-patches.md) and
+[KiCad Backplane](../../../docs/kicad-backplane.md); do not copy their instructions
+into project handoffs. All recorded CAD mutations used Konnect MCP. Native CLI
+exports and saved-source inspection supplied independent read-only checks.
+
+The initial pad-net-only audit missed an absent R211 pad and stale R302 value.
+The expanded audit found both plus duplicated Datasheet/Description UUIDs.
+Metadata repair preserved all other file bytes; MCP removal/resync restored
+R211 after library refresh rejected `KiLib_Generator`. A later capacitor import
+reproduced duplicate child IDs; explicit fresh IDs in the importer and a live
+two-capacitor reimport passed uniqueness, parity and no-op synchronization.
+These project observations are retained here; the shared package owns the fix.
+
+Local journals and helpers remain in `.scratch/modular-implementation/`.
+Some mutations were already applied against specific hashes. `flip_component`
+needed closed-editor file mode in that tested build, and a footprint-ID change
+required MCP removal/reimport. Recheck current tool/editor state before any future
+mutation; never replay a script or reuse an old PID/socket as a resume procedure.

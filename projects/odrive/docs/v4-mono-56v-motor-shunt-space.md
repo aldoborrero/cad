@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — motor shunt space and RC routing
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 The three motor RC snubbers now occupy the underside beside their low-side
 MOSFETs. Their outer ends are connected, and their old series connections are
 restored. This clears checked positions for the larger Bourns motor shunts.

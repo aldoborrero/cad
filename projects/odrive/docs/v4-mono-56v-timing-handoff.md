@@ -1,5 +1,9 @@
 # Mono 56 V calibration-to-timing handoff
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 ## Implemented behavior
 
 The stopped-capture owner can now release its peripherals without lowering ENABLE.

@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — local 12 V layout and supply connections
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 > Superseded PCB counts: the subsequent
 > [logic ground checkpoint](v4-mono-56v-logic-ground.md) joins these supplies to
 > the lower logic reference plane. It has 395 missing connections, 414 warnings

@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — ADC1 acquisition component
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 The bus/reference acquisition component is implemented and compiled for Cortex-M4.
 It feeds the existing voltage-conversion component through `measure_acquired_bus()`.
 The complete mono board scheduler, ISR ownership and motor-control integration

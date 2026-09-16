@@ -1,5 +1,9 @@
 # STM32F405 mono diagnostic image
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 ## Purpose and current evidence
 
 This page describes the default bus-only image. An explicit driver JSON profile

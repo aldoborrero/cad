@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — local overvoltage layout
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 This records the OV routing checkpoint. The later
 [driver placement checkpoint](v4-mono-56v-driver-layout.md) supersedes the board
 counts and staging status below while preserving the six local OV connections.

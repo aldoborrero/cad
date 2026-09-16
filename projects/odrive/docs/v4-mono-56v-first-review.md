@@ -1,5 +1,9 @@
 # ODrive v4-mono, 56 V — independent first review
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 Date: 2026-09-07. Source checkout: `97fbc08`. Scope: first review before agreeing
 the recovery plan. No schematic, PCB, project rules, library, or firmware changes
 were made. Findings below come from fresh exports and manufacturer documentation;

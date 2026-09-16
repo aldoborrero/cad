@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — initial driver routing
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 This initial checkpoint is superseded by
 [local driver power connections](v4-mono-56v-driver-power.md), which records the
 current routing and four further placement changes.

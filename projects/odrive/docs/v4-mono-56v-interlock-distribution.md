@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — interlock distribution and brake bypasses
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 The PCB now connects the MCU request, actual driver enable, brake permission,
 rail-good combination and reset across their intended consumers. Local brake
 bypasses, pulldown returns and links to the arm/analog supply islands are also

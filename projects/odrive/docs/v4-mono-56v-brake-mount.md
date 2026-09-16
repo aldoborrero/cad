@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — default brake-resistor land and placement preflight
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 Created `odrive-mono:Vishay_LTO100_Vertical_P10.16mm` through Konnect MCP for
 the proposed 150 Ω default brake resistor. It is **not installed** in the PCB or
 schematic. The [OC and cooling screen](v4-mono-56v-brake-oc.md) remains conditional.

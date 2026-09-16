@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — USB connector ground escape
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 J6's coincident A12/B1 ground lands now connect to the interior logic GND
 plane. Previously these two pads formed an isolated physical group, while
 the opposite A1/B12 lands already belonged to the main logic return.

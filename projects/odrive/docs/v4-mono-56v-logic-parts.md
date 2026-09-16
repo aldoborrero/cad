@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — logic-supply part selection
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 > The subsequent [5 V layout checkpoint](v4-mono-56v-5v-layout.md) places L2
 > on the board and supersedes the PCB counts and staging status below.
 

@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — local 5 V regulator layout
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 > The subsequent [12 V checkpoint](v4-mono-56v-12v-layout.md) connects the
 > 12 V feed and joins the local supply grounds; it supersedes the counts below.
 

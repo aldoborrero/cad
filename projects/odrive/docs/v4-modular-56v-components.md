@@ -3,7 +3,9 @@
 Date: 2026-09-09. Status: engineering screen supporting the
 [architecture proposal](v4-modular-56v-study.md) and
 [draft interface](v4-modular-56v-interface.md). No production BOM or board rating
-is selected. Manufacturer data below were consulted anew; calculations are our
+is selected. Some candidates were subsequently placed in the draft power board;
+see [implemented choices](v4-power-implementation.md). That does not qualify them.
+Manufacturer data below were consulted for the dated study; calculations are our
 inferences under stated assumptions, not manufacturer system guarantees.
 
 ## 1. MOSFET comparison
@@ -194,30 +196,24 @@ cannot be credited until the selected FOC implementation actually uses it.
 
 ## 4. Availability evidence and cost
 
-Queries used the packaged `jlcpcb-parts-mcp` 0.3.3 over MCP stdio. The server is
-installed but not exposed as a native tool in this session; absolute Nix store
-path was used. A read-only SQLite lookup found candidate IDs, followed by actual
+Queries used the packaged `jlcpcb-parts-mcp` 0.3.3 over MCP stdio. The server
+was installed but not exposed as a native tool in that study session; an absolute
+Nix store path was used. A read-only SQLite lookup found candidate IDs, followed by actual
 MCP `jlcpcb_database_status` and ten `jlcpcb_get_component_details` calls.
 Initial restricted-network calls returned `live_data_available=false`; a permitted
-network retry returned true for all ten. The table below is that successful run.
+network retry returned true for all ten. The JSON records that successful run.
 
 Catalog: 582,650 components, downloaded **2026-09-04T09:22:25.671Z**, from the
-community jlcparts feed. The assembly column is a dated snapshot, not live PCBA
-eligibility. Retail and prices are live LCSC endpoint observations on 9 September
+community jlcparts feed. The recorded assembly inventory is a dated snapshot,
+not live PCBA eligibility. Retail and prices are live LCSC endpoint observations on 9 September
 local time (8 September UTC); neither is an assembly quotation.
 
-| Exact returned MPN | ID | Cached assembly count | Live retail count | Live USD/unit at qty 10 |
-|---|---|---:|---:|---:|
-| BSC027N10NS5 | C534315 | 99 | 880 | 4.1675 |
-| ISC022N10NM6ATMA1 | C6061656 | 35 | 1074 | 7.3386 |
-| STM32G474RET6 | C521608 | 704 | 51 | 11.8937 |
-| STM32F405RGT6 | C15742 | 29 | 2146 | 5.6939 |
-| INA241A2IDDFR | C5240853 | 0 | 0 | 2.6076 |
-| INA241A2IDR | C22427397 | 145 | 0 | 4.2413 |
-| DRV8353RSRGZR | C506246 | 1590 | 1942 | 5.2462 |
-| DRV8353SRTAR | C701785 | 48 | 1484 | 3.9834 |
-| LM5164DDAR | C477928 | 6260 | 4875 | 1.7991 |
-| CSS4J-4026R-1L00F | C2076400 | 459 | 435 | 1.4405 |
+The individual MPNs, IDs, stock counts and price tiers are maintained only in
+[the procurement JSON](../spec/v4-modular-56v-procurement.json), under `components`.
+Use its `catalog_status`, `assembly_evidence`, `retail_evidence` and per-part
+source/timestamp fields when interpreting an observation. No availability was
+refreshed during the 2026-09-16 consolidation. The arithmetic below uses those
+recorded tiers, not current prices.
 
 All ten report `basic=false`; C701785 is categorized as Global Sourcing Parts,
 which must not be silently equated with ordinary Extended assembly service.
@@ -248,8 +244,8 @@ remain under ignored `.scratch/modular-study/`; they are not build inputs.
 
 ## 5. Study verdict
 
-Proceed to a **review of the proposed architecture**, with the following tests
-deciding the eventual BOM: low-side calibrated torque noise vs in-phase sensing;
+The study left the following gates open for the eventual production BOM:
+low-side calibrated torque noise vs in-phase sensing;
 analog-link error vs local conversion; equal-condition hot MOSFET losses and
 thermal path; driver/auxiliary fault independence; full regenerative envelope;
 G4 firmware resource/timing/host compatibility; live assembly sourcing.

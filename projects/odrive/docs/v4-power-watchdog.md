@@ -1,5 +1,9 @@
 # Modular power PCB — execution window watchdog
 
+> Circuit record with checkpoint-specific measurements. For aggregate saved-board
+> state and open work use [implementation status](v4-power-implementation.md).
+> A schematic/logic result does not establish physical shutdown or timing.
+
 Status: schematic and initial placement implemented, 2026-09-09. This block
 adds 57 components to the power PCB. Routing completion, physical timing qualification,
 and the remaining analog fault sources are incomplete. Retained acknowledgement

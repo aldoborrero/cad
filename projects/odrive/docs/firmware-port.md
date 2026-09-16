@@ -1,5 +1,8 @@
 # Firmware port: DRV8301 → DRV8353RS
 
+> Historical scope: F405/dual-v4 port survey. This is not the modular specification
+> or proof of implementation. See the [project map](../README.md) for current sources.
+
 > **2026-09-08 mono revision:** this is an upstream integration survey, not an
 > implemented or validated complete firmware port. A reference-compensated bus
 > conversion, ADC1 acquisition and retained bus supervision now exist. A standalone

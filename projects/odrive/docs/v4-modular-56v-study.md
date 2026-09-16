@@ -1,9 +1,13 @@
 # Modular 56 V ODrive — architecture study, milestone 1
 
-Date: 2026-09-09 (Europe/Madrid). Status: **proposal for review**, not an adopted
-partition, hardware implementation, production BOM or current rating.
+Study date: 2026-09-09 (Europe/Madrid); status reconciled 2026-09-16.
+This is the architecture and requirements source for the modular direction.
+The later [power-board draft](v4-power-implementation.md) implements part of the
+preferred path; the custom control board is absent. Alternatives and unclosed
+gates below remain proposals. Implementation does not establish an approved
+production BOM, current rating or completed architecture review.
 
-This fulfils section 9 of the [handoff](v4-modular-56v-handoff.md). Read it with
+Read it with
 the [draft electrical interface](v4-modular-56v-interface.md),
 [component and quantitative comparison](v4-modular-56v-components.md), and
 [dated procurement evidence](../spec/v4-modular-56v-procurement.json).
@@ -37,9 +41,10 @@ ISC022N10NM6 is a credible MOSFET candidate, but the observed price premium and
 unmatched switching test conditions do not justify selecting it yet. OptiMOS 8
 remains a family-level option pending an exact device and equivalent comparison.
 
-Before schematic implementation, review this partition and close the interface
-choices. Final sizing additionally requires the inputs below. The user requested
-presentation of this milestone before implementation; that is the scope boundary.
+The original milestone requested review before implementation. A later phase
+created the incomplete power draft while the requirements below remained open.
+Close those gates before final sizing or release. The current documentation-only
+phase is defined in the [handoff](HANDOFF.md).
 
 ## 2. Requirements register
 
@@ -188,9 +193,8 @@ and has to be contained within a specified passive/backup energy envelope.
 | USB/CAN/encoder and auxiliary mux | Functional reference only; new MCU pin audit, USB supply/PHY guidance, ESD placement, protocol and cable review required |
 | Mono stackup, traces, zones, renders and historical BOM | No fabrication or current-rating reuse; choose actual stackups and copper weights separately for the two boards |
 
-Evidence reviewed includes [main recovery handoff](HANDOFF.md),
+Evidence reviewed includes [mono recovery index](v4-mono-56v-implementation.md),
 [first review](v4-mono-56v-first-review.md),
-[acceptance status](v4-mono-56v-implementation.md),
 [USB/stackup checkpoint](v4-mono-56v-usb-mcu.md),
 [shunts](v4-mono-56v-shunt-review.md),
 [brake load](v4-mono-56v-brake-load.md),
@@ -249,8 +253,9 @@ supplies, firmware and protection/energy limits need their own review.
 
 ### Custom schematic and acceptance gates
 
-After milestone review, propose a complete independently testable power-board
-schematic with six sheets: (1) input/DC link/precharge; (2) bridge/driver/VM;
+The study originally grouped the independently testable power schematic into six
+functional blocks (the saved project now uses nine child sheets):
+(1) input/DC link/precharge; (2) bridge/driver/VM;
 (3) chosen current acquisition; (4) brake/load/OC/thermal;
 (5) auxiliary supplies/supervisors; (6) interconnect/watchdog/arm/stop/test points.
 Select FET parallel count from losses; do not inherit twelve bridge FETs by default.
@@ -273,24 +278,12 @@ adapter; a generic Nucleo header is not the power-stage connector. First emulate
 the power board's signals with the bridge disconnected. No EVM current rating
 is transferred to this custom stage. Physical validation needs bench equipment.
 
-## 7. Workspace and evidence checks
+## 7. Study provenance
 
-Created `.worktrees/odrive-modular`, branch `feat/odrive-modular`, at
-`cef2226b5a3262571808c2cb0893356bf0832657`. Local `feature/odrive`, its remote
-tracking reference and a fresh `git ls-remote` result agree. SSH initially failed
-under the sandbox; a read-only network retry succeeded without changing SSH files.
-Original mono worktree status was clean; ignored scratch and generated files
-were left in place. The unrelated dirty main worktree was preserved.
-
-KiCad CLI reports 10.0.4. The 123 tracked files under ODrive `kicad/` and
-`firmware/` match the original worktree byte for byte. Saved mono PCB SHA-256:
-`0318f695204e05bd717395df5c9b26dcff41d8943abe5f837eaf15bec4e1bc4b`.
-The historical 381 opens / 415 warnings / zero other DRC errors and 52 host tests
-are checkpoint results, not fresh checks performed by this documentation study.
-No KiCad, library or firmware mutation was needed. Konnect's required CAD workflow
-and skill must be consulted before subsequent CAD implementation.
-
-JLCPCB MCP observations and their source distinctions are recorded with the
-component comparison. Scratch is supporting evidence only; the documents and
-compact procurement JSON remain usable without it. No purchase, upload,
-schematic creation, implementation commit or push is part of this milestone.
+The 2026-09-09 study preceded power-board implementation and was based on
+`cef2226b5a3262571808c2cb0893356bf0832657` before the later rebase. That identifier
+also remains in dated JSON evidence; it is not the branch's current base.
+The study itself did not modify the mono CAD/firmware, purchase hardware or
+validate a physical controller. [LOG](LOG.md) retains subsequent implementation
+and tool experiments; [HANDOFF](HANDOFF.md) owns current workspace instructions.
+Procurement source distinctions are documented in the component comparison.

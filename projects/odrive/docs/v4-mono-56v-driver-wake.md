@@ -1,5 +1,9 @@
 # STM32 driver GPIO preparation and DRV8353 wake owner
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 ## Implemented scope
 
 `firmware/mono56/src/driver_io.c` implements the mono GPIO and EXTI preparation.

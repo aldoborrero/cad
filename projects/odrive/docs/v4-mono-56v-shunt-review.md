@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — shunt selection and power-layout dependency
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 > Later checkpoint: the six motor RC parts have moved to B.Cu and all three
 > larger motor-shunt positions now pass geometric preflight. Candidates remain
 > uninstalled; brake placement is unresolved. See

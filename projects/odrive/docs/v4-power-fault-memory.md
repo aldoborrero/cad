@@ -1,5 +1,9 @@
 # Modular power PCB — retained disarm and acknowledgement
 
+> Circuit record with checkpoint-specific measurements. For aggregate saved-board
+> state and open work use [implementation status](v4-power-implementation.md).
+> A schematic/logic result does not establish physical shutdown or timing.
+
 Status: implemented schematic and initial placement, 2026-09-09. The separate
 `faults.kicad_sch` sheet adds 39 components. It is connected to the existing
 arm, watchdog, rail and stop/link logic. The physical OC/OV/temperature/brake
@@ -117,4 +121,5 @@ existing track segments and six vias remain. This sheet has no routed traces.
 The [protected controller supply](v4-power-control-supply.md) now replaces
 RAILS_OK at U702 input 1 with POWER_INTERFACE_OK, which additionally requires
 P5V_C_OK. Loss of that branch clears acknowledgement even when a separately
-powered controller keeps CTRL_ALIVE high. P_ALIVE now has a qualified source.
+powered controller keeps CTRL_ALIVE high. P_ALIVE now has a Boolean-qualified
+source; analog/physical qualification remains open.

@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — interlock placement and local brake signals
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 For the latest board state, see the subsequent
 [arm-logic and bus-measurement routing checkpoint](v4-mono-56v-arm-divider-routing.md).
 The measurements below describe the preserved placement/brake checkpoint.

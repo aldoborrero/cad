@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — PCB synchronization checkpoint
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 This records the initial synchronized board. The later
 [local OV placement/routing checkpoint](v4-mono-56v-ov-layout.md) supersedes its
 current-state counts and positions while preserving this evidence.

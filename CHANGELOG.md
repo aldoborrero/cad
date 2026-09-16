@@ -4,6 +4,14 @@ Notable changes to this repo. Newest first.
 
 ## Unreleased
 
+- Consolidate ODrive documentation around the modular 56 V draft: one handoff,
+  a source map, explicit historical variant boundaries and scoped validation
+  evidence. Remove duplicated handoff/template content and manual copies of
+  structured procurement/pinout data; retain measured engineering history.
+  Record unresolved technical conflicts and tooling reproducibility gaps.
+  CAD, firmware behavior, executable specifications and tools are unchanged.
+  See the [project map](projects/odrive/README.md).
+
 - Add `bin/mw-export` to flatten marble-run into a single OpenSCAD file for
   MakerWorld, with a part selector and piece-scoped parameter overrides.
   Adapt the earlier exporter to the current `projects/marble-run/openscad`
@@ -141,7 +149,7 @@ Notable changes to this repo. Newest first.
 - ODrive 56 V modular-study handoff for an independent session: proposed power/control
   partition, candidate components, interface and validation deliverables, and explicit
   preservation of the stopped, incomplete mono design and its uncommitted evidence.
-  See [modular handoff](projects/odrive/docs/v4-modular-56v-handoff.md).
+  See [architecture study](projects/odrive/docs/v4-modular-56v-study.md).
 
 - ODrive mono local MCU USB fanout: R122/R123 moved beside PA11/PA12, with
   equal 3.276 mm connections and checked ground projection. All prior copper

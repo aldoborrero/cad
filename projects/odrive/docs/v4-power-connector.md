@@ -1,8 +1,13 @@
 # Modular power PCB — main connector implementation
 
+> Circuit record with checkpoint-specific measurements. For aggregate saved-board
+> state and open work use [implementation status](v4-power-implementation.md).
+> A schematic/logic result does not establish physical shutdown or timing.
+
 Status: incomplete engineering draft, 2026-09-09. J601 is implemented in
-`interface-connector.kicad_sch` and placed on the power PCB. The electrical
-contract and full pin assignment are in the [ICD](v4-modular-56v-interface.md).
+`interface-connector.kicad_sch` and placed on the power PCB. The
+[ICD](v4-modular-56v-interface.md) owns electrical behavior and links the
+structured J601 pin assignment.
 
 ## Part and mating arrangement
 

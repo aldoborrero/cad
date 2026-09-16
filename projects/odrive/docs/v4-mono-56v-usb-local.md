@@ -1,5 +1,9 @@
 # ODrive v4-mono 56 V — local USB protection and connector routing
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 The USBLC6 protection, VBUS TVS, ferrite, bypass capacitor and CC1 termination
 now sit on the underside near the USB-C connector. Both connector orientations
 reach the corresponding USBLC6 data inputs; CC1 and the filtered VBUS network

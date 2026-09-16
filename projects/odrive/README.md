@@ -1,70 +1,53 @@
-# odrive (KiCad)
+# ODrive — modular 56 V controller
 
-ODrive brushless motor controller: a faithful KiCad 10 recreation of the v3.5
-schematic, and a v4 redesign derived from it.
+The current development direction is a single-axis controller for a direct-drive
+sim-racing wheel, split into power and control boards. The power-board draft
+exists; the custom control board and G4 firmware port do not. Hardware remains
+incomplete and unvalidated on a bench. The present phase is documentation
+consolidation; implementation is paused.
 
-Upstream: [madcowswe/ODriveHardware](https://github.com/madcowswe/ODriveHardware)
-(Altium sources; we work from a local fork clone). Firmware is open source (MIT) at
-odriverobotics/ODrive up to v0.5.6, which supports every v3.x board.
+## Start here and maintain one source per topic
 
-## Layout
+| Topic | Primary source |
+|---|---|
+| Resume work, branch and phase boundary | [Current handoff](docs/HANDOFF.md) |
+| Modular architecture, requirements R1–R9 and validation gates V0–V7 | [Architecture study](docs/v4-modular-56v-study.md) |
+| Power/control signal behavior, timing and electrical allocations | [Draft interface](docs/v4-modular-56v-interface.md) |
+| Component comparisons and qualification rationale | [Components](docs/v4-modular-56v-components.md) |
+| Dated stock/price observations | [Procurement JSON](spec/v4-modular-56v-procurement.json); source interpretation in the component study |
+| Implemented blocks, evidence limits, open decisions and next implementation step | [Power implementation status](docs/v4-power-implementation.md) |
+| Recorded validation results | [Checkpoint JSON](spec/v4-power-checkpoint.json); scope and source-hash caveats in implementation status |
+| Engineering history and consolidation inventory | [Chronological log](docs/LOG.md) |
 
-```
-docs/
-  v3.5-weaknesses.md    # audited weak points of the v3.5 design (workflow phase: Audit)
-  v4-design.md          # v4 design decisions with rationale (workflow phase: Design)
-kicad/
-  odrive-v3.5/          # faithful v3.5 schematic (no PCB) — the audited baseline
-  odrive-v4/            # the v4: schematic + 4-layer board
-workflow/
-  e2e.js                # oracle-gated end-to-end Workflow script (see below)
-```
+Requirements express intent. KiCad/firmware files establish what is implemented.
+A validation result applies only to its stated sources, model and test scope.
+Neither a specification nor a passing logic model establishes a working board.
+There is no released modular assembly BOM or established current rating.
 
-Reference material lives in `.scratch/odrive/` at the repo root (gitignored, per repo
-convention): `schematic_v3.5.pdf` (the 24V variant), `CHANGELOG.md`, board photos, and
-`netlist-ref/` (netlist ground truth extracted from the PDF by the workflow). Refresh
-from `/mnt/c/Users/aldob/dev/ODriveHardware/v3/` if missing.
+## Variants and directories
 
-## Scope decisions (2026-09-03)
+| Files | Role and relationship |
+|---|---|
+| [kicad/odrive-v3.5](kicad/odrive-v3.5/) | Upstream schematic reconstruction and audit baseline. A blank PCB scaffold exists; it is not a recreated v3.5 layout. See [audit](docs/v3.5-weaknesses.md). |
+| [kicad/odrive-v4](kicad/odrive-v4/) | Earlier dual-axis redesign, with PCB placement experiments including `odrive-v4-2side.kicad_pcb`. Historical [design](docs/v4-design.md), [BOM observations](docs/bom-variants.md) and [F405 port survey](docs/firmware-port.md); not the modular board. |
+| [kicad/odrive-v4-mono](kicad/odrive-v4-mono/) | Integrated single-axis power/control board, stopped after electrical recovery. [Recovery index](docs/v4-mono-56v-implementation.md) links the retained measurements and remaining defects. |
+| [kicad/odrive-v4-power](kicad/odrive-v4-power/) | Current modular power-board draft with local libraries, incomplete protection and partial routing. |
+| `kicad/odrive-v4-control/` | Proposed only; no such project exists yet. |
+| [firmware/mono56](firmware/mono56/) | F405 components and inhibited diagnostics for mono; reusable reference, not a modular G474 port or complete FOC controller. |
+| [spec](spec/) and [tools](tools/) | Contracts, recorded evidence and distinct validation/analysis tools; [roles and consumers](docs/v4-power-implementation.md#specifications-and-tool-boundaries). |
+| [workflow/e2e.js](workflow/e2e.js) | Historical v3.5→dual-v4 automation with legacy workspace defaults and mutation/fabrication phases. Not the modular resume procedure; do not replay it. |
 
-- **Architecture: modernized.** Keep STM32F405RGT6 (firmware nearly intact); replace
-  the NRND DRV8301 with DRV8353RS (100 V, SPI, integrated buck + 3 CSAs); modern FETs;
-  USB-C; better CAN; add the protections v3.5 lacks.
-- **Bus voltage: both variants.** One design, two BOMs — 24 V and 56 V.
-- **v3.5 conversion: faithful schematic only.** Clean ERC, netlist checked against the
-  PDF (which embeds the Altium netlist as text). No v3 PCB recreation.
-- **Form factor: free.** Connectors and dimensions optimized, not v3.5-compatible.
+Retained `v4-mono-56v-*.md` reports describe their own checkpoints; their counts
+and next steps do not override the modular status. The calibration-to-timing
+“handoff” describes firmware ownership transfer, not another session handoff.
+[Routing experiments](docs/routing-strategy.md) preserve useful failed approaches.
+Earlier document versions are in Git; no archive copy is needed.
 
-## The end-to-end workflow
+Shared tools are maintained in [Konnect patches](../../docs/konnect-patches.md),
+[KiCad Backplane](../../docs/kicad-backplane.md) and [nix/](../../nix/).
+Ignored `.scratch/`, editor histories and `exports/` are local evidence, may be
+absent in another worktree, and are not build inputs. Preserve them.
 
-`workflow/e2e.js` drives the whole flow with oracle gates: every phase's output is
-verified by adversarial/judge agents before the next phase consumes it. Phases:
-
-| Phase | Needs | Output |
-|-------|-------|--------|
-| Gate | — | Konnect MCP + KiCad IPC availability |
-| Audit | PDF only | `docs/v3.5-weaknesses.md` (findings, adversarially verified) |
-| Design | Audit | `docs/v4-design.md` (judge panel: electrical / firmware / manufacturability) |
-| Extract | PDF only | `.scratch/odrive/netlist-ref/*.json` (ground truth per sheet) |
-| Rebuild | Konnect | v3.5 schematic in KiCad; oracle diffs exported netlist vs ground truth |
-| V4Schematic | Konnect | v4 schematic; ERC + design-review oracle loop |
-| Layout | Konnect + KiCad IPC | v4 4-layer board; DRC oracle loop |
-| Fab | Layout done | gerbers, 24V/56V BOMs, pick-and-place in `kicad/odrive-v4/exports/` |
-
-Phases that need tools this session lacks are skipped with a `blocked` status and
-instructions; re-running the workflow resumes where it left off (completed outputs are
-detected on disk).
-
-**Konnect requirement:** the Konnect MCP server is registered in this repo's
-`.mcp.json`, so the Claude session must be started *inside this worktree* (direnv puts
-`konnect` on PATH). For the Layout phase, KiCad's IPC API must be live: start KiCad
-(GUI, or `xvfb-run kicad` headless) with the API server enabled
-(socket `ipc:///tmp/kicad/api.sock`).
-
-## Build
-
-```sh
-cad render odrive/kicad/odrive-v4 [iso|top|bottom|...]   # raytraced PNG -> exports/
-cad export odrive/kicad/odrive-v4                        # STEP -> exports/
-cad gui    odrive/kicad/odrive-v4                        # open in KiCad
-```
+Upstream provenance: [ODriveHardware](https://github.com/madcowswe/ODriveHardware).
+The pinned F405 firmware baseline is documented in the
+[firmware README](firmware/mono56/README.md).

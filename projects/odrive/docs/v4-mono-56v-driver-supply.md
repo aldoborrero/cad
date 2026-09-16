@@ -1,5 +1,9 @@
 # Dedicated gate-driver supply — mono 56 V
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 Status, 2026-09-08: implemented and checked in the schematic; the
 [PCB placement](v4-mono-56v-driver-layout.md) now includes its components on both
 sides. [Local power connections](v4-mono-56v-driver-power.md) now include input,

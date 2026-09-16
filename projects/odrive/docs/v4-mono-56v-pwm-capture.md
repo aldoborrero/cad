@@ -1,5 +1,9 @@
 # Mono 56 V continuous PWM current capture
 
+> Scope: retained mono-variant evidence, not the modular implementation plan.
+> Counts and pending actions below belong to the stated checkpoint. See the
+> [mono recovery index](v4-mono-56v-implementation.md) and [current project map](../README.md).
+
 ## Implemented scope
 
 `firmware/mono56/include/pwm_capture.hpp` and `src/pwm_capture.cpp` connect the
