@@ -4,6 +4,13 @@ Notable changes to this repo. Newest first.
 
 ## Unreleased
 
+- Redraw the ODrive modular power schematic with wired local circuits, functional
+  grouping and a connected overview. Split the driver into three drawing units
+  without changing its pins or connectivity. Native netlist and logic checks
+  preserve the draft's 382 components / 216 nets; incomplete protection, braking
+  and seven existing ERC power errors remain. PCB and firmware are unchanged.
+  See the [presentation review](projects/odrive/docs/v4-power-implementation.md#schematic-presentation-review).
+
 - Consolidate ODrive documentation around the modular 56 V draft: one handoff,
   a source map, explicit historical variant boundaries and scoped validation
   evidence. Remove duplicated handoff/template content and manual copies of

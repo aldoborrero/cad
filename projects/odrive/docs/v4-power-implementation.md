@@ -1,10 +1,10 @@
 # Modular power PCB — implementation checkpoint
 
 Status: **incomplete engineering draft**. Sources and recorded checks are from
-2026-09-09; documentation reconciled against `dbed43c` on 2026-09-16. This is
-the primary implementation/evidence/open-work index. Implementation is paused
-for the current documentation-only phase; [HANDOFF](HANDOFF.md) owns session
-instructions. No custom control-board project or G474 firmware port exists.
+2026-09-09, with a connectivity-preserving schematic presentation review on
+2026-09-21. Documentation was reconciled against `dbed43c` on 2026-09-16. This is
+the primary implementation/evidence/open-work index; [HANDOFF](HANDOFF.md) owns
+session instructions. No custom control-board project or G474 firmware port exists.
 
 Project: [`odrive-v4-power.kicad_pro`](../kicad/odrive-v4-power/odrive-v4-power.kicad_pro).
 The [architecture study](v4-modular-56v-study.md) owns intent and application
@@ -103,10 +103,13 @@ fabricator capability. Removing those holes is not thermal qualification.
 
 ## Recorded validation and evidence limits
 
-The machine-readable result is [v4-power-checkpoint.json](../spec/v4-power-checkpoint.json).
+The historical machine-readable result is [v4-power-checkpoint.json](../spec/v4-power-checkpoint.json).
 On 2026-09-16 all 24 entries in its `source_sha256` map matched the saved files,
 including the PCB; its `native_connectivity_check.source_sha256` also matched.
-This establishes source correspondence, not an independent rerun of the checks.
+This established source correspondence on that date, not an independent rerun
+of the checks. The September 21 presentation changes invalidate the old schematic
+and symbol-library hashes; the PCB and executable specifications remain unchanged.
+Do not rewrite that historical checkpoint to imply a fresh hardware-validation run.
 The nested connector/controller-supply geometry records carry earlier PCB hashes;
 they are incremental evidence, not fresh whole-board geometry passes. Keep each
 record's scope and hash; do not silently update timestamps or historical results.
@@ -148,6 +151,55 @@ record's scope and hash; do not silently update timestamps or historical results
 - Mono PCB still hashes to
   `0318f695204e05bd717395df5c9b26dcff41d8943abe5f837eaf15bec4e1bc4b`.
 
+## Schematic presentation review
+
+On 2026-09-21 the ten-sheet power schematic was redrawn for human review, preserving
+its electrical connectivity. The root now has 42 hierarchical ports and visible
+power, phase and permission paths. Open a child sheet to follow its local circuit:
+capacitor/bleed bank, parallel half-bridges, Kelvin inputs and analog filters,
+converters, watchdog, arm logic and retained acknowledgement. Named links still
+carry common supplies and signals between functional groups; the overview is not
+a complete list of cross-sheet connections. The empty brake sheet explicitly says
+that its circuit is not implemented.
+
+U200 is drawn as three units of **one physical DRV8353**: A for digital/gate
+connections, B for the VM buck and C for supplies/unused CSA. Its 49 pin numbers,
+functions and electrical types are unchanged. Values, footprints, datasheets,
+original component UUIDs, sheet identities and native population flags are retained.
+U200's MPN/LCSC fields were copied from the existing circuit contract; this is not
+a new component selection or availability observation. Original construction
+coordinates in that JSON were not rewritten; the KiCad files own the drawing.
+
+Independent native KiCad 10.0.4 checks of the saved presentation found:
+
+- 382 components and 216 nets, with identical pin memberships and functional net
+  names compared with the preserved starting files and committed baseline
+  `3d18afe`. The circuit-contract audit also passes.
+- All 1,175 numbered PCB pads were compared read-only. Literal name parity reports
+  **three differences**, limited to U200 pads 23/24/25: KiCad names the same isolated
+  NC outputs `unconnected-(U200C-...)` after the unit split, where the unchanged PCB
+  retains `unconnected-(U200-...)`. Connected nets match. This is not an unconditional
+  pass of the strict parity checker; reconcile those names at the next authorized
+  PCB synchronization without inventing connections to the unused outputs.
+- ERC retains the same seven undriven-power errors. Warnings increase from eight
+  to eleven: MOTOR_A/B/C now each appear at both the child and overview level;
+  the five other unfinished external signals remain. There are no new error
+  categories. ERC is **not clean**, and no exclusions were added to conceal findings.
+- The tracked arm/PWM model passes 42,752 observations and 31 bypass mutations;
+  watchdog passes 512 cases / 6,400 observations and nine mutations. Their analog,
+  startup, physical-timing and shutdown exclusions above still apply.
+- Native schematic PDF pages were reviewed for circuit flow and text placement.
+  PCB, footprints, firmware, executable specifications and the other CAD variants
+  are byte-for-byte unchanged. No PCB DRC, routing or powered test was rerun.
+
+Local before/after exports, ERC results, source audits, source hashes and the
+mutation journal are preserved in `.scratch/schematic-legibility-20260921/`.
+The readable PDF is in the project's ignored
+`exports/odrive-v4-power-readable-20260921.pdf`. These local artifacts are not build
+inputs and may be absent in a fresh checkout. The committed schematic remains
+exportable with standard KiCad; the one-off field-placement tool extension and
+its limits are recorded in [LOG](LOG.md).
+
 ## Outstanding work
 
 The next implementation milestone, once implementation resumes, is a complete
@@ -162,7 +214,8 @@ CORE_PROTECTIONS_OK or WAKE_PROTECTIONS_OK inputs to demonstrate arming.
 Follow validation gates V1–V7 in the architecture study: netlist/physical-pin
 review and worst-case budgets, controller fixture, limited-energy rail/fault and
 switching tests, then control loops and full-envelope physical qualification.
-No such implementation or physical test is performed in this consolidation.
+The presentation review did not implement those missing circuits or perform
+physical tests.
 
 C300–C302 are labelled DNP in their values and assembly notes, but the current
 Konnect component editor does not expose native schematic population flags.
@@ -172,7 +225,7 @@ The nominal 0 Ω input links and 47 Ω/470 pF output filters are provisional.
 
 Other remaining gates include exact passive MPNs and voltage-bias derating,
 procurement, force/Kelvin land qualification, board mounting, creepage/clearance,
-stackup, thermal vias, fault-threshold coordination, schematic field layout,
+stackup, thermal vias, fault-threshold coordination,
 library parity and silkscreen. No Gerber/assembly release, fabrication order,
 motor test or 56 V energization is authorized by this checkpoint.
 
@@ -202,7 +255,7 @@ parts, qualification and fresh assembly eligibility.
 
 | JSON | Role and identified consumer |
 |---|---|
-| [v4-power-circuits.json](../spec/v4-power-circuits.json) | Intended modular component **list**, including `reference`, `sheet`, `lib_id`, `value`, `footprint`, `nets` (`null` for NC), schematic placement and optional fields. Local `.scratch/modular-implementation/build_*.py` scripts used it for construction; `audit_saved_power.py` compares refs/values/footprints/nets with exported XML. Do not replay builders. No tracked standalone consumer of this format was found. |
+| [v4-power-circuits.json](../spec/v4-power-circuits.json) | Intended modular component **list**, including `reference`, `sheet`, `lib_id`, `value`, `footprint`, `nets` (`null` for NC), original construction placement and optional fields. Live schematic positions are now authoritative for presentation. Local `.scratch/modular-implementation/build_*.py` scripts used it for construction; `audit_saved_power.py` compares refs/values/footprints/nets with exported XML. Do not replay builders. No tracked standalone consumer of this format was found. |
 | [v4-power-checkpoint.json](../spec/v4-power-checkpoint.json) | Recorded results and source hashes, produced by local `save_checkpoint.py`; older `update_checkpoint.py` also rewrites it and contains obsolete prose updates. Neither is a current resume command. `base_commit` is pre-rebase provenance; nested hashes identify individual runs. |
 | [v4-mono-56v-pin-contract.json](../spec/v4-mono-56v-pin-contract.json) | Mono `scope` plus component **map** keyed by reference; functions/types/fields/nets/NC assertions consumed by `check_pin_contract.py`. Its `--contract` option does **not** make the differently shaped modular JSON compatible. |
 | [v4-mono-56v-brake-load.json](../spec/v4-mono-56v-brake-load.json) | Conditional loads, OC and mounting assumptions consumed by `analyze_brake_load.py --spec`; preserves screening/release boundaries. |

@@ -1,198 +1,1253 @@
 (kicad_sch
-	(version 20250610)
-	(generator "konnect")
+	(version 20260306)
+	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "c29ece42-3112-4e5a-97b0-64cc82c3e81a")
-	(paper "A3")
-	(lib_symbols
+	(paper "A2")
+	(lib_symbols)
+	(junction
+		(at 158.75 69.85)
+		(diameter 0)
+		(uuid "7fb9c3dc-ab07-4c6f-80b7-d02ff7c5b5d8")
+	)
+	(wire
+		(pts
+			(xy 127 69.85)
+			(xy 190.5 69.85)
+		)
+		(uuid "fc7de67a-01b3-4950-b0b7-ea32fb4fa325")
+	)
+	(wire
+		(pts
+			(xy 304.8 92.71)
+			(xy 393.7 92.71)
+		)
+		(uuid "01d55bf6-26ee-45bb-9efb-1a4783bf9d58")
+	)
+	(wire
+		(pts
+			(xy 514.35 92.71)
+			(xy 542.29 92.71)
+		)
+		(uuid "115f2d9e-0cb2-4731-910d-ede976759dac")
+	)
+	(wire
+		(pts
+			(xy 304.8 105.41)
+			(xy 393.7 105.41)
+		)
+		(uuid "3f1e7a5d-6e8b-4ae2-b1fc-222a572d8950")
+	)
+	(wire
+		(pts
+			(xy 514.35 105.41)
+			(xy 542.29 105.41)
+		)
+		(uuid "2fb8e51a-f076-4f17-b110-eee812860555")
+	)
+	(wire
+		(pts
+			(xy 304.8 118.11)
+			(xy 393.7 118.11)
+		)
+		(uuid "c023980d-79ef-45ee-94f2-c110c90b690f")
+	)
+	(wire
+		(pts
+			(xy 514.35 118.11)
+			(xy 542.29 118.11)
+		)
+		(uuid "e3297761-02ae-40e4-8726-5ffa7551826c")
+	)
+	(wire
+		(pts
+			(xy 31.75 218.44)
+			(xy 20.32 218.44)
+		)
+		(uuid "a211385f-acf3-444e-8f08-ef1b41d59705")
+	)
+	(wire
+		(pts
+			(xy 20.32 218.44)
+			(xy 20.32 151.13)
+		)
+		(uuid "9c0f2423-c5b8-4318-80c3-3132a5d5b3cc")
+	)
+	(wire
+		(pts
+			(xy 20.32 151.13)
+			(xy 158.75 151.13)
+		)
+		(uuid "4f58bec6-9bd9-47dd-a243-2d23b2c36d94")
+	)
+	(wire
+		(pts
+			(xy 158.75 151.13)
+			(xy 158.75 69.85)
+		)
+		(uuid "a3aba96c-2b27-4f09-be4b-08b4613c05a2")
+	)
+	(wire
+		(pts
+			(xy 146.05 228.6)
+			(xy 228.6 228.6)
+		)
+		(uuid "1c795029-51c3-4b51-a799-7284e33a4275")
+	)
+	(wire
+		(pts
+			(xy 146.05 266.7)
+			(xy 228.6 266.7)
+		)
+		(uuid "65ec7c43-54f1-4972-80c1-774f085e8968")
+	)
+	(wire
+		(pts
+			(xy 342.9 228.6)
+			(xy 419.1 228.6)
+		)
+		(uuid "90b1b3db-a411-4653-a127-a0158dff6738")
+	)
+	(wire
+		(pts
+			(xy 342.9 270.51)
+			(xy 368.3 270.51)
+		)
+		(uuid "67574c73-0534-4bb0-8c28-93ec4236a954")
+	)
+	(wire
+		(pts
+			(xy 368.3 270.51)
+			(xy 368.3 304.8)
+		)
+		(uuid "228c5a2f-7bbd-430d-9f43-081d4bced667")
+	)
+	(wire
+		(pts
+			(xy 368.3 304.8)
+			(xy 165.1 304.8)
+		)
+		(uuid "d638d949-f9e4-42d8-88cb-8e5f2bbd31b5")
+	)
+	(wire
+		(pts
+			(xy 165.1 304.8)
+			(xy 165.1 363.22)
+		)
+		(uuid "51c92b0f-f0fa-48a2-bbf0-a6b1aa4d646b")
+	)
+	(wire
+		(pts
+			(xy 165.1 363.22)
+			(xy 203.2 363.22)
+		)
+		(uuid "36cbf758-6629-4565-a9e6-a85f19a3a962")
+	)
+	(wire
+		(pts
+			(xy 190.5 154.94)
+			(xy 176.53 154.94)
+		)
+		(uuid "6ee4b09d-9b0b-4f9b-8b91-a50949e9b9d4")
+	)
+	(wire
+		(pts
+			(xy 176.53 154.94)
+			(xy 176.53 342.9)
+		)
+		(uuid "b2398fbb-b474-4661-a843-1bdd9594132b")
+	)
+	(wire
+		(pts
+			(xy 176.53 342.9)
+			(xy 203.2 342.9)
+		)
+		(uuid "d08de059-093a-408b-8f8d-b280f1947ce5")
+	)
+	(wire
+		(pts
+			(xy 304.8 158.75)
+			(xy 381 158.75)
+		)
+		(uuid "c350c93b-beb7-4b87-b1f7-ebf4eba1ca51")
+	)
+	(wire
+		(pts
+			(xy 381 158.75)
+			(xy 381 351.79)
+		)
+		(uuid "b1716800-a864-4e64-9b28-5ad7aa356cb1")
+	)
+	(wire
+		(pts
+			(xy 381 351.79)
+			(xy 419.1 351.79)
+		)
+		(uuid "da910684-172b-498f-82e9-6893c9c4c8cc")
+	)
+	(wire
+		(pts
+			(xy 355.6 334.01)
+			(xy 419.1 334.01)
+		)
+		(uuid "b5c1ff17-ac14-44d4-9ce1-80fbb646d634")
+	)
+	(wire
+		(pts
+			(xy 355.6 342.9)
+			(xy 419.1 342.9)
+		)
+		(uuid "7c750202-0d07-46cc-8a5a-0518343ab62f")
+	)
+	(wire
+		(pts
+			(xy 355.6 369.57)
+			(xy 419.1 369.57)
+		)
+		(uuid "cf2f9533-b9ac-4066-a612-001ecfdcabd6")
+	)
+	(wire
+		(pts
+			(xy 355.6 379.73)
+			(xy 419.1 379.73)
+		)
+		(uuid "75c064f3-d1a7-4c14-8ce7-bf2ed2c41785")
+	)
+	(wire
+		(pts
+			(xy 190.5 91.44)
+			(xy 176.53 91.44)
+		)
+		(uuid "9aa57c93-764d-4da9-889d-9d8edf74cf44")
+	)
+	(wire
+		(pts
+			(xy 190.5 99.06)
+			(xy 176.53 99.06)
+		)
+		(uuid "795f3dac-7007-4204-8ffc-4406e1362660")
+	)
+	(wire
+		(pts
+			(xy 190.5 106.68)
+			(xy 176.53 106.68)
+		)
+		(uuid "538a2805-7486-4106-b602-15e15948672e")
+	)
+	(wire
+		(pts
+			(xy 190.5 114.3)
+			(xy 176.53 114.3)
+		)
+		(uuid "6e486d73-c640-4ab7-afa8-e8874ee6d3f0")
+	)
+	(wire
+		(pts
+			(xy 190.5 121.92)
+			(xy 176.53 121.92)
+		)
+		(uuid "e4a51a20-a2ee-4501-9819-914d9075e3a7")
+	)
+	(wire
+		(pts
+			(xy 190.5 129.54)
+			(xy 176.53 129.54)
+		)
+		(uuid "ce743999-0c59-4289-bed0-1ce7b19f956b")
+	)
+	(wire
+		(pts
+			(xy 514.35 137.16)
+			(xy 542.29 137.16)
+		)
+		(uuid "9fcfb234-a085-48cb-b407-850a4a7effac")
+	)
+	(wire
+		(pts
+			(xy 514.35 144.78)
+			(xy 542.29 144.78)
+		)
+		(uuid "b7a754f2-7cc6-44a0-8657-c3de241fb666")
+	)
+	(wire
+		(pts
+			(xy 514.35 152.4)
+			(xy 542.29 152.4)
+		)
+		(uuid "37593a7f-05a0-4bdd-8e9c-11151d602cde")
+	)
+	(wire
+		(pts
+			(xy 514.35 160.02)
+			(xy 542.29 160.02)
+		)
+		(uuid "491db3c3-9c36-4fa2-8f97-1d5a91a8d18b")
+	)
+	(text "ODRIVE MODULAR / POWER BOARD"
+		(at 31.75 17.78 0)
+		(effects
+			(font
+				(size 2.8 2.8)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "b1b85efd-663d-40ab-9a3e-49873b461cf0")
+	)
+	(text "Follow the visible power, phase and permission paths. Double-click a block for its circuit."
+		(at 31.75 30.48 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "fa005676-d9f6-4f40-8cd1-7eea7f1c9a1d")
+	)
+	(text "Bulk capacitors\nand parked-bus bleed"
+		(at 38.1 100.33 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "933e0c4f-34f2-4b90-b4af-ecf5a71f112d")
+	)
+	(text "12 V / 5 V / 3.3 V\n+ rail supervision"
+		(at 38.1 241.3 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "3dc2765d-aa46-4d4f-a93e-dd9e2bd28f2d")
+	)
+	(text "Input protection and\nprecharge are still missing."
+		(at 31.75 162.56 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left top)
+		)
+		(uuid "99124cf6-5f50-4a76-90a4-ba58a41e12f0")
+	)
+	(text "NOT IMPLEMENTED\nNo autonomous brake circuit."
+		(at 38.1 355.6 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "c43f7ea9-6d62-4154-b6a9-3975cd31a21e")
+	)
+	(text "Controller board absent.\nJ601 is the P-side interface."
+		(at 426.72 251.46 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left top)
+		)
+		(uuid "3951e831-6cff-4192-96ff-f23efc0bcd80")
+	)
+	(text "Draft schematic: representation improved, electrical function unchanged.\nNamed globals carry other cross-sheet signals and common supplies. Missing protection remains a release blocker."
+		(at 31.75 400.05 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left top)
+		)
+		(uuid "c7499ee1-e543-4134-bf9d-391f6bf64107")
+	)
+	(global_label "DCBUS"
+		(shape input)
+		(at 148.16667 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ff39b7a5-0454-4d24-879d-609237b25967")
+	)
+	(global_label "PHASE_A_SW"
+		(shape input)
+		(at 334.43333 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19ad851d-5ce6-40ab-b3f9-f7c7dce584b7")
+	)
+	(global_label "MOTOR_A"
+		(shape input)
+		(at 542.29 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bada4e73-00ba-4ff8-8d0e-2fdcc5834312")
+	)
+	(global_label "PHASE_B_SW"
+		(shape input)
+		(at 334.43333 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "901d5afd-265d-4295-91ce-2d74bc44bf8b")
+	)
+	(global_label "MOTOR_B"
+		(shape input)
+		(at 542.29 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bf62ee37-cbb4-4514-a3d0-a9f8aae4ca4c")
+	)
+	(global_label "PHASE_C_SW"
+		(shape input)
+		(at 334.43333 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ad566a2e-4603-4047-94b4-38fba67f069a")
+	)
+	(global_label "MOTOR_C"
+		(shape input)
+		(at 542.29 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6e3d1a57-7f36-44ce-b644-3554eab8c5c8")
+	)
+	(global_label "P5V"
+		(shape input)
+		(at 173.56667 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "78e233db-fcd4-4b54-92c7-dc347eb60c8a")
+	)
+	(global_label "RAILS_OK"
+		(shape input)
+		(at 173.56667 266.7 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dd74302e-22fe-4b93-aaf1-981f435dfd7e")
+	)
+	(global_label "P5V_C"
+		(shape input)
+		(at 368.3 228.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0bffad74-7159-4068-91ec-e6948d6a4b19")
+	)
+	(global_label "LINK_OK"
+		(shape input)
+		(at 376.76667 334.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "35797778-9900-4a6a-8743-0667304f89e4")
+	)
+	(global_label "WD_OK"
+		(shape input)
+		(at 376.76667 342.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7ece2421-96ab-49fd-91eb-c41ca079e668")
+	)
+	(global_label "ARM_FAULTS_OK"
+		(shape input)
+		(at 376.76667 369.57 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4f376651-1323-4ca2-a315-acb881fcc72b")
+	)
+	(global_label "WAKE_FAULTS_OK"
+		(shape input)
+		(at 376.76667 379.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1de68fde-1ccb-4d5a-b7a1-c38f80374327")
+	)
+	(global_label "P_PWM_AH"
+		(shape input)
+		(at 176.53 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "afc364b0-528a-446a-bce3-4028922a7404")
+	)
+	(global_label "P_PWM_AL"
+		(shape input)
+		(at 176.53 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a715a6c7-8896-4a5d-aeb8-52f60b989050")
+	)
+	(global_label "P_PWM_BH"
+		(shape input)
+		(at 176.53 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "07f2ca32-9ad2-475f-b9c1-c57288ca0b5e")
+	)
+	(global_label "P_PWM_BL"
+		(shape input)
+		(at 176.53 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8ff991c4-9510-45bc-afda-8d1d1c2fcc1f")
+	)
+	(global_label "P_PWM_CH"
+		(shape input)
+		(at 176.53 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2de4afcc-8805-4224-8a2d-f17e5d55d3cc")
+	)
+	(global_label "P_PWM_CL"
+		(shape input)
+		(at 176.53 129.54 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9cebf242-c459-461a-8c88-3dd7faf7574b")
+	)
+	(global_label "IA_A"
+		(shape input)
+		(at 542.29 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5fce40a4-2702-4c1e-9653-f992db3ddc2e")
+	)
+	(global_label "IB_A"
+		(shape input)
+		(at 542.29 144.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "12e88f79-c75e-4f34-ba8e-c3fc65717ef0")
+	)
+	(global_label "IC_A"
+		(shape input)
+		(at 542.29 152.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "82f52abe-ce98-4284-9259-bd759baa4508")
+	)
+	(global_label "IMID_A"
+		(shape input)
+		(at 542.29 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6f321fa2-1be5-4513-8d46-7352e358adc4")
+	)
+	(global_label "POWER_INTERFACE_OK"
+		(shape input)
+		(at 342.9 270.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0d444744-6174-4fc3-a68c-64b608269009")
+	)
+	(global_label "DRV_ENABLE"
+		(shape input)
+		(at 190.5 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a6606d47-1d09-4671-bfc5-5c008d562a0d")
+	)
+	(global_label "DRV_FAULT_N"
+		(shape input)
+		(at 304.8 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4e2432dd-faaa-483c-b2c7-356f647133fa")
 	)
 	(sheet
-    (at 20 35)
-    (size 75 55)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "60c1aacd-56f2-4972-b8fa-40b143a41a46")
-    (property "Sheetname" "DC input and link"
-      (at 20 34.365 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "dc-link.kicad_sch"
-      (at 20 90.635 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "odrive-v4-power"
-        (path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a" (page "2"))
-      )
-    )
-  )
+		(at 203.2 323.85)
+		(size 152.4 63.5)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2e9808b4-1c58-49b2-82a0-1359cc90feaa")
+		(property "Sheetname" "Interface and hardware interlocks"
+			(at 203.2 320.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "interface.kicad_sch"
+			(at 203.2 391.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "POWER_INTERFACE_OK" passive
+			(at 203.2 363.22 180)
+			(uuid "54391277-d456-470b-848c-22d92b55ac3b")
+		)
+		(pin "DRV_ENABLE" passive
+			(at 203.2 342.9 180)
+			(uuid "e0f63cf6-04a2-4856-9c7b-8723ae0c0ad5")
+		)
+		(pin "LINK_OK" passive
+			(at 355.6 334.01 0)
+			(uuid "79032476-6209-4efe-aaef-01eb2c7b9e73")
+		)
+		(pin "WD_OK" passive
+			(at 355.6 342.9 0)
+			(uuid "8e77ede0-7171-4f7d-9629-a9162d4df810")
+		)
+		(pin "ARM_FAULTS_OK" passive
+			(at 355.6 369.57 0)
+			(uuid "4db38f83-82d9-4a63-8f7a-ea968288e688")
+		)
+		(pin "WAKE_FAULTS_OK" passive
+			(at 355.6 379.73 0)
+			(uuid "62b5925a-36f8-4033-bd6d-53a377458a97")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a"
+					(page "7")
+				)
+			)
+		)
+	)
 	(sheet
-    (at 110 35)
-    (size 75 55)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "b514ac62-444e-41ca-a4c6-e07854891c33")
-    (property "Sheetname" "Three-phase bridge"
-      (at 110 34.365 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "bridge.kicad_sch"
-      (at 110 90.635 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "odrive-v4-power"
-        (path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a" (page "3"))
-      )
-    )
-  )
+		(at 31.75 339.09)
+		(size 114.3 48.26)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "423ac3e4-30b1-48fb-ae2f-d3e1bcc7f4eb")
+		(property "Sheetname" "Regenerative brake"
+			(at 31.75 335.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "brake.kicad_sch"
+			(at 31.75 391.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a"
+					(page "5")
+				)
+			)
+		)
+	)
 	(sheet
-    (at 200 35)
-    (size 75 55)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "6cb9e90e-af8e-478d-9f26-d288d96f65ff")
-    (property "Sheetname" "Phase-current acquisition"
-      (at 200 34.365 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "current-sense.kicad_sch"
-      (at 200 90.635 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "odrive-v4-power"
-        (path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a" (page "4"))
-      )
-    )
-  )
+		(at 31.75 44.45)
+		(size 95.25 88.9)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "60c1aacd-56f2-4972-b8fa-40b143a41a46")
+		(property "Sheetname" "DC input and link"
+			(at 31.75 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "dc-link.kicad_sch"
+			(at 31.75 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DCBUS" passive
+			(at 127 69.85 0)
+			(uuid "17bf2856-0cdc-414f-a2a0-3e710975336f")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet
-    (at 20 110)
-    (size 75 55)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "423ac3e4-30b1-48fb-ae2f-d3e1bcc7f4eb")
-    (property "Sheetname" "Regenerative brake"
-      (at 20 109.365 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "brake.kicad_sch"
-      (at 20 165.635 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "odrive-v4-power"
-        (path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a" (page "5"))
-      )
-    )
-  )
+		(at 31.75 190.5)
+		(size 114.3 101.6)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "64bfd6cc-c2a2-4613-b8b0-c0fcce770185")
+		(property "Sheetname" "Auxiliary rails"
+			(at 31.75 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "rails.kicad_sch"
+			(at 31.75 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DCBUS" passive
+			(at 31.75 218.44 180)
+			(uuid "f452b03e-9325-4dda-a0e8-e16f16d2d3a3")
+		)
+		(pin "P5V" passive
+			(at 146.05 228.6 0)
+			(uuid "4b388be7-df36-4e1e-a869-fbcc5925e218")
+		)
+		(pin "RAILS_OK" passive
+			(at 146.05 266.7 0)
+			(uuid "6c5d9e84-e1d1-4d14-a6bd-33bf9c2de30b")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a"
+					(page "6")
+				)
+			)
+		)
+	)
 	(sheet
-    (at 110 110)
-    (size 75 55)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "64bfd6cc-c2a2-4613-b8b0-c0fcce770185")
-    (property "Sheetname" "Auxiliary rails"
-      (at 110 109.365 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "rails.kicad_sch"
-      (at 110 165.635 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "odrive-v4-power"
-        (path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a" (page "6"))
-      )
-    )
-  )
+		(at 419.1 190.5)
+		(size 120.65 101.6)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "677d7285-18a7-4f0c-a7ae-0251fd37ee8d")
+		(property "Sheetname" "Power-control connector"
+			(at 419.1 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "interface-connector.kicad_sch"
+			(at 419.1 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "P5V_C" passive
+			(at 419.1 228.6 180)
+			(uuid "28aea023-320c-4302-b97b-f9151fead284")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a"
+					(page "9")
+				)
+			)
+		)
+	)
 	(sheet
-    (at 200 110)
-    (size 75 55)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "2e9808b4-1c58-49b2-82a0-1359cc90feaa")
-    (property "Sheetname" "Interface and hardware interlocks"
-      (at 200 109.365 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "interface.kicad_sch"
-      (at 200 165.635 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "odrive-v4-power"
-        (path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a" (page "7"))
-      )
-    )
-  )
+		(at 393.7 44.45)
+		(size 120.65 127)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6cb9e90e-af8e-478d-9f26-d288d96f65ff")
+		(property "Sheetname" "Phase-current acquisition"
+			(at 393.7 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "current-sense.kicad_sch"
+			(at 393.7 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_A_SW" passive
+			(at 393.7 92.71 180)
+			(uuid "394e2968-c96d-4497-aa0f-a256aad75193")
+		)
+		(pin "PHASE_B_SW" passive
+			(at 393.7 105.41 180)
+			(uuid "adf5ce98-35ce-4fac-b7ca-293d2346a5c4")
+		)
+		(pin "PHASE_C_SW" passive
+			(at 393.7 118.11 180)
+			(uuid "57d2735c-8e3f-4ac9-b647-23bb730f4436")
+		)
+		(pin "MOTOR_A" passive
+			(at 514.35 92.71 0)
+			(uuid "f852ccb3-40f6-4075-ad45-ecbd127577f7")
+		)
+		(pin "MOTOR_B" passive
+			(at 514.35 105.41 0)
+			(uuid "c0655a8b-09e8-41d8-aa2b-f161c747e0af")
+		)
+		(pin "MOTOR_C" passive
+			(at 514.35 118.11 0)
+			(uuid "eb4380df-bccf-485b-9431-279ee552ee16")
+		)
+		(pin "IA_A" passive
+			(at 514.35 137.16 0)
+			(uuid "b1945fb7-bf30-4951-91a5-98b60691b5c1")
+		)
+		(pin "IB_A" passive
+			(at 514.35 144.78 0)
+			(uuid "a5b4cc85-5964-45ed-a658-82cae45d92a2")
+		)
+		(pin "IC_A" passive
+			(at 514.35 152.4 0)
+			(uuid "3910db34-4c2f-4fac-90a1-f9aa7636572a")
+		)
+		(pin "IMID_A" passive
+			(at 514.35 160.02 0)
+			(uuid "4a427b84-9bfc-45ad-9b16-817903e17be2")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a"
+					(page "4")
+				)
+			)
+		)
+	)
 	(sheet
-    (at 20 185)
-    (size 95 55)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "edd189f4-4896-4f0b-826c-f027f58664a4")
-    (property "Sheetname" "Retained faults and acknowledgement"
-      (at 20 184.365 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "faults.kicad_sch"
-      (at 20 240.635 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "odrive-v4-power"
-        (path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a" (page "8"))
-      )
-    )
-  )
+		(at 228.6 190.5)
+		(size 114.3 101.6)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "86c345cc-c3b8-4fb0-88bc-ba630d3cb095")
+		(property "Sheetname" "Protected controller supply"
+			(at 228.6 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "control-supply.kicad_sch"
+			(at 228.6 295.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "P5V" passive
+			(at 228.6 228.6 180)
+			(uuid "cf0149e1-44f4-4989-aa0a-f7606a9b4a2c")
+		)
+		(pin "RAILS_OK" passive
+			(at 228.6 266.7 180)
+			(uuid "1cbb074a-2f9a-4c5a-bf6b-3eb33e4b849e")
+		)
+		(pin "P5V_C" passive
+			(at 342.9 228.6 0)
+			(uuid "b9cce9c9-0223-4b97-aa6c-35b6652ab044")
+		)
+		(pin "POWER_INTERFACE_OK" passive
+			(at 342.9 270.51 0)
+			(uuid "29766a69-55c6-441c-8a1d-70de02b45a30")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a"
+					(page "10")
+				)
+			)
+		)
+	)
 	(sheet
-    (at 140 185)
-    (size 110 55)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "677d7285-18a7-4f0c-a7ae-0251fd37ee8d")
-    (property "Sheetname" "Power-control connector"
-      (at 140 184.365 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "interface-connector.kicad_sch"
-      (at 140 240.635 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "odrive-v4-power"
-        (path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a" (page "9"))
-      )
-    )
-  )
+		(at 190.5 44.45)
+		(size 114.3 127)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b514ac62-444e-41ca-a4c6-e07854891c33")
+		(property "Sheetname" "Three-phase bridge"
+			(at 190.5 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "bridge.kicad_sch"
+			(at 190.5 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DCBUS" passive
+			(at 190.5 69.85 180)
+			(uuid "cca2e9a3-37b0-4d10-b080-fcbea04ee688")
+		)
+		(pin "DRV_ENABLE" passive
+			(at 190.5 154.94 180)
+			(uuid "ae82321d-9c18-4917-8f95-8a91c246ab19")
+		)
+		(pin "P_PWM_AH" passive
+			(at 190.5 91.44 180)
+			(uuid "70770abd-5329-47b1-97e8-a1248fa4f4b6")
+		)
+		(pin "P_PWM_AL" passive
+			(at 190.5 99.06 180)
+			(uuid "69c3028a-99ac-4a8b-983d-e3af5789042c")
+		)
+		(pin "P_PWM_BH" passive
+			(at 190.5 106.68 180)
+			(uuid "decdd691-344c-423a-9b94-a5f17bd1ccb1")
+		)
+		(pin "P_PWM_BL" passive
+			(at 190.5 114.3 180)
+			(uuid "6a0f4582-feca-427e-8121-7b09c0ccef8e")
+		)
+		(pin "P_PWM_CH" passive
+			(at 190.5 121.92 180)
+			(uuid "b2ccae27-b901-4d2b-a408-63f31b96158b")
+		)
+		(pin "P_PWM_CL" passive
+			(at 190.5 129.54 180)
+			(uuid "0eabb2dd-30fa-4019-9fe7-b95058d648a5")
+		)
+		(pin "PHASE_A_SW" passive
+			(at 304.8 92.71 0)
+			(uuid "f563fe16-ffd4-4a96-904d-765733a61c2f")
+		)
+		(pin "PHASE_B_SW" passive
+			(at 304.8 105.41 0)
+			(uuid "a7ef0c18-ae7d-43e1-b11b-5895e1f76a98")
+		)
+		(pin "PHASE_C_SW" passive
+			(at 304.8 118.11 0)
+			(uuid "7c40c2e7-bc65-4e96-9abb-a3b24cdd26a0")
+		)
+		(pin "DRV_FAULT_N" passive
+			(at 304.8 158.75 0)
+			(uuid "627f24b1-8630-4afa-9909-a419e2ad24d0")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a"
+					(page "3")
+				)
+			)
+		)
+	)
 	(sheet
-    (at 270 185)
-    (size 110 55)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "86c345cc-c3b8-4fb0-88bc-ba630d3cb095")
-    (property "Sheetname" "Protected controller supply"
-      (at 270 184.365 0)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "control-supply.kicad_sch"
-      (at 270 240.635 0)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "odrive-v4-power"
-        (path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a" (page "10"))
-      )
-    )
-  )
+		(at 419.1 323.85)
+		(size 50.8 63.5)
+		(fields_autoplaced)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "edd189f4-4896-4f0b-826c-f027f58664a4")
+		(property "Sheetname" "Retained faults and acknowledgement"
+			(at 419.1 320.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.6 1.6)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "faults.kicad_sch"
+			(at 419.1 391.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DRV_FAULT_N" passive
+			(at 419.1 351.79 180)
+			(uuid "d78cddaa-6d23-4a5c-8426-28ca38515307")
+		)
+		(pin "LINK_OK" passive
+			(at 419.1 334.01 180)
+			(uuid "74ae20fb-db20-4607-9fc0-d15e5eb03c73")
+		)
+		(pin "WD_OK" passive
+			(at 419.1 342.9 180)
+			(uuid "31a8c027-3fda-420f-b6aa-05acf4fcdb33")
+		)
+		(pin "ARM_FAULTS_OK" passive
+			(at 419.1 369.57 180)
+			(uuid "8fcea95c-8759-47ab-b089-8dcc5235a05f")
+		)
+		(pin "WAKE_FAULTS_OK" passive
+			(at 419.1 379.73 180)
+			(uuid "40141172-d650-43a7-9a52-1092842254a1")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a"
+					(page "8")
+				)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
 )

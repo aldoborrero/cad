@@ -1,10 +1,435 @@
 (kicad_sch
-	(version 20250610)
-	(generator "konnect")
+	(version 20260306)
+	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "1672f42f-58bd-4981-aafc-648cb4aaee35")
 	(paper "A2")
 	(lib_symbols
+		(symbol "74xGxx:74LVC1G07"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74LVC1G07"
+				(at 3.81 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single Buffer Gate, Open Drain, Low-Voltage CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Single Gate Buff LVC CMOS Open Drain"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74LVC1G07_0_1"
+				(polyline
+					(pts
+						(xy -7.62 6.35)
+						(xy -7.62 -6.35)
+						(xy 5.08 0)
+						(xy -7.62 6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -1.27)
+						(xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27)
+						(xy -3.81 0)
+						(xy -2.54 -1.27)
+						(xy -1.27 0)
+						(xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74LVC1G07_1_1"
+				(pin free line
+					(at -2.54 -10.16 90)
+					(length 6.35)
+					(name "NC"
+						(effects
+							(font
+								(size 0.762 0.762)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 0 0)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 0 180)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -5.08 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "74xGxx:74LVC1G08"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -5.08 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74LVC1G08"
+				(at 7.62 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single AND Gate, Low-Voltage CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Single Gate AND LVC CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74LVC1G08_0_1"
+				(arc
+					(start 0 5.08)
+					(mid 5.0579 0)
+					(end 0 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08)
+						(xy -7.62 -5.08)
+						(xy -7.62 5.08)
+						(xy 0 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74LVC1G08_1_1"
+				(pin input line
+					(at -15.24 2.54 0)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -2.54 0)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 0 180)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "74xGxx:74LVC1G17"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -221,6 +646,394 @@
 						)
 					)
 					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "74xGxx:74LVC1G32"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -5.08 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74LVC1G32"
+				(at 7.62 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single OR Gate, Low-Voltage CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Single Gate OR LVC CMOS"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT* SG-*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74LVC1G32_0_1"
+				(arc
+					(start -7.62 5.08)
+					(mid -5.838 0)
+					(end -7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 2.54)
+						(xy -6.35 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -2.54)
+						(xy -6.35 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(arc
+					(start 5.08 0)
+					(mid 3.202 -3.202)
+					(end 0 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 5.08)
+					(mid 3.2271 3.2271)
+					(end 5.08 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08)
+						(xy -7.62 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08)
+						(xy -7.62 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "74LVC1G32_1_1"
+				(pin input line
+					(at -15.24 2.54 0)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -15.24 -2.54 0)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 0 180)
+					(length 7.62)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -538,7 +1351,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 0 10.1600 0)
+				(at 0 10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -548,7 +1361,7 @@
 				)
 			)
 			(property "Value" "SN74LVC1G74DCUR"
-				(at 0 -10.1600 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -592,8 +1405,8 @@
 			)
 			(symbol "74LVC1G74DCU_0_1"
 				(rectangle
-					(start -7.6200 -7.6200)
-					(end 7.6200 7.6200)
+					(start -7.62 -7.62)
+					(end 7.62 7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -656,24 +1469,6 @@
 						)
 					)
 				)
-				(pin output line
-					(at 12.7 5.08 180)
-					(length 5.08)
-					(name "Q"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
 				(pin power_in line
 					(at 2.54 -12.7 90)
 					(length 5.08)
@@ -685,6 +1480,24 @@
 						)
 					)
 					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 5.08 180)
+					(length 5.08)
+					(name "Q"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -749,3501 +1562,2040 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "74xGxx:74LVC1G08"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -5.08 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "74LVC1G08"
-				(at 7.62 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Single AND Gate, Low-Voltage CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Single Gate AND LVC CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "74LVC1G08_0_1"
-				(arc
-					(start 0 5.08)
-					(mid 5.0579 0)
-					(end 0 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -5.08)
-						(xy -7.62 -5.08)
-						(xy -7.62 5.08)
-						(xy 0 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "74LVC1G08_1_1"
-				(pin input line
-					(at -15.24 2.54 0)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 -2.54 0)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 0 180)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 10.16 270)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "74xGxx:74LVC1G32"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -5.08 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "74LVC1G32"
-				(at 7.62 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Single OR Gate, Low-Voltage CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Single Gate OR LVC CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT* SG-*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "74LVC1G32_0_1"
-				(arc
-					(start -7.62 5.08)
-					(mid -5.838 0)
-					(end -7.62 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 2.54)
-						(xy -6.35 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 -2.54)
-						(xy -6.35 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(arc
-					(start 5.08 0)
-					(mid 3.202 -3.202)
-					(end 0 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 5.08)
-					(mid 3.2271 3.2271)
-					(end 5.08 0)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 5.08)
-						(xy -7.62 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -5.08)
-						(xy -7.62 -5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "74LVC1G32_1_1"
-				(pin input line
-					(at -15.24 2.54 0)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 -2.54 0)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -10.16 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 12.7 0 180)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 10.16 270)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "74xGxx:74LVC1G07"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "74LVC1G07"
-				(at 3.81 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Single Buffer Gate, Open Drain, Low-Voltage CMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Single Gate Buff LVC CMOS Open Drain"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "74LVC1G07_0_1"
-				(polyline
-					(pts
-						(xy -7.62 6.35)
-						(xy -7.62 -6.35)
-						(xy 5.08 0)
-						(xy -7.62 6.35)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -1.27)
-						(xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 1.27)
-						(xy -3.81 0)
-						(xy -2.54 -1.27)
-						(xy -1.27 0)
-						(xy -2.54 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "74LVC1G07_1_1"
-				(pin free line
-					(at -2.54 -10.16 90)
-					(length 6.35)
-					(name "NC"
-						(effects
-							(font
-								(size 0.762 0.762)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -15.24 0 0)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -5.08 -10.16 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin open_collector line
-					(at 12.7 0 180)
-					(length 7.62)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -5.08 10.16 270)
-					(length 5.08)
-					(name "VCC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+	)
+	(junction
+		(at 69.85 130.81)
+		(diameter 0)
+		(uuid "dbb3e889-37db-46c2-910f-05ed97f35ef6")
+	)
+	(junction
+		(at 69.85 135.89)
+		(diameter 0)
+		(uuid "64f37e1f-d422-4c05-a51e-adcde3531b15")
+	)
+	(junction
+		(at 232.41 349.25)
+		(diameter 0)
+		(uuid "2978f1f7-2985-4e9a-83c5-e9d335a66c5b")
+	)
+	(junction
+		(at 257.81 349.25)
+		(diameter 0)
+		(uuid "20406fd4-03be-415c-933c-37249a8fbff8")
+	)
+	(junction
+		(at 383.54 247.65)
+		(diameter 0)
+		(uuid "c2794b3f-8c64-4a3d-9d96-d900da0d0cca")
+	)
+	(junction
+		(at 440.69 114.3)
+		(diameter 0)
+		(uuid "34eb6bda-f838-4e4d-9cdf-49bdd45e76b1")
+	)
+	(junction
+		(at 441.96 114.3)
+		(diameter 0)
+		(uuid "84c1ebf3-a5e3-4511-b908-8defac3423f3")
+	)
+	(junction
+		(at 425.45 274.32)
+		(diameter 0)
+		(uuid "5f4839bf-25de-40ef-a3df-56eef5fca6f0")
+	)
+	(junction
+		(at 427.99 274.32)
+		(diameter 0)
+		(uuid "427082ac-91b0-4df1-9e37-60fb335a67c0")
 	)
 	(no_connect
-		(at 72.39 54.61)
-		(uuid "03d8c053-b6e5-4b42-b799-d81860551456")
+		(at 265.43 344.17)
+		(uuid "e633119d-2d14-4b82-933a-056bcf9c611f")
 	)
 	(no_connect
-		(at 232.41 64.77)
-		(uuid "87c7c740-3bb8-409f-913d-6fc74e579830")
+		(at 393.7 284.48)
+		(uuid "f6e46775-9614-458f-b199-4f7a37f0e78f")
 	)
 	(no_connect
-		(at 477.52 365.76)
-		(uuid "5b66ce9d-80d1-45ea-be29-37b397e0bebf")
+		(at 403.86 378.46)
+		(uuid "087e0e03-e069-4e4f-848e-cead9295564b")
 	)
 	(wire
 		(pts
-			(xy 67.31 59.69)
-			(xy 64.77 59.69)
+			(xy 95.25 59.69)
+			(xy 95.25 54.61)
 		)
-		(uuid "ab0b6131-eaa4-4be2-acb8-227f24844796")
+		(uuid "66e15f9c-852f-4ea4-ba87-ac9304d3c0b5")
 	)
 	(wire
 		(pts
-			(xy 74.93 69.85)
-			(xy 74.93 72.39)
+			(xy 95.25 54.61)
+			(xy 64.77 54.61)
 		)
-		(uuid "76e9ade6-67bf-41e0-909e-405115888ace")
+		(uuid "df0fd7a9-c8bd-4746-b95f-d9f55e7d13e8")
 	)
 	(wire
 		(pts
-			(xy 90.17 59.69)
-			(xy 92.71 59.69)
+			(xy 64.77 54.61)
+			(xy 64.77 82.55)
 		)
-		(uuid "94a0a52f-9284-4e7d-a5b2-b39e43439ddb")
+		(uuid "9f6c21a0-064c-4553-9155-4f97a29cf9ec")
 	)
 	(wire
 		(pts
-			(xy 74.93 49.53)
-			(xy 74.93 46.99)
+			(xy 95.25 80.01)
+			(xy 95.25 95.25)
 		)
-		(uuid "e73d90b1-2f80-470a-8d10-064b3c0fb429")
+		(uuid "5e9c3079-367f-48fd-8a0d-dff482b6ade3")
 	)
 	(wire
 		(pts
-			(xy 115.57 81.28)
-			(xy 115.57 78.74)
+			(xy 95.25 95.25)
+			(xy 64.77 95.25)
 		)
-		(uuid "592fc53e-3455-415e-ba8f-4866a33beae5")
+		(uuid "9fc1e0fa-9a71-49dd-9d79-e054aae82b8c")
 	)
 	(wire
 		(pts
-			(xy 115.57 88.9)
-			(xy 115.57 91.44)
+			(xy 64.77 95.25)
+			(xy 64.77 90.17)
 		)
-		(uuid "be175cb7-eb2b-41a5-a715-53475fb6bd6c")
+		(uuid "a7c72099-1781-4183-b34d-edfeadcefb59")
 	)
 	(wire
 		(pts
-			(xy 30.48 31.75)
-			(xy 30.48 29.21)
+			(xy 95.25 123.19)
+			(xy 95.25 118.11)
 		)
-		(uuid "7e9c3388-bfd0-4e57-bcf5-91aa5f5d250a")
+		(uuid "40598c8b-5967-4883-a42e-a5b9180d347b")
 	)
 	(wire
 		(pts
-			(xy 30.48 39.37)
-			(xy 30.48 41.91)
+			(xy 95.25 118.11)
+			(xy 64.77 118.11)
 		)
-		(uuid "f72cbdd0-0c1d-4a5d-9252-fbcd87d5b07d")
+		(uuid "8a470041-f452-4bc8-8f2e-27c0dbb26cc3")
 	)
 	(wire
 		(pts
-			(xy 30.48 71.12)
-			(xy 30.48 68.58)
+			(xy 64.77 118.11)
+			(xy 64.77 146.05)
 		)
-		(uuid "8c318386-d217-4173-82cf-440a93477b1d")
+		(uuid "d83c5cbb-9ac3-4130-9439-1747d26b3daf")
 	)
 	(wire
 		(pts
-			(xy 30.48 78.74)
-			(xy 30.48 81.28)
+			(xy 95.25 143.51)
+			(xy 95.25 158.75)
 		)
-		(uuid "9d304684-f35d-46c3-a8c8-2b0d3906acec")
+		(uuid "f25cede1-a7e3-45e8-bd23-81425a18828b")
 	)
 	(wire
 		(pts
-			(xy 30.48 101.6)
-			(xy 30.48 99.06)
+			(xy 95.25 158.75)
+			(xy 64.77 158.75)
 		)
-		(uuid "235e9a47-3a2f-4d0f-b389-08cd1dad2eab")
+		(uuid "666d941e-4505-4302-be92-3c54d538cae1")
 	)
 	(wire
 		(pts
-			(xy 30.48 109.22)
-			(xy 30.48 111.76)
+			(xy 64.77 158.75)
+			(xy 64.77 153.67)
 		)
-		(uuid "271023a8-bcec-434f-b9d2-965351218880")
+		(uuid "3b6d6fe6-ca55-4984-bbb2-fe041452597f")
 	)
 	(wire
 		(pts
-			(xy 207.01 64.77)
-			(xy 204.47 64.77)
+			(xy 204.47 85.09)
+			(xy 204.47 80.01)
 		)
-		(uuid "43dd3c58-50b7-48c8-928b-565df0255bfe")
+		(uuid "60b82b19-325e-47cb-b6df-27552e275541")
 	)
 	(wire
 		(pts
-			(xy 207.01 54.61)
-			(xy 204.47 54.61)
+			(xy 204.47 80.01)
+			(xy 173.99 80.01)
 		)
-		(uuid "d0739f0b-9467-42e0-9e7b-73ca24272baa")
+		(uuid "45386728-d48e-4064-9e00-e8fc0f07100d")
 	)
 	(wire
 		(pts
-			(xy 222.25 72.39)
-			(xy 222.25 74.93)
+			(xy 173.99 80.01)
+			(xy 173.99 107.95)
 		)
-		(uuid "e8cd819e-649c-4caa-be0f-139f4e4e9274")
+		(uuid "2d4bc790-a079-41bd-8862-df0d566264b0")
 	)
 	(wire
 		(pts
-			(xy 232.41 54.61)
-			(xy 234.95 54.61)
+			(xy 204.47 105.41)
+			(xy 204.47 120.65)
 		)
-		(uuid "be2275f5-1417-4121-8eea-6aadeba33572")
+		(uuid "7192a94f-686a-471d-878b-15c4a9d6d7cd")
 	)
 	(wire
 		(pts
-			(xy 217.17 72.39)
-			(xy 217.17 74.93)
+			(xy 204.47 120.65)
+			(xy 173.99 120.65)
 		)
-		(uuid "b00a5189-5c3d-40e9-a1ad-eb67b9bb7842")
+		(uuid "db2357a8-8ba8-406f-b303-586c6a0a2ea7")
 	)
 	(wire
 		(pts
-			(xy 217.17 46.99)
-			(xy 217.17 44.45)
+			(xy 173.99 120.65)
+			(xy 173.99 115.57)
 		)
-		(uuid "5834fec0-aa3d-4052-9ae1-399180005a11")
+		(uuid "0f3278e2-448c-470b-9232-8ff502465026")
 	)
 	(wire
 		(pts
-			(xy 222.25 46.99)
-			(xy 222.25 44.45)
+			(xy 203.2 154.94)
+			(xy 203.2 149.86)
 		)
-		(uuid "41a7b815-16f1-4b8a-927b-e230ffc9d22c")
+		(uuid "f0b09147-51aa-422f-984e-c1224ec3c045")
 	)
 	(wire
 		(pts
-			(xy 260.35 86.36)
-			(xy 260.35 83.82)
+			(xy 203.2 149.86)
+			(xy 172.72 149.86)
 		)
-		(uuid "9edbb1d9-12e6-424e-a70c-9c8c3d29faac")
+		(uuid "0aae6b2e-a2e1-4b71-99e5-a28ee3e15747")
 	)
 	(wire
 		(pts
-			(xy 260.35 93.98)
-			(xy 260.35 96.52)
+			(xy 172.72 149.86)
+			(xy 172.72 177.8)
 		)
-		(uuid "ee2349a7-b272-4457-b885-9d38bda58b9d")
+		(uuid "9161ab2f-83e3-41a3-a5a8-e26435df4f62")
 	)
 	(wire
 		(pts
-			(xy 275.59 40.64)
-			(xy 275.59 38.1)
+			(xy 203.2 175.26)
+			(xy 203.2 190.5)
 		)
-		(uuid "ffbb15a6-5135-4cc3-9bad-2bd3824b32a3")
+		(uuid "b554d80d-a33c-45be-a506-67ae26523e26")
 	)
 	(wire
 		(pts
-			(xy 275.59 48.26)
-			(xy 275.59 50.8)
+			(xy 203.2 190.5)
+			(xy 172.72 190.5)
 		)
-		(uuid "243ed907-28c2-4880-b149-2782dcf2cb13")
+		(uuid "cee79374-7d2f-4c63-b8e6-cbbcb396c0b2")
 	)
 	(wire
 		(pts
-			(xy 64.77 182.88)
-			(xy 62.23 182.88)
+			(xy 172.72 190.5)
+			(xy 172.72 185.42)
 		)
-		(uuid "ff7c6f51-c566-4329-8724-097c84dbf19d")
+		(uuid "05ae1bf9-825d-4876-98c2-ae51399fa899")
 	)
 	(wire
 		(pts
-			(xy 80.01 190.5)
-			(xy 80.01 193.04)
+			(xy 298.45 154.94)
+			(xy 298.45 149.86)
 		)
-		(uuid "c7bbfcbb-4aa4-4784-ad8d-6f3d15ccdceb")
+		(uuid "455f7762-7b8c-40d0-909a-beb76940e0d4")
 	)
 	(wire
 		(pts
-			(xy 92.71 180.34)
-			(xy 95.25 180.34)
+			(xy 298.45 149.86)
+			(xy 267.97 149.86)
 		)
-		(uuid "3b13d49f-0908-4a03-8983-c3bf621e36d9")
+		(uuid "09306184-5539-4339-946f-fb7d889a0c57")
 	)
 	(wire
 		(pts
-			(xy 80.01 170.18)
-			(xy 80.01 167.64)
+			(xy 267.97 149.86)
+			(xy 267.97 177.8)
 		)
-		(uuid "82c22470-9641-4798-be28-7b6f5ec0ac5c")
+		(uuid "6043d935-ffb0-4305-a018-86b9e36a2fa8")
 	)
 	(wire
 		(pts
-			(xy 115.57 200.66)
-			(xy 115.57 198.12)
+			(xy 298.45 175.26)
+			(xy 298.45 190.5)
 		)
-		(uuid "84632b20-b236-478a-ba21-85a21f4e6d01")
+		(uuid "1f50e8f7-369f-47b1-acc1-e6bc9126026b")
 	)
 	(wire
 		(pts
-			(xy 115.57 208.28)
-			(xy 115.57 210.82)
+			(xy 298.45 190.5)
+			(xy 267.97 190.5)
 		)
-		(uuid "0df995e5-ca6b-4dbd-9f0e-20402e0a1bd9")
+		(uuid "f1a9e568-b2a7-4bb7-9abd-e3c1d1122c35")
 	)
 	(wire
 		(pts
-			(xy 204.47 177.8)
-			(xy 201.93 177.8)
+			(xy 267.97 190.5)
+			(xy 267.97 185.42)
 		)
-		(uuid "0118c50a-6896-4bf1-a75e-d9c1c24c8c2a")
+		(uuid "8739af6a-ba9e-4ac4-aa3f-d00ce93208e6")
 	)
 	(wire
 		(pts
-			(xy 204.47 182.88)
-			(xy 201.93 182.88)
+			(xy 393.7 104.14)
+			(xy 393.7 99.06)
 		)
-		(uuid "0c7dfbf7-24c2-456e-af1e-92ca0a038a1d")
+		(uuid "c1388f3d-0044-4f72-b4e1-edbe7481ff8f")
 	)
 	(wire
 		(pts
-			(xy 219.71 190.5)
-			(xy 219.71 193.04)
+			(xy 393.7 99.06)
+			(xy 363.22 99.06)
 		)
-		(uuid "f912a1c3-87c9-4b94-a34c-898556be5ec1")
+		(uuid "57f1f8a5-9e97-4abe-a53d-2a7ca357239d")
 	)
 	(wire
 		(pts
-			(xy 232.41 180.34)
-			(xy 234.95 180.34)
+			(xy 363.22 99.06)
+			(xy 363.22 127)
 		)
-		(uuid "d855ab7f-58e1-4ced-9743-53ebd9699b08")
+		(uuid "809be40a-1a37-4177-93c9-eb921ca3ab19")
 	)
 	(wire
 		(pts
-			(xy 219.71 170.18)
-			(xy 219.71 167.64)
+			(xy 393.7 124.46)
+			(xy 393.7 139.7)
 		)
-		(uuid "8fc9e0f6-ab19-4619-a3e9-ba31bd97cb92")
+		(uuid "6fe8fdc0-357a-4080-a0e0-1e4406b3b48c")
 	)
 	(wire
 		(pts
-			(xy 255.27 200.66)
-			(xy 255.27 198.12)
+			(xy 393.7 139.7)
+			(xy 363.22 139.7)
 		)
-		(uuid "a3ce9af4-e4d2-498b-9502-627d34ce0a75")
+		(uuid "853dde9b-fcc5-496d-a431-27d9b78bc294")
 	)
 	(wire
 		(pts
-			(xy 255.27 208.28)
-			(xy 255.27 210.82)
+			(xy 363.22 139.7)
+			(xy 363.22 134.62)
 		)
-		(uuid "52b23527-a380-4eea-8bec-be74fae63409")
+		(uuid "302f7b7e-6ff1-4a4c-8e0c-6381d6b0d793")
 	)
 	(wire
 		(pts
-			(xy 64.77 276.86)
-			(xy 62.23 276.86)
+			(xy 95.25 237.49)
+			(xy 95.25 232.41)
 		)
-		(uuid "19675881-5687-4042-b2f9-0cf774da0926")
+		(uuid "e34dd5a8-a84b-4ce8-875f-bf19772cd9dd")
 	)
 	(wire
 		(pts
-			(xy 64.77 281.94)
-			(xy 62.23 281.94)
+			(xy 95.25 232.41)
+			(xy 64.77 232.41)
 		)
-		(uuid "f589ca6b-fb1b-4423-b7da-265b119c4471")
+		(uuid "346cb80b-7408-4d00-b7a7-a1b4d6d6e6d2")
 	)
 	(wire
 		(pts
-			(xy 80.01 289.56)
-			(xy 80.01 292.1)
+			(xy 64.77 232.41)
+			(xy 64.77 260.35)
 		)
-		(uuid "b72de7a0-69ef-4d8a-8015-3a385a1774d7")
+		(uuid "cf4e3857-7f45-44d2-b269-b3711fe50216")
 	)
 	(wire
 		(pts
-			(xy 92.71 279.4)
-			(xy 95.25 279.4)
+			(xy 95.25 257.81)
+			(xy 95.25 273.05)
 		)
-		(uuid "a51cf9dc-d933-4797-9a81-987298a346d9")
+		(uuid "5ae34e8e-944a-424b-93eb-59cf274aea47")
 	)
 	(wire
 		(pts
-			(xy 80.01 269.24)
-			(xy 80.01 266.7)
+			(xy 95.25 273.05)
+			(xy 64.77 273.05)
 		)
-		(uuid "9dbf0d3c-6e52-4122-849e-1b093372232d")
+		(uuid "7a9a12d4-c7f9-4c7c-b293-680950590e1c")
 	)
 	(wire
 		(pts
-			(xy 115.57 300.99)
-			(xy 115.57 298.45)
+			(xy 64.77 273.05)
+			(xy 64.77 267.97)
 		)
-		(uuid "15d93df2-d2be-4a46-9806-1c0cdd724487")
+		(uuid "9d35d7a6-d02f-445f-942c-16f0d75bd054")
 	)
 	(wire
 		(pts
-			(xy 115.57 308.61)
-			(xy 115.57 311.15)
+			(xy 95.25 300.99)
+			(xy 95.25 295.91)
 		)
-		(uuid "b3501c02-27ec-4c8a-bcc5-8398ca835a71")
+		(uuid "cbdc65c0-e2c3-4f6a-bfdc-e92d3a9051a3")
 	)
 	(wire
 		(pts
-			(xy 204.47 276.86)
-			(xy 201.93 276.86)
+			(xy 95.25 295.91)
+			(xy 64.77 295.91)
 		)
-		(uuid "c849771e-6e87-4da9-b64c-ce9ed74b4cfe")
+		(uuid "3326e3c0-4aad-4504-b34d-07d5b940ed29")
 	)
 	(wire
 		(pts
-			(xy 204.47 281.94)
-			(xy 201.93 281.94)
+			(xy 64.77 295.91)
+			(xy 64.77 323.85)
 		)
-		(uuid "70916270-c374-4e85-838d-59f27dd8025e")
+		(uuid "ada41ca9-df3e-4af9-835e-601a3065962b")
 	)
 	(wire
 		(pts
-			(xy 219.71 289.56)
-			(xy 219.71 292.1)
+			(xy 95.25 321.31)
+			(xy 95.25 336.55)
 		)
-		(uuid "6a712b30-a9b4-4ed1-a651-95394ed46f7e")
+		(uuid "24b44879-235c-46ff-b91d-dff92d6cebe1")
 	)
 	(wire
 		(pts
-			(xy 232.41 279.4)
-			(xy 234.95 279.4)
+			(xy 95.25 336.55)
+			(xy 64.77 336.55)
 		)
-		(uuid "ccd13876-7d98-4c39-b3a5-f9b75746f56a")
+		(uuid "37b5de6f-8070-41fe-9f43-4119af83c633")
 	)
 	(wire
 		(pts
-			(xy 219.71 269.24)
-			(xy 219.71 266.7)
+			(xy 64.77 336.55)
+			(xy 64.77 331.47)
 		)
-		(uuid "8cdf67a2-4ffd-48c7-a5e5-04ada509536b")
+		(uuid "263725fa-1ebd-435f-afe5-6d0bc5064800")
 	)
 	(wire
 		(pts
-			(xy 255.27 300.99)
-			(xy 255.27 298.45)
+			(xy 228.6 261.62)
+			(xy 228.6 256.54)
 		)
-		(uuid "1910cf7a-3b81-4bf4-bc78-4d6d7f50444c")
+		(uuid "28ef1062-6421-42f3-bc0a-e914cf07010c")
 	)
 	(wire
 		(pts
-			(xy 255.27 308.61)
-			(xy 255.27 311.15)
+			(xy 228.6 256.54)
+			(xy 198.12 256.54)
 		)
-		(uuid "b31691e6-47fd-453d-9ad1-38a46a929ebd")
+		(uuid "d57a05e7-ed26-4a34-b92d-e58a34112c9e")
 	)
 	(wire
 		(pts
-			(xy 335.28 177.8)
-			(xy 332.74 177.8)
+			(xy 198.12 256.54)
+			(xy 198.12 284.48)
 		)
-		(uuid "3613fe7a-ddca-42e4-88a3-ecbd12a7785c")
+		(uuid "9d49cc7b-2a64-4bb6-a2ed-55889f54fdd1")
 	)
 	(wire
 		(pts
-			(xy 335.28 182.88)
-			(xy 332.74 182.88)
+			(xy 228.6 281.94)
+			(xy 228.6 297.18)
 		)
-		(uuid "9340499c-bf35-4d96-a545-40cb9ad9db41")
+		(uuid "e9d8bf98-fdee-409a-85be-1197afc72580")
 	)
 	(wire
 		(pts
-			(xy 350.52 190.5)
-			(xy 350.52 193.04)
+			(xy 228.6 297.18)
+			(xy 198.12 297.18)
 		)
-		(uuid "bbb160e1-ad34-4cfd-9394-5e3cc511607f")
+		(uuid "03bdb9c5-6b1e-41c2-ab7e-f3387cacfb2d")
 	)
 	(wire
 		(pts
-			(xy 363.22 180.34)
-			(xy 365.76 180.34)
+			(xy 198.12 297.18)
+			(xy 198.12 292.1)
 		)
-		(uuid "ba112006-0031-43c4-a325-40f948b56af3")
+		(uuid "389081d0-2463-4944-8de1-b20a12b2b347")
 	)
 	(wire
 		(pts
-			(xy 350.52 170.18)
-			(xy 350.52 167.64)
+			(xy 267.97 339.09)
+			(xy 267.97 334.01)
 		)
-		(uuid "abb2430c-e6ee-4d82-a351-80c45b2df1d8")
+		(uuid "f8db444c-efa7-4556-9f5c-35ae886cba2f")
 	)
 	(wire
 		(pts
-			(xy 384.81 200.66)
-			(xy 384.81 198.12)
+			(xy 267.97 334.01)
+			(xy 242.57 334.01)
 		)
-		(uuid "8743a946-235a-44eb-974c-ea9a21a14ae9")
+		(uuid "abb79adf-90bc-4785-92d5-9548af3c8175")
 	)
 	(wire
 		(pts
-			(xy 384.81 208.28)
-			(xy 384.81 210.82)
+			(xy 242.57 334.01)
+			(xy 242.57 361.95)
 		)
-		(uuid "664bb83b-5393-41fd-a49f-10a3c0d1961e")
+		(uuid "80f6b929-a912-4956-99ef-e598a7f37e1f")
 	)
 	(wire
 		(pts
-			(xy 464.82 227.33)
-			(xy 462.28 227.33)
+			(xy 267.97 359.41)
+			(xy 267.97 374.65)
 		)
-		(uuid "cdc96dcf-fbe9-461a-9b17-a2377863350d")
+		(uuid "04634fd0-1355-463a-9d81-6a3668d914bc")
 	)
 	(wire
 		(pts
-			(xy 464.82 232.41)
-			(xy 462.28 232.41)
+			(xy 267.97 374.65)
+			(xy 242.57 374.65)
 		)
-		(uuid "3f514542-845e-446c-a541-78a86b23b6bb")
+		(uuid "0ad4fcc7-9cb8-4819-9f5f-01031349c5be")
 	)
 	(wire
 		(pts
-			(xy 480.06 240.03)
-			(xy 480.06 242.57)
+			(xy 242.57 374.65)
+			(xy 242.57 369.57)
 		)
-		(uuid "faf558b1-039f-4b27-ad4c-498564b87e1d")
+		(uuid "f586d30e-01b0-4fbd-a9d1-1ca9656b3de8")
 	)
 	(wire
 		(pts
-			(xy 492.76 229.87)
-			(xy 495.3 229.87)
+			(xy 514.35 224.79)
+			(xy 514.35 219.71)
 		)
-		(uuid "9276ddca-b09b-4030-9bd0-9050f889cbe1")
+		(uuid "a7172858-70cb-417a-a68c-0c3c7bf3195a")
 	)
 	(wire
 		(pts
-			(xy 480.06 219.71)
-			(xy 480.06 217.17)
+			(xy 514.35 219.71)
+			(xy 483.87 219.71)
 		)
-		(uuid "c720532b-0211-460d-81e8-d4c8f2763861")
+		(uuid "8078ea41-82af-46fd-9cc1-e138b066434a")
 	)
 	(wire
 		(pts
-			(xy 515.62 251.46)
-			(xy 515.62 248.92)
+			(xy 483.87 219.71)
+			(xy 483.87 247.65)
 		)
-		(uuid "3f6844e1-b0c4-4c57-a894-812bf42659b8")
+		(uuid "46914f6a-be26-4aac-a41f-661048a28d49")
 	)
 	(wire
 		(pts
-			(xy 515.62 259.08)
-			(xy 515.62 261.62)
+			(xy 514.35 245.11)
+			(xy 514.35 260.35)
 		)
-		(uuid "0c0113f3-a052-4f3b-9a76-e54d38511f79")
+		(uuid "ee440f65-1b29-4202-8e1a-71cbddcec36c")
 	)
 	(wire
 		(pts
-			(xy 335.28 57.15)
-			(xy 332.74 57.15)
+			(xy 514.35 260.35)
+			(xy 483.87 260.35)
 		)
-		(uuid "308979f7-020d-4d4b-86ce-1145e4ca64ba")
+		(uuid "66b77cd5-585f-4ff5-b870-4142f091b5b8")
 	)
 	(wire
 		(pts
-			(xy 335.28 62.23)
-			(xy 332.74 62.23)
+			(xy 483.87 260.35)
+			(xy 483.87 255.27)
 		)
-		(uuid "ae5a6c5f-eec7-4c03-80cd-0bbfcdf931e0")
+		(uuid "51726e7d-ef20-49d1-87f5-abf6fcfbe743")
 	)
 	(wire
 		(pts
-			(xy 350.52 69.85)
-			(xy 350.52 72.39)
+			(xy 514.35 288.29)
+			(xy 514.35 283.21)
 		)
-		(uuid "5d4e3c95-824b-46df-adda-28ead7667c84")
+		(uuid "e95e782b-2228-4af7-85b8-4eaefbc03482")
 	)
 	(wire
 		(pts
-			(xy 363.22 59.69)
-			(xy 365.76 59.69)
+			(xy 514.35 283.21)
+			(xy 483.87 283.21)
 		)
-		(uuid "680a060e-cb2f-44db-b69f-e26a40c8806e")
+		(uuid "bed29c3d-f880-4a55-a0a9-f9b057b3c9c8")
 	)
 	(wire
 		(pts
-			(xy 350.52 49.53)
-			(xy 350.52 46.99)
+			(xy 483.87 283.21)
+			(xy 483.87 311.15)
 		)
-		(uuid "b4789efb-1108-44b5-b26c-c6e51a59f871")
+		(uuid "d4cd4338-a542-41f9-8aaf-be59f32d0f62")
 	)
 	(wire
 		(pts
-			(xy 384.81 81.28)
-			(xy 384.81 78.74)
+			(xy 514.35 308.61)
+			(xy 514.35 323.85)
 		)
-		(uuid "9258adb9-19d6-4bbe-82d7-5ca3e3691739")
+		(uuid "3043d0c0-b405-4174-8981-bffd40fbcea3")
 	)
 	(wire
 		(pts
-			(xy 384.81 88.9)
-			(xy 384.81 91.44)
+			(xy 514.35 323.85)
+			(xy 483.87 323.85)
 		)
-		(uuid "388d62cf-4367-4894-b15f-03e06d9cbc08")
+		(uuid "01419ca0-ea77-4f6b-8504-1d6b85d6db31")
 	)
 	(wire
 		(pts
-			(xy 335.28 121.92)
-			(xy 332.74 121.92)
+			(xy 483.87 323.85)
+			(xy 483.87 318.77)
 		)
-		(uuid "21c19d01-2cf0-4065-a9fa-29d7f0c56f98")
+		(uuid "540b929a-1ea3-47b7-a8a6-58f55ea3dc6c")
 	)
 	(wire
 		(pts
-			(xy 335.28 127)
-			(xy 332.74 127)
+			(xy 514.35 334.01)
+			(xy 514.35 328.93)
 		)
-		(uuid "b3beac5b-5ec4-4cf1-8123-cca3db5af9d9")
+		(uuid "3801b92e-4277-460f-b4d1-c76139ad2513")
 	)
 	(wire
 		(pts
-			(xy 350.52 134.62)
-			(xy 350.52 137.16)
+			(xy 514.35 328.93)
+			(xy 483.87 328.93)
 		)
-		(uuid "c9947fd4-fbe9-423a-bbdb-87e81dc615e5")
+		(uuid "aa383864-b16b-403d-bb8e-08351e2a2688")
 	)
 	(wire
 		(pts
-			(xy 363.22 124.46)
-			(xy 365.76 124.46)
+			(xy 483.87 328.93)
+			(xy 483.87 356.87)
 		)
-		(uuid "0be0fbf4-beaa-4ecd-87c5-ff85b574f77e")
+		(uuid "5c997649-8cc7-46f1-9971-20d09a213968")
 	)
 	(wire
 		(pts
-			(xy 350.52 114.3)
-			(xy 350.52 111.76)
+			(xy 514.35 354.33)
+			(xy 514.35 369.57)
 		)
-		(uuid "09486a74-a158-4d57-9eaa-02ce769e23fa")
+		(uuid "6f9429ea-75b6-400c-9544-372dc6d9e747")
 	)
 	(wire
 		(pts
-			(xy 384.81 146.05)
-			(xy 384.81 143.51)
+			(xy 514.35 369.57)
+			(xy 483.87 369.57)
 		)
-		(uuid "378e231b-eb87-4633-be6a-3d186cec0132")
+		(uuid "79dd29dd-6775-4787-b09d-f809048f96e3")
 	)
 	(wire
 		(pts
-			(xy 384.81 153.67)
-			(xy 384.81 156.21)
+			(xy 483.87 369.57)
+			(xy 483.87 364.49)
 		)
-		(uuid "7cb39799-6792-441c-8539-7d3bc6cff000")
+		(uuid "54a7a5ac-7aa9-47e1-a789-dc54afae147f")
 	)
 	(wire
 		(pts
-			(xy 464.82 92.71)
-			(xy 462.28 92.71)
+			(xy 401.32 358.14)
+			(xy 401.32 353.06)
 		)
-		(uuid "00ad7d89-9d19-48ea-952a-c48244368963")
+		(uuid "a7b406e4-ba2b-4314-92ce-37408180b7c5")
 	)
 	(wire
 		(pts
-			(xy 464.82 97.79)
-			(xy 462.28 97.79)
+			(xy 401.32 353.06)
+			(xy 375.92 353.06)
 		)
-		(uuid "5a53bba9-2e1e-475d-b529-775b658e8552")
+		(uuid "9dbc7f22-eb3a-4ab9-9eaa-da47c7c3d1c1")
 	)
 	(wire
 		(pts
-			(xy 480.06 105.41)
-			(xy 480.06 107.95)
+			(xy 375.92 353.06)
+			(xy 375.92 381)
 		)
-		(uuid "d812967d-fee8-404b-9587-ef6868839310")
+		(uuid "3b39b6be-f20f-43c5-a5f7-3a4fd2716b74")
 	)
 	(wire
 		(pts
-			(xy 492.76 95.25)
-			(xy 495.3 95.25)
+			(xy 401.32 378.46)
+			(xy 401.32 393.7)
 		)
-		(uuid "f0996ef8-4ebf-49f4-8a60-6573a7f464c6")
+		(uuid "4cf4512a-e745-424d-a978-78fef8651348")
 	)
 	(wire
 		(pts
-			(xy 480.06 85.09)
-			(xy 480.06 82.55)
+			(xy 401.32 393.7)
+			(xy 375.92 393.7)
 		)
-		(uuid "974784f4-80af-4652-8746-ea812cd07c6d")
+		(uuid "b382129d-a004-408f-84dc-35516ee79bd2")
 	)
 	(wire
 		(pts
-			(xy 515.62 115.57)
-			(xy 515.62 113.03)
+			(xy 375.92 393.7)
+			(xy 375.92 388.62)
 		)
-		(uuid "4cd96544-b7ef-49d1-8e17-6baf95a05da7")
+		(uuid "77b48dd2-f1f7-4d98-ae6e-c35aa8b6282e")
 	)
 	(wire
 		(pts
-			(xy 515.62 123.19)
-			(xy 515.62 125.73)
+			(xy 107.95 69.85)
+			(xy 165.1 69.85)
 		)
-		(uuid "099f9e67-5ed7-4eda-9414-6f1cf8862a2e")
+		(uuid "c1d54cdf-839f-4c74-8ee6-4bc72b73a84b")
 	)
 	(wire
 		(pts
-			(xy 64.77 353.06)
-			(xy 62.23 353.06)
+			(xy 165.1 69.85)
+			(xy 165.1 92.71)
 		)
-		(uuid "ffe1718f-615c-43c0-8d8c-7c0a896410dd")
+		(uuid "7d9ec3ee-2f84-49cb-bda4-40584425e4de")
 	)
 	(wire
 		(pts
-			(xy 64.77 358.14)
-			(xy 62.23 358.14)
+			(xy 165.1 92.71)
+			(xy 189.23 92.71)
 		)
-		(uuid "86842b92-b067-44d2-9fc4-c6e2da73026f")
+		(uuid "ec8a7f75-e3e0-4bec-a0bf-5a5d9e263d7e")
 	)
 	(wire
 		(pts
-			(xy 80.01 365.76)
-			(xy 80.01 368.3)
+			(xy 107.95 133.35)
+			(xy 179.07 133.35)
 		)
-		(uuid "d583058f-68f3-496a-93e7-7f7c5be9af5d")
+		(uuid "423eb0f2-1e66-407b-b033-3a765758e950")
 	)
 	(wire
 		(pts
-			(xy 92.71 355.6)
-			(xy 95.25 355.6)
+			(xy 179.07 133.35)
+			(xy 179.07 97.79)
 		)
-		(uuid "cca775a7-3278-474f-8fdf-53d9180f0810")
+		(uuid "a5126353-3f91-4a4c-bfb2-9eb39753be8a")
 	)
 	(wire
 		(pts
-			(xy 80.01 345.44)
-			(xy 80.01 342.9)
+			(xy 179.07 97.79)
+			(xy 189.23 97.79)
 		)
-		(uuid "4a65f303-f118-4b63-aa28-284e4143e633")
+		(uuid "60436443-591f-4638-85f7-04f57b15e93c")
 	)
 	(wire
 		(pts
-			(xy 115.57 375.92)
-			(xy 115.57 373.38)
+			(xy 215.9 165.1)
+			(xy 264.16 165.1)
 		)
-		(uuid "eec6b624-455b-4c88-b30e-03a5ef170b47")
+		(uuid "82443781-87d2-4d6f-9b61-dd436af8b6f6")
 	)
 	(wire
 		(pts
-			(xy 115.57 383.54)
-			(xy 115.57 386.08)
+			(xy 264.16 165.1)
+			(xy 264.16 167.64)
 		)
-		(uuid "9842f2cb-5b80-4aff-95c7-7dfd60eba497")
+		(uuid "ef2ff9cf-8c85-49b7-850e-9df6e771942d")
 	)
 	(wire
 		(pts
-			(xy 204.47 353.06)
-			(xy 201.93 353.06)
+			(xy 264.16 167.64)
+			(xy 283.21 167.64)
 		)
-		(uuid "81b0a38a-c339-48af-89f1-c5988b05f7ba")
+		(uuid "9567fe49-0fd0-41de-a972-90ec18b5e102")
 	)
 	(wire
 		(pts
-			(xy 204.47 358.14)
-			(xy 201.93 358.14)
+			(xy 217.17 95.25)
+			(xy 345.44 95.25)
 		)
-		(uuid "0aef2773-a01f-41bd-8d1e-9c9c271572a3")
+		(uuid "3c813ce0-a2d8-4758-8192-4d35d3a0bd72")
 	)
 	(wire
 		(pts
-			(xy 219.71 365.76)
-			(xy 219.71 368.3)
+			(xy 345.44 95.25)
+			(xy 345.44 111.76)
 		)
-		(uuid "a9f3fa08-0141-4b59-a01d-e6893f62c96a")
+		(uuid "be7232af-64e7-46c9-8bdc-f343c3f410e1")
 	)
 	(wire
 		(pts
-			(xy 232.41 355.6)
-			(xy 234.95 355.6)
+			(xy 345.44 111.76)
+			(xy 378.46 111.76)
 		)
-		(uuid "709b130f-915c-43c5-8119-18b7f9cca52e")
+		(uuid "d259a5e7-f21b-4194-b5f1-05d32bcc6e03")
 	)
 	(wire
 		(pts
-			(xy 219.71 345.44)
-			(xy 219.71 342.9)
+			(xy 311.15 165.1)
+			(xy 355.6 165.1)
 		)
-		(uuid "600b4bd7-f302-44d7-9c38-07a486eebdc8")
+		(uuid "2d635341-134d-4333-b074-b69e69509475")
 	)
 	(wire
 		(pts
-			(xy 255.27 375.92)
-			(xy 255.27 373.38)
+			(xy 355.6 165.1)
+			(xy 355.6 116.84)
 		)
-		(uuid "9bfe7cf0-b7e4-4a68-a9f2-4ca231c4c6c3")
+		(uuid "4d9d7abd-6ac6-4972-969a-6d230ea14e1a")
 	)
 	(wire
 		(pts
-			(xy 255.27 383.54)
-			(xy 255.27 386.08)
+			(xy 355.6 116.84)
+			(xy 378.46 116.84)
 		)
-		(uuid "cbe77489-7f47-4728-bb6a-a80d6ffbd518")
+		(uuid "b65d4c05-e1f0-4de9-adc1-9dbcfae0115f")
 	)
 	(wire
 		(pts
-			(xy 335.28 353.06)
-			(xy 332.74 353.06)
+			(xy 107.95 247.65)
+			(xy 177.8 247.65)
 		)
-		(uuid "fdb67cae-0f45-4356-a369-ed2f74cbab17")
+		(uuid "a4d086da-3772-4682-8074-c3efe9cb04bb")
 	)
 	(wire
 		(pts
-			(xy 335.28 358.14)
-			(xy 332.74 358.14)
+			(xy 177.8 247.65)
+			(xy 177.8 269.24)
 		)
-		(uuid "7c7c47c2-b591-4fb0-8935-35293e5b0f64")
+		(uuid "f527431a-e14b-4e7d-a57c-c413fdaa162f")
 	)
 	(wire
 		(pts
-			(xy 350.52 365.76)
-			(xy 350.52 368.3)
+			(xy 177.8 269.24)
+			(xy 213.36 269.24)
 		)
-		(uuid "5e602223-b8d8-49c3-8045-ca2d5588c5c8")
+		(uuid "f465e757-8f68-4ed9-9e29-1604b26766c3")
 	)
 	(wire
 		(pts
-			(xy 363.22 355.6)
-			(xy 365.76 355.6)
+			(xy 107.95 311.15)
+			(xy 186.69 311.15)
 		)
-		(uuid "ff143df5-d2d5-426d-9300-014d4361ba4d")
+		(uuid "4f121c7c-483e-44b1-bc79-37a3fbddd487")
 	)
 	(wire
 		(pts
-			(xy 350.52 345.44)
-			(xy 350.52 342.9)
+			(xy 186.69 311.15)
+			(xy 186.69 274.32)
 		)
-		(uuid "c2ae8678-3cdb-4e79-822d-a6769f060319")
+		(uuid "df15b432-842b-4e0e-b2ad-3efb021542f1")
 	)
 	(wire
 		(pts
-			(xy 384.81 375.92)
-			(xy 384.81 373.38)
+			(xy 186.69 274.32)
+			(xy 213.36 274.32)
 		)
-		(uuid "32eb2929-f765-483f-8aaf-2ff0389b2c53")
+		(uuid "71b44a7e-8f75-4d51-9f74-22b5736695c7")
 	)
 	(wire
 		(pts
-			(xy 384.81 383.54)
-			(xy 384.81 386.08)
+			(xy 241.3 271.78)
+			(xy 342.9 271.78)
 		)
-		(uuid "a94751bf-1c00-46df-9e72-a2d4dd26779a")
+		(uuid "943985a1-ccd6-494c-ad69-e8351f05313e")
 	)
 	(wire
 		(pts
-			(xy 464.82 355.6)
-			(xy 462.28 355.6)
+			(xy 342.9 271.78)
+			(xy 342.9 274.32)
 		)
-		(uuid "0a72bfbf-a1b4-448e-8ef3-916649e41f07")
+		(uuid "551ca41e-7f89-447f-a5dc-70f26ac88ce9")
 	)
 	(wire
 		(pts
-			(xy 474.98 365.76)
-			(xy 474.98 368.3)
+			(xy 342.9 274.32)
+			(xy 368.3 274.32)
 		)
-		(uuid "f7949409-52e5-4983-8a99-ee85390ece40")
+		(uuid "ef7e61f3-15be-45bc-9ba5-570d361d9ac7")
 	)
 	(wire
 		(pts
-			(xy 492.76 355.6)
-			(xy 495.3 355.6)
+			(xy 80.01 67.31)
+			(xy 69.85 67.31)
 		)
-		(uuid "b70da03b-4f57-4b92-9c9e-acca6630b53e")
+		(uuid "4e386f07-1007-4430-a6ec-c309d0ccb58e")
 	)
 	(wire
 		(pts
-			(xy 474.98 345.44)
-			(xy 474.98 342.9)
+			(xy 80.01 72.39)
+			(xy 69.85 72.39)
 		)
-		(uuid "2dcf419c-dbcb-4726-bd35-9673053e7fbe")
+		(uuid "e25e4b9f-0114-4837-ac69-3acd0647aa38")
 	)
 	(wire
 		(pts
-			(xy 175.26 226.06)
-			(xy 175.26 223.52)
+			(xy 187.96 162.56)
+			(xy 177.8 162.56)
 		)
-		(uuid "a97ac3f3-c9dd-44cb-a86f-133ed421db2a")
+		(uuid "6043665f-468d-4bff-a8a4-568d393cf1db")
 	)
 	(wire
 		(pts
-			(xy 175.26 233.68)
-			(xy 175.26 236.22)
+			(xy 187.96 167.64)
+			(xy 177.8 167.64)
 		)
-		(uuid "d78789ba-6692-4dd7-b934-29d499fb3914")
+		(uuid "5d364360-aa73-4e61-a93f-8c6c490f196e")
 	)
 	(wire
 		(pts
-			(xy 544.83 226.06)
-			(xy 544.83 223.52)
+			(xy 283.21 162.56)
+			(xy 273.05 162.56)
 		)
-		(uuid "8db29586-b5e1-449a-a4ae-d7e9edeb4c8b")
+		(uuid "a2525911-4d84-4988-aa18-bc582ea611cb")
 	)
 	(wire
 		(pts
-			(xy 544.83 233.68)
-			(xy 544.83 236.22)
+			(xy 80.01 245.11)
+			(xy 69.85 245.11)
 		)
-		(uuid "f289e6cf-03ad-4633-b701-4f178528c7fc")
+		(uuid "f4b2b9d1-daed-4238-93dd-670170e8a970")
 	)
 	(wire
 		(pts
-			(xy 279.4 110.49)
-			(xy 279.4 113.03)
+			(xy 80.01 250.19)
+			(xy 69.85 250.19)
 		)
-		(uuid "3dd99fba-6d63-4915-b39c-d768713975d2")
+		(uuid "48481552-4721-4717-9cc8-35b19e708514")
 	)
 	(wire
 		(pts
-			(xy 549.91 279.4)
-			(xy 549.91 281.94)
+			(xy 80.01 308.61)
+			(xy 69.85 308.61)
 		)
-		(uuid "2917da78-a52c-48a9-afeb-63dba1e1ec92")
+		(uuid "71a495de-7528-4411-a4e8-56b16c8d7982")
 	)
 	(wire
 		(pts
-			(xy 554.99 326.39)
-			(xy 554.99 323.85)
+			(xy 80.01 313.69)
+			(xy 69.85 313.69)
 		)
-		(uuid "fbc445ff-3f56-4c31-a14e-a020ab7a39af")
+		(uuid "47127e5a-67e2-4e3d-a1ab-0188193351ff")
 	)
 	(wire
 		(pts
-			(xy 554.99 334.01)
-			(xy 554.99 336.55)
+			(xy 499.11 232.41)
+			(xy 488.95 232.41)
 		)
-		(uuid "da33c149-5f93-4ebe-9fa5-450bd4c4bee5")
+		(uuid "8db6fed1-57c0-4fd3-8895-5c344dea0252")
 	)
 	(wire
 		(pts
-			(xy 299.72 226.06)
-			(xy 299.72 223.52)
+			(xy 499.11 237.49)
+			(xy 488.95 237.49)
 		)
-		(uuid "71cc8219-e2bc-4ff9-958f-8bc2bbe010ff")
+		(uuid "134a1540-e482-41c8-a6a2-7f1d143dfa23")
 	)
 	(wire
 		(pts
-			(xy 299.72 233.68)
-			(xy 299.72 236.22)
+			(xy 499.11 295.91)
+			(xy 488.95 295.91)
 		)
-		(uuid "09cb9e9e-5afd-4986-8d44-9204e0c0e038")
+		(uuid "f60f9671-0ae3-45fe-b384-85080d247885")
 	)
 	(wire
 		(pts
-			(xy 64.77 177.8)
-			(xy 62.23 177.8)
+			(xy 499.11 300.99)
+			(xy 488.95 300.99)
 		)
-		(uuid "f5a7b295-ba5b-4b2c-9239-078aabf73e96")
+		(uuid "182631f2-60e6-47ca-a4d0-fbb8764ed6fe")
 	)
-	(text "RETAINED DISARM: U701 Q clears on rail/link/protection loss and on driver/watchdog faults while ARM_REQ is high.\nACK must rise while disarmed, driver enabled, nFAULT high and watchdog valid. An ACK held high across recovery cannot set Q.\nCORE_PROTECTIONS_OK and WAKE_PROTECTIONS_OK remain pulled low; OC/OV/thermal/brake qualifier circuits are unfinished.\nFAULT_N is open-drain and requires a controller-domain pull-up plus P_ALIVE supervision. No bench/timing validation claimed."
-		(at 55 125 0)
+	(wire
+		(pts
+			(xy 499.11 346.71)
+			(xy 488.95 346.71)
+		)
+		(uuid "db9f2037-5eb9-406b-b693-494cb74768a4")
+	)
+	(wire
+		(pts
+			(xy 391.16 368.3)
+			(xy 381 368.3)
+		)
+		(uuid "76173c78-5ffa-492d-b563-967693d620d7")
+	)
+	(wire
+		(pts
+			(xy 527.05 298.45)
+			(xy 548.64 298.45)
+		)
+		(uuid "72dc88fd-3cd9-4dc0-a114-0bcf6db91cb6")
+	)
+	(wire
+		(pts
+			(xy 548.64 298.45)
+			(xy 548.64 327.66)
+		)
+		(uuid "0766c681-1b82-4b54-879b-1c96b5cb7df3")
+	)
+	(wire
+		(pts
+			(xy 548.64 327.66)
+			(xy 486.41 327.66)
+		)
+		(uuid "78cd2500-58d0-41b3-85c5-66240be75de0")
+	)
+	(wire
+		(pts
+			(xy 486.41 327.66)
+			(xy 486.41 341.63)
+		)
+		(uuid "bd12bdd1-a26b-45b8-acd1-6a9d89c76b9d")
+	)
+	(wire
+		(pts
+			(xy 486.41 341.63)
+			(xy 499.11 341.63)
+		)
+		(uuid "1903f7d2-1125-484d-9ae3-09ca64f80664")
+	)
+	(wire
+		(pts
+			(xy 527.05 234.95)
+			(xy 539.75 234.95)
+		)
+		(uuid "81596e1f-ad73-4929-9e2a-82841177c7bd")
+	)
+	(wire
+		(pts
+			(xy 527.05 344.17)
+			(xy 539.75 344.17)
+		)
+		(uuid "83944c86-1d65-466b-8007-7b81551017bf")
+	)
+	(wire
+		(pts
+			(xy 419.1 368.3)
+			(xy 431.8 368.3)
+		)
+		(uuid "596b586b-4071-408c-bc68-bed05377f8b1")
+	)
+	(wire
+		(pts
+			(xy 48.26 140.97)
+			(xy 48.26 130.81)
+		)
+		(uuid "07148d65-49ed-4d56-a654-aba774a2e817")
+	)
+	(wire
+		(pts
+			(xy 48.26 130.81)
+			(xy 80.01 130.81)
+		)
+		(uuid "c8c8578e-aaec-4c5e-822e-248c9873aff0")
+	)
+	(wire
+		(pts
+			(xy 48.26 148.59)
+			(xy 48.26 153.67)
+		)
+		(uuid "43416a0d-b44f-4d17-b8a3-ecf62514d391")
+	)
+	(wire
+		(pts
+			(xy 27.94 156.21)
+			(xy 27.94 135.89)
+		)
+		(uuid "17e8f9e7-795e-431f-9a6e-654746a51e63")
+	)
+	(wire
+		(pts
+			(xy 27.94 135.89)
+			(xy 80.01 135.89)
+		)
+		(uuid "0d34762f-e371-46ee-8060-06de5feb0035")
+	)
+	(wire
+		(pts
+			(xy 27.94 163.83)
+			(xy 27.94 168.91)
+		)
+		(uuid "f5e48ecc-55c2-4ea0-8728-b2f90e990989")
+	)
+	(wire
+		(pts
+			(xy 208.28 349.25)
+			(xy 260.35 349.25)
+		)
+		(uuid "dfd59bc0-f964-4e84-b9cd-fadbefc1c624")
+	)
+	(wire
+		(pts
+			(xy 200.66 349.25)
+			(xy 189.23 349.25)
+		)
+		(uuid "1e557fa9-fa4d-4e24-94eb-7cf8caf1e66a")
+	)
+	(wire
+		(pts
+			(xy 232.41 364.49)
+			(xy 232.41 349.25)
+		)
+		(uuid "549009ee-1478-4c65-828b-b2fe59a6488e")
+	)
+	(wire
+		(pts
+			(xy 232.41 372.11)
+			(xy 232.41 377.19)
+		)
+		(uuid "e1b94f4f-f911-4b06-a0da-97752e768e25")
+	)
+	(wire
+		(pts
+			(xy 257.81 378.46)
+			(xy 257.81 349.25)
+		)
+		(uuid "3e2254c7-810b-454b-8991-45782c27f212")
+	)
+	(wire
+		(pts
+			(xy 257.81 386.08)
+			(xy 257.81 391.16)
+		)
+		(uuid "3fd90d1b-0e36-4d28-8bef-916bcdc2b775")
+	)
+	(wire
+		(pts
+			(xy 283.21 349.25)
+			(xy 349.25 349.25)
+		)
+		(uuid "7e5aaf83-56c1-4b9a-86a7-442061e96c7b")
+	)
+	(wire
+		(pts
+			(xy 349.25 349.25)
+			(xy 349.25 284.48)
+		)
+		(uuid "228d01f3-0a00-4dfe-bb74-bcad0e419b62")
+	)
+	(wire
+		(pts
+			(xy 349.25 284.48)
+			(xy 368.3 284.48)
+		)
+		(uuid "22de7ac2-93d6-4030-b580-d3752596226f")
+	)
+	(wire
+		(pts
+			(xy 378.46 266.7)
+			(xy 378.46 247.65)
+		)
+		(uuid "99289d2d-c75c-4919-bb2e-e98e60a1b329")
+	)
+	(wire
+		(pts
+			(xy 383.54 266.7)
+			(xy 383.54 247.65)
+		)
+		(uuid "8e8c9837-aebd-429d-b845-8796cec3e6c2")
+	)
+	(wire
+		(pts
+			(xy 378.46 247.65)
+			(xy 419.1 247.65)
+		)
+		(uuid "03625332-befd-4cbe-aed2-2b128514fc60")
+	)
+	(wire
+		(pts
+			(xy 419.1 247.65)
+			(xy 419.1 275.59)
+		)
+		(uuid "208c40ff-7cee-49fa-8b52-e916f026cad9")
+	)
+	(wire
+		(pts
+			(xy 383.54 292.1)
+			(xy 383.54 308.61)
+		)
+		(uuid "c55a84e7-d5df-4b7c-8294-d98470be73ec")
+	)
+	(wire
+		(pts
+			(xy 383.54 308.61)
+			(xy 419.1 308.61)
+		)
+		(uuid "a90eb694-94fa-441e-b214-b4d509e8c95a")
+	)
+	(wire
+		(pts
+			(xy 419.1 308.61)
+			(xy 419.1 283.21)
+		)
+		(uuid "a4b76bac-fd2a-4218-8d92-a77739744458")
+	)
+	(wire
+		(pts
+			(xy 406.4 114.3)
+			(xy 459.74 114.3)
+		)
+		(uuid "7dba1cbe-6feb-4918-906f-2e7f1ab8a317")
+	)
+	(wire
+		(pts
+			(xy 459.74 114.3)
+			(xy 459.74 323.85)
+		)
+		(uuid "3b63c44f-b43e-4208-82d5-90f0badc18b6")
+	)
+	(wire
+		(pts
+			(xy 459.74 323.85)
+			(xy 364.49 323.85)
+		)
+		(uuid "4a6e542b-6367-41a5-b439-81a1ac62b5c9")
+	)
+	(wire
+		(pts
+			(xy 364.49 323.85)
+			(xy 364.49 292.1)
+		)
+		(uuid "0f769865-8603-40ed-ba3d-9299faa25f9b")
+	)
+	(wire
+		(pts
+			(xy 364.49 292.1)
+			(xy 378.46 292.1)
+		)
+		(uuid "47c72653-eaf7-4295-8544-3d8c882dc866")
+	)
+	(wire
+		(pts
+			(xy 440.69 138.43)
+			(xy 440.69 114.3)
+		)
+		(uuid "bc736d08-c7af-4b1c-9ac9-20661abf32f5")
+	)
+	(wire
+		(pts
+			(xy 440.69 146.05)
+			(xy 440.69 151.13)
+		)
+		(uuid "e9f1a034-aaae-4c8d-a415-681bb10efbdb")
+	)
+	(wire
+		(pts
+			(xy 441.96 100.33)
+			(xy 441.96 114.3)
+		)
+		(uuid "82594ba3-4b4c-4743-8811-d9fe5606f436")
+	)
+	(wire
+		(pts
+			(xy 393.7 274.32)
+			(xy 447.04 274.32)
+		)
+		(uuid "b15919e0-0d67-4e6d-979d-b34b19cf5d6c")
+	)
+	(wire
+		(pts
+			(xy 425.45 287.02)
+			(xy 425.45 274.32)
+		)
+		(uuid "e9344ef8-0745-401c-b74e-58d5961fe160")
+	)
+	(wire
+		(pts
+			(xy 425.45 294.64)
+			(xy 425.45 299.72)
+		)
+		(uuid "cc07360e-935a-497f-9b42-71d62701fcdb")
+	)
+	(wire
+		(pts
+			(xy 427.99 232.41)
+			(xy 427.99 274.32)
+		)
+		(uuid "eabf50d4-3c7e-4f5b-a8bb-ecbbf8f06735")
+	)
+	(text "RETAINED FAULT ACKNOWLEDGEMENT"
+		(at 25.4 19.05 0)
 		(effects
 			(font
-				(size 1.1 1.1)
+				(size 2.5 2.5)
+				(bold yes)
 			)
-			(justify left bottom)
+			(justify left top)
 		)
-		(uuid "35ac3047-f963-46e3-ac69-522f9d56be25")
+		(uuid "e2b42596-00a8-44e4-bd43-9b923115825c")
 	)
-	(label "ACK_SENSE"
-		(at 64.77 59.69 180)
+	(text "Clear qualification: a fault removes permission independently of the acknowledgement edge."
+		(at 25.4 34.29 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "5c61622d-adb0-41ae-ae04-50e2aae85a9f")
+	)
+	(text "Protection sources are missing: CORE_PROTECTIONS_OK and WAKE_PROTECTIONS_OK stay pulled low.\nDo not bypass them to demonstrate arming. This drawing preserves the existing Boolean circuit;\nsupply ramps, pulse widths, component faults and physical shutdown are not validated."
+		(at 25.4 396.24 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "b172e720-810e-4fed-8cd8-ed5c608d06f4")
+	)
+	(label "FAULTS_ACKED"
+		(at 488.95 232.41 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "1f694842-7586-42cc-951e-b935be9f1590")
+		(uuid "52c3b8e7-6306-45e8-b496-09591b1fb2c3")
+	)
+	(label "FAULTS_ACKED"
+		(at 488.95 300.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d3d3180d-73b2-43d6-8cd6-9cc0cb7529d6")
+	)
+	(label "FAULTS_ACKED"
+		(at 381 368.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7d0ac7d3-b275-4af8-b528-e3d3969d381a")
+	)
+	(label "FAULTS_ACKED"
+		(at 447.04 274.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e128fbef-38a8-4001-abd4-b94f37475038")
+	)
+	(label "ACK_SENSE"
+		(at 260.35 349.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "83fd1960-ae85-47d9-a719-e9c2b4b845cf")
 	)
 	(label "ACK_LOCAL"
-		(at 92.71 59.69 0)
+		(at 283.21 349.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "88f3cb34-64ce-4b86-b316-4f0785bab7b4")
-	)
-	(label "ACK_SENSE"
-		(at 30.48 41.91 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bfa39c9b-4efb-4653-a7d7-21ad9feda00c")
-	)
-	(label "ACK_SENSE"
-		(at 30.48 68.58 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ee3f0ec3-977e-4f06-bb48-24216a6e8e14")
-	)
-	(label "ACK_SENSE"
-		(at 30.48 99.06 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "247d2536-d59c-4c38-9aae-8b43b07dd488")
-	)
-	(label "ACK_LOCAL"
-		(at 204.47 64.77 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0c27dd32-6b0c-4a10-909a-880c41faf1de")
+		(uuid "23d4085e-f92c-4a2a-95f3-6003152a48ea")
 	)
 	(label "ACK_DATA"
-		(at 204.47 54.61 180)
+		(at 368.3 274.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "1d71ef26-9dc1-4046-9031-8b09da556e49")
-	)
-	(label "FAULTS_ACKED"
-		(at 234.95 54.61 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "34d622dd-677d-44e8-9852-86bdee35e974")
+		(uuid "8526b093-ac88-4e30-9cee-a8bcfdd283d7")
 	)
 	(label "FAULT_CLEAR_OK"
-		(at 217.17 74.93 270)
+		(at 378.46 292.1 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "c1c629cb-3ff9-4e02-9798-8dfff1149057")
-	)
-	(label "FAULTS_ACKED"
-		(at 275.59 38.1 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d56d7757-0499-4a48-9e33-fb913bbf2475")
+		(uuid "99470dd1-3335-464d-a6ec-ad8c8414dd60")
 	)
 	(label "FAULT_RAIL_LINK_OK"
-		(at 95.25 180.34 0)
+		(at 107.95 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "76c1a866-20c3-400d-b331-9f4dcdd8798a")
+		(uuid "9ac18cc0-21e4-4f62-9291-c745c0c69f75")
 	)
 	(label "PROTECTION_INPUTS_OK"
-		(at 234.95 180.34 0)
+		(at 107.95 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6536e2e4-f680-46d2-a4ba-56d97d64bbb2")
+		(uuid "1f705207-45d9-495e-8fc9-8e95e427704d")
 	)
 	(label "DRV_FAULT_IDLE_OK"
-		(at 95.25 279.4 0)
+		(at 215.9 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "4b40af01-8cd4-4ee7-bbba-4e6581389c1b")
-	)
-	(label "DRV_FAULT_IDLE_OK"
-		(at 201.93 281.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dd8afc52-a7d8-4265-9631-4d760e72cb96")
+		(uuid "cf903c56-5b55-458f-8c95-de6e906f5e01")
 	)
 	(label "EXECUTION_IDLE_OK"
-		(at 234.95 279.4 0)
+		(at 311.15 165.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "51a58ed7-8e72-4dd0-9320-8a9cc8be8636")
-	)
-	(label "FAULT_RAIL_LINK_OK"
-		(at 332.74 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2ce06efb-7e32-4625-90d3-8a66e82f1b73")
-	)
-	(label "PROTECTION_INPUTS_OK"
-		(at 332.74 182.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f192a78c-2060-4b96-8e9a-58a1f056058d")
+		(uuid "f89fd29b-dfe3-47e9-bba3-ecd321d54b89")
 	)
 	(label "FAULT_BASE_OK"
-		(at 365.76 180.34 0)
+		(at 217.17 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "b5580c5e-8383-4586-b6d7-9a3c044a8d8c")
-	)
-	(label "FAULT_BASE_OK"
-		(at 462.28 227.33 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c3df79d3-e063-487c-b303-8ef5affaab08")
-	)
-	(label "EXECUTION_IDLE_OK"
-		(at 462.28 232.41 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ebbdae2a-8f2e-4fad-a1fa-65bd6e9ac0d3")
-	)
-	(label "FAULT_CLEAR_OK"
-		(at 495.3 229.87 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "45c0303d-7d32-45bc-ae32-bf088364b2bf")
+		(uuid "cf64647a-b87e-431f-8b0d-529c934814d1")
 	)
 	(label "ACK_DISARMED_WAKE"
-		(at 365.76 59.69 0)
+		(at 107.95 247.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "26c46889-59c6-4aec-b148-d86a302f4304")
+		(uuid "5f48fc80-a5bb-4d0d-aff3-4ccff9baded2")
 	)
 	(label "ACK_EXECUTION_OK"
-		(at 365.76 124.46 0)
+		(at 107.95 311.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "6fd9b4de-df1d-4dfb-8d90-d44411b39f75")
-	)
-	(label "ACK_DISARMED_WAKE"
-		(at 462.28 92.71 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9fa33247-6c5b-4221-9371-a9dcf43a62ed")
-	)
-	(label "ACK_EXECUTION_OK"
-		(at 462.28 97.79 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b6dce7ac-40a2-4ada-8173-174266457dfb")
-	)
-	(label "ACK_DATA"
-		(at 495.3 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5cae7a6f-ea9a-4072-983f-d8aaf447b4f2")
-	)
-	(label "FAULTS_ACKED"
-		(at 62.23 353.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7ec11713-2f5b-4641-b6e0-7d2f47872531")
-	)
-	(label "FAULTS_ACKED"
-		(at 201.93 358.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "043d2e2b-c2c0-43a3-9cf9-387c11ac9f56")
+		(uuid "6d91a85a-aad3-4eff-a24b-522a98b2487b")
 	)
 	(label "WAKE_ACK_OK"
-		(at 234.95 355.6 0)
+		(at 527.05 298.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "d096681b-6e03-4765-ba65-a8261c6e9a06")
-	)
-	(label "WAKE_ACK_OK"
-		(at 332.74 353.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a3a3843c-4956-4699-b870-934092f48d07")
-	)
-	(label "FAULTS_ACKED"
-		(at 462.28 355.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dea1b147-3a83-41d5-b914-47513ef6117c")
-	)
-	(label "FAULT_CLEAR_OK"
-		(at 544.83 223.52 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9f7c7959-b569-4228-ac8e-dd5a568e4b87")
-	)
-	(label "FAULTS_ACKED"
-		(at 279.4 113.03 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "93bc80a1-54f9-4020-9a1c-202532c86124")
-	)
-	(label "FAULT_CLEAR_OK"
-		(at 549.91 281.94 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "595dbd79-107e-4519-8885-0d701a8e7792")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 74.93 72.39 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "eba6c595-d989-4016-8fa1-9de50014b47f")
+		(uuid "a4a78673-eb5f-4e52-b19d-1c481919c1cf")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 74.93 46.99 90)
+		(at 95.25 54.61 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "9e06ad98-4ef9-49ee-86af-b1fcbbde49b8")
+		(uuid "76f4587e-0012-4394-9d33-45f664c60e34")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 95.25 95.25 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4c9d695c-1e44-400a-9c9b-358bfd453d31")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 115.57 78.74 90)
+		(at 95.25 118.11 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "c4cfa568-a419-4d10-8f45-c27cdf1816d0")
+		(uuid "0a2437be-f5e4-431a-9639-64e784679224")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 115.57 91.44 270)
+		(at 95.25 158.75 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "2100d3f8-deff-4881-9d19-0f1416d18fb4")
-	)
-	(global_label "C_FAULT_ACK"
-		(shape input)
-		(at 30.48 29.21 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "66f153b8-a5f1-48fd-9088-777872d50099")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 30.48 81.28 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7c0540d4-cafb-4672-9f46-36aa161bd0c7")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 30.48 111.76 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d21d91c0-dedb-430d-aaa0-07282078ef74")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 222.25 74.93 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7135f4b3-7a49-40f5-8e46-1b88500f9f31")
+		(uuid "6cdabd95-604b-4660-838f-383ce3822a0b")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 217.17 44.45 90)
+		(at 204.47 80.01 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "e888ce97-98c9-47d2-8329-877ab63b70ca")
+		(uuid "61da0e97-d070-4a60-8306-b07a4a97db62")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 204.47 120.65 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dec2c4a1-4c65-48e9-b20e-c07f31533260")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 222.25 44.45 90)
+		(at 203.2 149.86 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "528cf1f6-28e5-4149-8aff-70b245559aac")
+		(uuid "8bd037a0-ce24-439a-b79c-edb6d0e8d2cf")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 203.2 190.5 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "78c34fec-3e24-4996-bfe0-09ff4d8cf8bd")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 260.35 83.82 90)
+		(at 298.45 149.86 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "73388387-0448-4f7b-8f8c-ad6ca70657f0")
+		(uuid "b15a133f-70ed-4659-97db-ea36c4a4e3a8")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 260.35 96.52 270)
+		(at 298.45 190.5 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "c346cbd0-7e1d-4834-8364-a07f38a666bb")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 275.59 50.8 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e0681054-b3c9-431c-927c-31002add9081")
-	)
-	(global_label "LINK_OK"
-		(shape input)
-		(at 62.23 182.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "59439e55-1dae-46b0-ad85-c8e7d9a492ee")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 80.01 193.04 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "32951425-a317-43e6-a8ea-4d5513a580b3")
+		(uuid "600827e1-11a4-4153-ac7e-4b7e4c4d89d4")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 80.01 167.64 90)
+		(at 393.7 99.06 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "5bf4e518-a4d7-4c62-ad29-efdf0439fa4e")
+		(uuid "4ddaf693-6eae-4dc6-b9ea-0e4eb202d014")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 393.7 139.7 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "14cada57-7f27-4a6e-89a4-057733aa32d9")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 115.57 198.12 90)
+		(at 95.25 232.41 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "dde54b54-1125-4a57-94c9-b8c206eab304")
+		(uuid "783ff276-bd2b-4fd4-a757-93423f44cd59")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 115.57 210.82 270)
+		(at 95.25 273.05 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "eb7a2d4e-f59d-4765-ba33-f3bed46d7812")
-	)
-	(global_label "CORE_PROTECTIONS_OK"
-		(shape input)
-		(at 201.93 177.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bfbd2ebb-90a3-4bdd-9f78-9104ecf2ef0f")
-	)
-	(global_label "WAKE_PROTECTIONS_OK"
-		(shape input)
-		(at 201.93 182.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b2bb961f-1364-492e-8688-74bfd34040bd")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 219.71 193.04 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6c60aaa4-f59c-4b94-af07-fc653a4fff83")
+		(uuid "99c528ec-303f-4376-963c-99d58ba3f195")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 219.71 167.64 90)
+		(at 95.25 295.91 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "a4bcd408-aca4-4329-b275-15ce7f8d1412")
+		(uuid "cf975c05-0c1c-4315-af55-7cfd39912efc")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 95.25 336.55 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dc741805-08ef-4b58-85aa-80459c96bfb5")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 255.27 198.12 90)
+		(at 228.6 256.54 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "abce4bf7-6de6-4bdb-bcc2-55b31f36272a")
+		(uuid "ebf3cd43-d338-46b3-8403-11eb92fee91f")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 255.27 210.82 270)
+		(at 228.6 297.18 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "a8bc7ce3-4fdc-4d3f-a07e-0d1a45bb2805")
-	)
-	(global_label "ARM_NOT_REQ"
-		(shape input)
-		(at 62.23 276.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9fc62adc-e183-4eb3-9538-a9092bf1d704")
-	)
-	(global_label "DRV_FAULT_N"
-		(shape input)
-		(at 62.23 281.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "916a30a1-a81f-407d-b32e-ceaddeae94b4")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 80.01 292.1 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9373255f-e01e-47be-95a2-275c5c501a50")
+		(uuid "9da15876-311a-4023-af60-b48eea4e24d8")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 80.01 266.7 90)
+		(at 267.97 334.01 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "eb1fd403-bb79-47db-87e0-bdcb8918171d")
+		(uuid "33099e00-fe44-4c83-bd8f-853caf6b7ae4")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 267.97 374.65 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb865063-17b3-4b11-9da4-73b73b12775b")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 115.57 298.45 90)
+		(at 514.35 219.71 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "226ad78a-b18d-408d-be00-6e0331c3609e")
+		(uuid "b352074d-bb7e-4d78-973f-5c1d2a568c59")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 115.57 311.15 270)
+		(at 514.35 260.35 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "f6fadeda-f722-425e-a15b-5f8544c97dce")
-	)
-	(global_label "WD_WAKE_OK"
-		(shape input)
-		(at 201.93 276.86 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "99a4771b-8bfc-40ea-8843-d7a348894615")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 219.71 292.1 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a48e2902-89b3-4e0c-91d0-b9c34d523518")
+		(uuid "9b90492a-2424-4cac-ac97-1c0a26e2634d")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 219.71 266.7 90)
+		(at 514.35 283.21 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "988d2e24-489d-4abe-85c9-6a8c7cffc7bc")
+		(uuid "c134eb0a-e3b9-415b-ac78-4568adf5b1c9")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 514.35 323.85 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d6b76909-6fe7-4a2d-9a2e-5f9f49d9d446")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 255.27 298.45 90)
+		(at 514.35 328.93 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "92f80ee5-2fff-4b4b-b05f-6b859908c56c")
+		(uuid "c5f9f483-983e-437b-af5e-bde0ca1a48c3")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 255.27 311.15 270)
+		(at 514.35 369.57 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "0610cdd1-9a7a-4414-acdb-938b4573b949")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 350.52 193.04 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2ba01c8e-2d09-45b5-b14f-4a1b621494de")
+		(uuid "6e4ffaea-85df-4e3f-9bd2-7c4458d333c9")
 	)
 	(global_label "P3V3"
 		(shape input)
-		(at 350.52 167.64 90)
+		(at 401.32 353.06 90)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "a69b3f1c-8841-4d9d-9fdb-0ffc9c58cfa0")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 384.81 198.12 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9d6fb3fd-f557-4eff-9911-305bdfb73645")
+		(uuid "39703dd1-8996-4148-9340-12a040620544")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 384.81 210.82 270)
+		(at 401.32 393.7 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "5892646a-8802-41ba-b4b7-5c10a97b1c17")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 480.06 242.57 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "a4a1d957-1c8f-4e2d-82f7-aa698fa7a51b")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 480.06 217.17 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "37ad1121-83a5-4006-b611-d8e974b279d0")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 515.62 248.92 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8612aabb-8261-410f-ab73-59a4d943f51e")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 515.62 261.62 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9d11ba02-09fd-4c83-b7f3-6a50263f9577")
-	)
-	(global_label "ARM_NOT_REQ"
-		(shape input)
-		(at 332.74 57.15 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e1a110c3-4add-411d-887d-6280f5ce6479")
-	)
-	(global_label "DRV_ENABLE"
-		(shape input)
-		(at 332.74 62.23 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "40262ac8-f662-4642-9622-1d38d77cda98")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 350.52 72.39 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "81a9eebe-a9d7-4d26-b188-a48aadde6717")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 350.52 46.99 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c75102ab-ec34-418d-85ee-17e2cd5df2e7")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 384.81 78.74 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2d3070f8-44d1-4ac6-89bc-12d22851cdb5")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 384.81 91.44 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "90ba0bb0-15b6-4338-902d-babd62543d1f")
-	)
-	(global_label "WD_OK"
-		(shape input)
-		(at 332.74 121.92 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e11dfbe0-60c7-475e-b31e-aefb59ad4af1")
-	)
-	(global_label "DRV_FAULT_N"
-		(shape input)
-		(at 332.74 127 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bff66aad-90a8-4cb1-b2aa-c16015de5356")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 350.52 137.16 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4e0a83af-02dc-4c00-81d1-91e46b60910c")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 350.52 111.76 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "48343326-94be-42bf-9259-a205a49d64d1")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 384.81 143.51 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6332990a-d6c1-46dd-8479-06b24f049e9e")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 384.81 156.21 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1d32a7be-42d9-4889-ac74-ca54c8db60bc")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 480.06 107.95 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "17db8bca-6c05-4c14-b36c-58a43f8dd188")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 480.06 82.55 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e66c48ee-86d4-44f2-a54e-d5f04b8ec289")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 515.62 113.03 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "33e43e07-bfed-4108-8741-8bc1d77e0535")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 515.62 125.73 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "14f66189-c55c-442a-b5f8-0bd38c2c94ef")
-	)
-	(global_label "CORE_PROTECTIONS_OK"
-		(shape input)
-		(at 62.23 358.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "96adb0c8-5e2d-4b36-9e21-bf42a35b5014")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 80.01 368.3 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "36997da5-d19d-4d00-8f30-f1d6ee6d124f")
-	)
-	(global_label "ARM_FAULTS_OK"
-		(shape input)
-		(at 95.25 355.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "695b3cbc-1a0a-406e-9f11-e6a8bc63ad93")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 80.01 342.9 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7f0b4259-ffaa-4d9a-8539-c24c0a84f50f")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 115.57 373.38 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "262d484a-2c27-41fc-9571-d31a21ad5307")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 115.57 386.08 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7c48536b-ee98-4afa-bc64-00f88b7a7d72")
-	)
-	(global_label "ARM_NOT_REQ"
-		(shape input)
-		(at 201.93 353.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d04945f6-aa8d-45fe-acb3-be56092b665e")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 219.71 368.3 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e8ae662d-4528-4c4f-831c-31851691f269")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 219.71 342.9 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c1cb972a-5e62-46f3-89ad-9a88ffd9de34")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 255.27 373.38 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "807ccde6-e358-4091-8329-bc5f9380c1a8")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 255.27 386.08 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "ed462964-df9d-4f9a-bcb9-a7310a2b090a")
-	)
-	(global_label "WAKE_PROTECTIONS_OK"
-		(shape input)
-		(at 332.74 358.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "2f3e1e25-097c-4017-a3b9-f3930394464e")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 350.52 368.3 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "69953ff1-cc9e-4c11-81f3-001938d26cd0")
-	)
-	(global_label "WAKE_FAULTS_OK"
-		(shape input)
-		(at 365.76 355.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a5a79cac-5892-49f6-ae52-ab22a257d13d")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 350.52 342.9 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "72d0687c-0e18-4d5b-a029-39e668a73e34")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 384.81 373.38 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3ae32c4a-2f2c-4c66-bb89-ec01c81ed17f")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 384.81 386.08 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "19c77c58-450f-488c-a087-2e3db31467fd")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 474.98 368.3 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "46f449fd-99f8-49f0-855f-632a84a79a82")
-	)
-	(global_label "FAULT_N"
-		(shape input)
-		(at 495.3 355.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2c2552ef-df10-4fe3-8e6a-49601c8b9ec4")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 474.98 342.9 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1a236f99-4841-44ca-9be4-344460b0040a")
-	)
-	(global_label "CORE_PROTECTIONS_OK"
-		(shape input)
-		(at 175.26 223.52 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e31076a7-14dd-4cd0-ae48-ae9930d86cf7")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 175.26 236.22 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "e724a705-0588-4975-b5d8-95a1e99e107f")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 544.83 236.22 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "31f6d3da-8561-410e-bd3f-989414f2d866")
-	)
-	(global_label "P3V3"
-		(shape input)
-		(at 554.99 323.85 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "69a7fae3-8d19-40ed-ba2c-8b3f611b7f13")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 554.99 336.55 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "18e4be50-a6bb-4753-b2a0-5519f61aa366")
-	)
-	(global_label "WAKE_PROTECTIONS_OK"
-		(shape input)
-		(at 299.72 223.52 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4e56af44-3a6e-403d-9747-039f450a1f18")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 299.72 236.22 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "73803dc1-4a4f-4669-b1b0-9f891a13fa7d")
+		(uuid "9b35c990-a153-4bd9-ab6f-e73d518345db")
 	)
 	(global_label "POWER_INTERFACE_OK"
 		(shape input)
-		(at 62.23 177.8 180)
+		(at 69.85 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "ad409e7a-4848-4d23-a29d-6563d0a28446")
+		(uuid "3b10679d-c975-4e65-9901-7dd8af495fdd")
 	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G17")
-		(at 80.01 59.69 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "36771399-5c94-4fbe-871e-1834636f05ea")
-		(property "Reference" "U700"
-			(at 80.01 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+	(global_label "CORE_PROTECTIONS_OK"
+		(shape input)
+		(at 69.85 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "SN74LVC1G17DBVR"
-			(at 80.01 63.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 80.01 59.69 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
-			(at 80.01 59.69 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Schmitt Buffer Gate, Low-Voltage CMOS"
-			(at 80.01 59.69 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U700")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "f7dc1e1f-8130-443b-aee1-55081c12056a")
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 115.57 85.09 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "51d1b0a5-8251-49b3-b30e-05730189980a")
-		(property "Reference" "C700"
-			(at 116.205 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+	(global_label "WAKE_PROTECTIONS_OK"
+		(shape input)
+		(at 69.85 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "100nF 16V X7R"
-			(at 116.205 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 115.57 85.09 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 85.09 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 115.57 85.09 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C700")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "79b565e5-0156-44b2-be1b-f5a8cb585834")
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 30.48 35.56 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "ede7e3be-6861-4fd7-a15f-193d3c947b07")
-		(property "Reference" "R700"
-			(at 32.512 35.56 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(global_label "ARM_NOT_REQ"
+		(shape input)
+		(at 177.8 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "1k"
-			(at 30.48 35.56 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 30.48 35.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 35.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 30.48 35.56 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "R700")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "71007357-b406-4636-bf5e-b2a07d710f3e")
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 30.48 74.93 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "99a08c8d-b8ff-498f-a225-1a132957f24e")
-		(property "Reference" "R701"
-			(at 32.512 74.93 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(global_label "WD_WAKE_OK"
+		(shape input)
+		(at 273.05 162.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "10k"
-			(at 30.48 74.93 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 30.48 74.93 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 74.93 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 30.48 74.93 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "R701")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "cecd4d12-a5a9-4609-8b96-dec1c278908b")
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 30.48 105.41 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f074469a-f2ea-4849-913b-c4ca4ea61ad4")
-		(property "Reference" "C701"
-			(at 31.115 102.87 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+	(global_label "ARM_NOT_REQ"
+		(shape input)
+		(at 69.85 245.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "47pF 50V C0G 5%"
-			(at 31.115 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 30.48 105.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 105.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 30.48 105.41 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C701")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "48596e8d-d2d1-4eb6-bc62-0d18383a4a57")
 	)
-	(symbol
-		(lib_id "odrive-power:74LVC1G74DCU")
-		(at 219.71 59.69 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f1f3e877-d470-459d-b639-641dab675ae7")
-		(property "Reference" "U701"
-			(at 219.71 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(global_label "DRV_ENABLE"
+		(shape input)
+		(at 69.85 250.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "SN74LVC1G74DCUR"
-			(at 219.71 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "odrive-power:TI_DCU0008A"
-			(at 219.71 59.69 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf"
-			(at 219.71 59.69 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 219.71 59.69 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U701")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "5cf92263-3a91-4cc9-9de6-78d6e2d9f07c")
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 260.35 90.17 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8f17df05-1f26-4b66-a804-a789593b9c3d")
-		(property "Reference" "C702"
-			(at 260.985 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+	(global_label "DRV_FAULT_N"
+		(shape input)
+		(at 69.85 313.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "100nF 16V X7R"
-			(at 260.985 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 260.35 90.17 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 90.17 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 260.35 90.17 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C702")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "e214f2fb-e1c4-4cb6-8cbf-b99070bbca02")
 	)
-	(symbol
-		(lib_id "Device:R")
-		(at 275.59 44.45 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "cfbcfda7-36fe-469f-8cca-0c2c8a69eabb")
-		(property "Reference" "R702"
-			(at 277.622 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(global_label "CORE_PROTECTIONS_OK"
+		(shape input)
+		(at 488.95 237.49 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "10k"
-			(at 275.59 44.45 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "ea0ae49b-8617-40c3-8c7d-6d95cd0debc9")
+	)
+	(global_label "ARM_NOT_REQ"
+		(shape input)
+		(at 488.95 295.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 275.59 44.45 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "6dfdb1cb-cf75-42b3-9afa-01ecd80f87b8")
+	)
+	(global_label "WAKE_PROTECTIONS_OK"
+		(shape input)
+		(at 488.95 346.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Datasheet" ""
-			(at 275.59 44.45 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "9e55fa98-8714-4ed9-a548-2706736b3b0f")
+	)
+	(global_label "FAULT_N"
+		(shape input)
+		(at 431.8 368.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Description" "Resistor"
-			(at 275.59 44.45 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "361e32ce-52c4-4ea8-a512-d77cdd1bb7c1")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 48.26 153.67 270)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "R702")
-					(unit 1)
-				)
+		(uuid "15d127b5-cf67-4cf1-96ad-4d2984b7cbf7")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 27.94 168.91 270)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
+		(uuid "2f7a6114-f7a2-405f-950a-23b138f3efe1")
+	)
+	(global_label "C_FAULT_ACK"
+		(shape input)
+		(at 189.23 349.25 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6ec90dac-aa70-4dbd-af8a-bbf8dde0c2d3")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 232.41 377.19 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b73efee8-0f5d-448a-8b3c-1352d69b38d1")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 257.81 391.16 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "49a3626b-796d-40cf-b1cd-40af0e3c4bd8")
+	)
+	(global_label "P3V3"
+		(shape input)
+		(at 378.46 247.65 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0a9307a3-6fc2-4fe2-ae0e-1887cc156196")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 419.1 308.61 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0311b54c-8c74-4c0d-aa71-e8de5fd6d73f")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 440.69 151.13 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e8c3e8d2-195f-4db9-9fd4-a4f6fbd19ed6")
+	)
+	(global_label "GND"
+		(shape input)
+		(at 425.45 299.72 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8a0f5746-d037-47e7-8a4e-c621de5455a3")
+	)
+	(hierarchical_label "DRV_FAULT_N"
+		(shape passive)
+		(at 177.8 167.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c0eb4010-96f0-47f8-9718-be25c4a46f43")
+	)
+	(hierarchical_label "LINK_OK"
+		(shape passive)
+		(at 69.85 72.39 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35ef070f-992a-4058-b71a-def6b9ecf274")
+	)
+	(hierarchical_label "WD_OK"
+		(shape passive)
+		(at 69.85 308.61 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "41389f03-347f-45c7-aaf6-6995fbd83280")
+	)
+	(hierarchical_label "ARM_FAULTS_OK"
+		(shape passive)
+		(at 539.75 234.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "721eb716-c707-4e64-9e19-a30df70e2d5f")
+	)
+	(hierarchical_label "WAKE_FAULTS_OK"
+		(shape passive)
+		(at 539.75 344.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "12769f58-b522-409f-b755-42825808e4bf")
 	)
 	(symbol
 		(lib_id "74xGxx:74LVC1G08")
-		(at 80.01 180.34 0)
+		(at 95.25 69.85 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "031b754f-b227-447c-8860-b53d9ed5f6e4")
 		(property "Reference" "U702"
-			(at 74.93 172.72 0)
+			(at 106.68 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "SN74LVC1G08DBVR"
-			(at 87.63 187.96 0)
+			(at 106.68 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 80.01 180.34 0)
+			(at 95.25 69.85 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4251,8 +3603,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 80.01 180.34 0)
+			(at 95.25 69.85 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4260,17 +3614,42 @@
 			)
 		)
 		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 80.01 180.34 0)
+			(at 95.25 69.85 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "4"
+			(uuid "281b4c9e-b116-491f-bd19-4b5814fc10b7")
+		)
+		(pin "2"
+			(uuid "12d5a8ae-6b52-4419-817c-c623b2cff596")
+		)
+		(pin "3"
+			(uuid "ee3f4ccf-9361-480e-8a42-43a3e25f76ac")
+		)
+		(pin "1"
+			(uuid "23844efc-349e-4e08-92b4-36fd92caaa64")
+		)
+		(pin "5"
+			(uuid "bd5164e3-1522-4840-9d98-417dff699122")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U702")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
 					(reference "U702")
 					(unit 1)
 				)
@@ -4279,136 +3658,17 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 115.57 204.47 0)
+		(at 64.77 149.86 0)
 		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7f7a3d75-843e-4046-abfc-0456966af90d")
-		(property "Reference" "C703"
-			(at 116.205 201.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF 16V X7R"
-			(at 116.205 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 115.57 204.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 204.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 115.57 204.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C703")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G08")
-		(at 219.71 180.34 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "1240c908-adaa-4e78-a986-61c1c79ccc02")
-		(property "Reference" "U703"
-			(at 214.63 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SN74LVC1G08DBVR"
-			(at 227.33 187.96 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 219.71 180.34 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 219.71 180.34 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 219.71 180.34 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U703")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 255.27 204.47 0)
-		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "040e53d3-c04e-4676-8a70-a51968bbd365")
 		(property "Reference" "C704"
-			(at 255.905 201.93 0)
+			(at 67.31 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4417,7 +3677,9 @@
 			)
 		)
 		(property "Value" "100nF 16V X7R"
-			(at 255.905 207.01 0)
+			(at 67.31 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4426,8 +3688,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 255.27 204.47 0)
+			(at 64.77 149.86 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4435,8 +3699,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 204.47 0)
+			(at 64.77 149.86 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4444,17 +3710,33 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 255.27 204.47 0)
+			(at 64.77 149.86 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "a923315d-393e-4ab2-9ec6-db8b084450c1")
+		)
+		(pin "1"
+			(uuid "d973f292-0c5f-4298-9103-e5dfa36b5dae")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C704")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
 					(reference "C704")
 					(unit 1)
 				)
@@ -4462,197 +3744,18 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:74LVC1G32")
-		(at 80.01 279.4 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6df7a647-a140-41e7-a52f-364353bfea2d")
-		(property "Reference" "U704"
-			(at 74.93 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SN74LVC1G32DBVR"
-			(at 87.63 287.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 80.01 279.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g32.pdf"
-			(at 80.01 279.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single OR Gate, Low-Voltage CMOS"
-			(at 80.01 279.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U704")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 115.57 304.8 0)
+		(at 267.97 181.61 0)
 		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "9f0d84ee-d50d-4334-9f97-59f6dd13e4eb")
-		(property "Reference" "C705"
-			(at 116.205 302.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF 16V X7R"
-			(at 116.205 307.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 115.57 304.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 115.57 304.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 115.57 304.8 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C705")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G08")
-		(at 219.71 279.4 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "e398ede0-80ab-48a1-8366-e30e74d87f41")
-		(property "Reference" "U705"
-			(at 214.63 271.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SN74LVC1G08DBVR"
-			(at 227.33 287.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 219.71 279.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 219.71 279.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 219.71 279.4 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U705")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 255.27 304.8 0)
-		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "0caac6e3-8bed-4cbb-af04-26fab2d38106")
 		(property "Reference" "C706"
-			(at 255.905 302.26 0)
+			(at 270.51 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4661,7 +3764,9 @@
 			)
 		)
 		(property "Value" "100nF 16V X7R"
-			(at 255.905 307.34 0)
+			(at 270.51 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4670,8 +3775,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 255.27 304.8 0)
+			(at 267.97 181.61 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4679,8 +3786,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 304.8 0)
+			(at 267.97 181.61 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4688,17 +3797,33 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 255.27 304.8 0)
+			(at 267.97 181.61 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "d5d2a617-e28f-42ea-80e8-3a6a61868f64")
+		)
+		(pin "1"
+			(uuid "608c832e-a078-412b-aa4b-56b1d64335b7")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C706")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
 					(reference "C706")
 					(unit 1)
 				)
@@ -4707,31 +3832,40 @@
 	)
 	(symbol
 		(lib_id "74xGxx:74LVC1G08")
-		(at 350.52 180.34 0)
+		(at 514.35 344.17 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c177097b-b287-47d1-a489-f7d726c19f48")
-		(property "Reference" "U706"
-			(at 345.44 172.72 0)
+		(uuid "0fd3a150-394c-464e-914a-790df57ecc12")
+		(property "Reference" "U713"
+			(at 525.78 331.47 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "SN74LVC1G08DBVR"
-			(at 358.14 187.96 0)
+			(at 525.78 335.28 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 350.52 180.34 0)
+			(at 514.35 344.17 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4739,8 +3873,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 350.52 180.34 0)
+			(at 514.35 344.17 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4748,80 +3884,43 @@
 			)
 		)
 		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 350.52 180.34 0)
+			(at 514.35 344.17 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "4"
+			(uuid "d684f706-d99e-4088-82a5-4939b1e7e6dc")
+		)
+		(pin "2"
+			(uuid "67f6d366-77a0-47f9-9d29-12a7fb45f984")
+		)
+		(pin "1"
+			(uuid "e5f437b7-b840-4b4a-b430-456916fefe77")
+		)
+		(pin "5"
+			(uuid "279dcefb-c124-41fe-ba83-2b061a5fb9e0")
+		)
+		(pin "3"
+			(uuid "76af2c7c-8bef-4516-bf85-1297d02a8bc1")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U706")
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U713")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 384.81 204.47 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f74b4ed4-64ea-4ac0-949a-3344207fb670")
-		(property "Reference" "C707"
-			(at 385.445 201.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF 16V X7R"
-			(at 385.445 207.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 384.81 204.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 384.81 204.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 384.81 204.47 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C707")
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U713")
 					(unit 1)
 				)
 			)
@@ -4829,31 +3928,40 @@
 	)
 	(symbol
 		(lib_id "74xGxx:74LVC1G08")
-		(at 480.06 229.87 0)
+		(at 95.25 133.35 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "77ae9ca0-30f4-4d12-9a1e-492c4dc011cb")
-		(property "Reference" "U707"
-			(at 474.98 222.25 0)
+		(uuid "1240c908-adaa-4e78-a986-61c1c79ccc02")
+		(property "Reference" "U703"
+			(at 106.68 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "SN74LVC1G08DBVR"
-			(at 487.68 237.49 0)
+			(at 106.68 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 480.06 229.87 0)
+			(at 95.25 133.35 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4861,8 +3969,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 480.06 229.87 0)
+			(at 95.25 133.35 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4870,18 +3980,43 @@
 			)
 		)
 		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 480.06 229.87 0)
+			(at 95.25 133.35 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "2abd9c20-215d-460e-9397-09d107325dd2")
+		)
+		(pin "4"
+			(uuid "6e1bab1b-b574-425f-9973-9d0576bbf344")
+		)
+		(pin "1"
+			(uuid "70318646-9bce-4012-9372-e88e491d20f7")
+		)
+		(pin "3"
+			(uuid "a1cdaa71-fe44-4a01-8fd4-411089542941")
+		)
+		(pin "5"
+			(uuid "42ceb0ed-10f2-4b84-ae42-0014277e5dbc")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U707")
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U703")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U703")
 					(unit 1)
 				)
 			)
@@ -4889,258 +4024,17 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 515.62 255.27 0)
+		(at 64.77 327.66 0)
 		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8b9cd1bf-0555-4468-b717-ba48a611fc8e")
-		(property "Reference" "C708"
-			(at 516.255 252.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF 16V X7R"
-			(at 516.255 257.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 515.62 255.27 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 515.62 255.27 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 515.62 255.27 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C708")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G08")
-		(at 350.52 59.69 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7f8d9092-92c8-476c-9450-6aa331fa9b82")
-		(property "Reference" "U708"
-			(at 345.44 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SN74LVC1G08DBVR"
-			(at 358.14 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 350.52 59.69 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 350.52 59.69 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 350.52 59.69 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U708")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 384.81 85.09 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "52c170d6-d9f3-4fd3-a651-fe7484a727f1")
-		(property "Reference" "C709"
-			(at 385.445 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF 16V X7R"
-			(at 385.445 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 384.81 85.09 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 384.81 85.09 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 384.81 85.09 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C709")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G08")
-		(at 350.52 124.46 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d181258b-ec73-40b6-8807-7f2b281611fd")
-		(property "Reference" "U709"
-			(at 345.44 116.84 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SN74LVC1G08DBVR"
-			(at 358.14 132.08 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 350.52 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 350.52 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 350.52 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U709")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 384.81 149.86 0)
-		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "248263b9-12b6-4ca9-a473-ffd31f48245f")
 		(property "Reference" "C710"
-			(at 385.445 147.32 0)
+			(at 67.31 325.12 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5149,7 +4043,9 @@
 			)
 		)
 		(property "Value" "100nF 16V X7R"
-			(at 385.445 152.4 0)
+			(at 67.31 330.2 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5158,8 +4054,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 384.81 149.86 0)
+			(at 64.77 327.66 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5167,8 +4065,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 384.81 149.86 0)
+			(at 64.77 327.66 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5176,17 +4076,33 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 384.81 149.86 0)
+			(at 64.77 327.66 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "8ebe964d-fa66-45a5-bbbd-91a7e8676ef7")
+		)
+		(pin "1"
+			(uuid "782d87eb-ceab-46c5-9496-0ed62415d619")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C710")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
 					(reference "C710")
 					(unit 1)
 				)
@@ -5194,32 +4110,489 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:74LVC1G08")
-		(at 480.06 95.25 0)
+		(lib_id "74xGxx:74LVC1G17")
+		(at 273.05 349.25 0)
 		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "36771399-5c94-4fbe-871e-1834636f05ea")
+		(property "Reference" "U700"
+			(at 284.48 336.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G17DBVR"
+			(at 284.48 340.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 273.05 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
+			(at 273.05 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single Schmitt Buffer Gate, Low-Voltage CMOS"
+			(at 273.05 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "ff9c8d1b-d1fe-44d7-9062-73c648830caf")
+		)
+		(pin "2"
+			(uuid "32e74d9e-873a-42f3-afea-ca3050368c16")
+		)
+		(pin "4"
+			(uuid "701d086d-afaf-4b95-825e-2ab986485c8b")
+		)
+		(pin "5"
+			(uuid "d383d660-dc3e-486b-8d9a-b5ec0792a738")
+		)
+		(pin "3"
+			(uuid "938fc326-ac5e-4329-b4db-89481858eb2f")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U700")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U700")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 198.12 288.29 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3e1eeb44-290b-4440-910b-a6773999e833")
+		(property "Reference" "C711"
+			(at 200.66 285.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 16V X7R"
+			(at 200.66 290.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 198.12 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 198.12 288.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "3396dcad-49fb-4dde-be81-6102e0c70f25")
+		)
+		(pin "1"
+			(uuid "19e94f75-1d58-4b29-994d-394c14e7f1b7")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C711")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C711")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 27.94 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "45846de3-6c1c-4cd5-87e1-f8bcd04c3469")
+		(property "Reference" "R704"
+			(at 31.75 158.115 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 31.75 161.925 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 27.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 27.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "b7a6349c-c87a-468d-946f-b76a60d1e8c0")
+		)
+		(pin "2"
+			(uuid "a0274979-3f84-4ff9-abb0-c2a7af36177b")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "R704")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "R704")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G32")
+		(at 514.35 298.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4945137b-f5ef-4bbf-8baa-25d2e3acdb73")
+		(property "Reference" "U712"
+			(at 525.78 285.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G32DBVR"
+			(at 525.78 289.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 514.35 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g32.pdf"
+			(at 514.35 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single OR Gate, Low-Voltage CMOS"
+			(at 514.35 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "4"
+			(uuid "03333567-66b8-435b-bda7-d861fff84746")
+		)
+		(pin "2"
+			(uuid "0e7f062c-8919-425d-8d94-cabeee0601c3")
+		)
+		(pin "3"
+			(uuid "043c992a-ced3-43a3-ba5d-3953146b82c1")
+		)
+		(pin "5"
+			(uuid "c352c58b-1c8e-4732-af7c-7883adefe80b")
+		)
+		(pin "1"
+			(uuid "c836b308-34ed-4eb2-a5c4-33a2e19db844")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U712")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U712")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 441.96 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4cbdc9ce-b035-4f21-9ea3-4f5d294efc09")
+		(property "Reference" "TP701"
+			(at 441.96 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "FAULT_CLEAR_OK"
+			(at 441.96 97.155 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 441.96 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 441.96 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 441.96 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "1e002745-21c5-4484-8651-d7b1e61c9e36")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "TP701")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "TP701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G08")
+		(at 228.6 271.78 0)
+		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "4d82b1b2-20bc-4b4e-b644-153a2ca0a439")
 		(property "Reference" "U710"
-			(at 474.98 87.63 0)
+			(at 240.03 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "SN74LVC1G08DBVR"
-			(at 487.68 102.87 0)
+			(at 240.03 262.89 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 480.06 95.25 0)
+			(at 228.6 271.78 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5227,8 +4600,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 480.06 95.25 0)
+			(at 228.6 271.78 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5236,17 +4611,42 @@
 			)
 		)
 		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 480.06 95.25 0)
+			(at 228.6 271.78 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "53daaa7c-c7f3-47e2-8038-178e07d7fb9e")
+		)
+		(pin "4"
+			(uuid "36077a43-12c9-45ea-afbe-5a00f85257be")
+		)
+		(pin "5"
+			(uuid "e066c0c0-48ae-42b5-b29b-60f95aa7865f")
+		)
+		(pin "1"
+			(uuid "8d87c2e4-fd5d-4abb-84fa-c5fb530c58c5")
+		)
+		(pin "3"
+			(uuid "9878ca8f-605a-42b3-b96a-a3dea2d26aea")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U710")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
 					(reference "U710")
 					(unit 1)
 				)
@@ -5255,14 +4655,17 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 515.62 119.38 0)
+		(at 242.57 365.76 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3e1eeb44-290b-4440-910b-a6773999e833")
-		(property "Reference" "C711"
-			(at 516.255 116.84 0)
+		(uuid "51d1b0a5-8251-49b3-b30e-05730189980a")
+		(property "Reference" "C700"
+			(at 245.11 363.22 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5271,7 +4674,9 @@
 			)
 		)
 		(property "Value" "100nF 16V X7R"
-			(at 516.255 121.92 0)
+			(at 245.11 368.3 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5280,8 +4685,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 515.62 119.38 0)
+			(at 242.57 365.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5289,8 +4696,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 515.62 119.38 0)
+			(at 242.57 365.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5298,78 +4707,34 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 515.62 119.38 0)
+			(at 242.57 365.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "765d2571-ae5e-4bbb-a5b4-9d832876fbc7")
+		)
+		(pin "2"
+			(uuid "e318c152-8336-462d-ab51-1a03bbcfa00b")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C711")
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C700")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G08")
-		(at 80.01 355.6 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f0b63ce7-09b1-4590-a9f8-3faa8e8412e2")
-		(property "Reference" "U711"
-			(at 74.93 347.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SN74LVC1G08DBVR"
-			(at 87.63 363.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 80.01 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 80.01 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 80.01 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U711")
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C700")
 					(unit 1)
 				)
 			)
@@ -5377,14 +4742,17 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 115.57 379.73 0)
+		(at 64.77 264.16 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "59c27899-ec6d-4a76-b016-126e6f2cea7a")
-		(property "Reference" "C712"
-			(at 116.205 377.19 0)
+		(uuid "52c170d6-d9f3-4fd3-a651-fe7484a727f1")
+		(property "Reference" "C709"
+			(at 67.31 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5393,7 +4761,9 @@
 			)
 		)
 		(property "Value" "100nF 16V X7R"
-			(at 116.205 382.27 0)
+			(at 67.31 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5402,8 +4772,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 115.57 379.73 0)
+			(at 64.77 264.16 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5411,8 +4783,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 379.73 0)
+			(at 64.77 264.16 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5420,78 +4794,34 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 115.57 379.73 0)
+			(at 64.77 264.16 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "7bc0e053-9435-4a72-a013-e6650eda4f42")
+		)
+		(pin "1"
+			(uuid "2a0ee216-14ba-4ebd-abb6-68c4768d0439")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C712")
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C709")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G32")
-		(at 219.71 355.6 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4945137b-f5ef-4bbf-8baa-25d2e3acdb73")
-		(property "Reference" "U712"
-			(at 214.63 347.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SN74LVC1G32DBVR"
-			(at 227.33 363.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 219.71 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g32.pdf"
-			(at 219.71 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single OR Gate, Low-Voltage CMOS"
-			(at 219.71 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U712")
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C709")
 					(unit 1)
 				)
 			)
@@ -5499,136 +4829,17 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 255.27 379.73 0)
+		(at 483.87 360.68 0)
 		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "7eda0e94-a2ad-4310-baef-eac954c473e1")
-		(property "Reference" "C713"
-			(at 255.905 377.19 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF 16V X7R"
-			(at 255.905 382.27 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 255.27 379.73 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 255.27 379.73 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 255.27 379.73 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C713")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "74xGxx:74LVC1G08")
-		(at 350.52 355.6 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "0fd3a150-394c-464e-914a-790df57ecc12")
-		(property "Reference" "U713"
-			(at 345.44 347.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SN74LVC1G08DBVR"
-			(at 358.14 363.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 350.52 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
-			(at 350.52 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single AND Gate, Low-Voltage CMOS"
-			(at 350.52 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U713")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 384.81 379.73 0)
-		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "56c5ccc9-9c14-465d-a951-163a4516b3b0")
 		(property "Reference" "C714"
-			(at 385.445 377.19 0)
+			(at 486.41 358.14 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5637,7 +4848,9 @@
 			)
 		)
 		(property "Value" "100nF 16V X7R"
-			(at 385.445 382.27 0)
+			(at 486.41 363.22 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5646,8 +4859,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 384.81 379.73 0)
+			(at 483.87 360.68 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5655,8 +4870,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 384.81 379.73 0)
+			(at 483.87 360.68 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5664,17 +4881,33 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 384.81 379.73 0)
+			(at 483.87 360.68 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "1e267a97-f6ae-4737-a8ca-3f3382a33035")
+		)
+		(pin "1"
+			(uuid "16a384a2-b00f-43c9-876d-d853c8e1cd1a")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C714")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
 					(reference "C714")
 					(unit 1)
 				)
@@ -5682,75 +4915,18 @@
 		)
 	)
 	(symbol
-		(lib_id "74xGxx:74LVC1G07")
-		(at 480.06 355.6 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "733a6a13-14c1-4ab8-a75c-9b9b40773607")
-		(property "Reference" "U714"
-			(at 480.06 347.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SN74LVC1G07DBVR"
-			(at 483.87 363.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
-			(at 480.06 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf"
-			(at 480.06 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Buffer Gate, Open Drain, Low-Voltage CMOS"
-			(at 480.06 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "U714")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 554.99 330.2 0)
+		(at 483.87 251.46 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "719fa84e-ac88-42a7-9e18-2db0f99527fe")
-		(property "Reference" "C715"
-			(at 555.625 327.66 0)
+		(uuid "59c27899-ec6d-4a76-b016-126e6f2cea7a")
+		(property "Reference" "C712"
+			(at 486.41 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5759,7 +4935,9 @@
 			)
 		)
 		(property "Value" "100nF 16V X7R"
-			(at 555.625 332.74 0)
+			(at 486.41 254 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5768,8 +4946,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 554.99 330.2 0)
+			(at 483.87 251.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5777,8 +4957,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 554.99 330.2 0)
+			(at 483.87 251.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5786,18 +4968,34 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 554.99 330.2 0)
+			(at 483.87 251.46 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "240a65a8-5c29-4d51-bf5c-3f88339864a2")
+		)
+		(pin "1"
+			(uuid "b6efd10d-c80b-4ff4-b00b-68bd82e56c0c")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "C715")
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C712")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C712")
 					(unit 1)
 				)
 			)
@@ -5805,31 +5003,40 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 175.26 229.87 0)
+		(at 48.26 144.78 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "5bb2c7a8-57c1-4c82-9e20-2e781d188500")
 		(property "Reference" "R703"
-			(at 177.292 229.87 90)
+			(at 52.07 142.875 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 175.26 229.87 90)
+			(at 52.07 146.685 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 175.26 229.87 0)
+			(at 48.26 144.78 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5837,8 +5044,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 229.87 0)
+			(at 48.26 144.78 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5846,17 +5055,33 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 175.26 229.87 0)
+			(at 48.26 144.78 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "799d4665-0464-4863-9c08-a230b7e38143")
+		)
+		(pin "1"
+			(uuid "f53b4357-8776-4e9b-b132-4fb39ece9f4f")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "R703")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
 					(reference "R703")
 					(unit 1)
 				)
@@ -5864,32 +5089,137 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 299.72 229.87 0)
+		(lib_id "74xGxx:74LVC1G32")
+		(at 203.2 165.1 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "45846de3-6c1c-4cd5-87e1-f8bcd04c3469")
-		(property "Reference" "R704"
-			(at 301.752 229.87 90)
+		(uuid "6df7a647-a140-41e7-a52f-364353bfea2d")
+		(property "Reference" "U704"
+			(at 214.63 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 299.72 229.87 90)
+		(property "Value" "SN74LVC1G32DBVR"
+			(at 214.63 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 299.72 229.87 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 203.2 165.1 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g32.pdf"
+			(at 203.2 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single OR Gate, Low-Voltage CMOS"
+			(at 203.2 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "957083c4-c823-4724-a606-19db0a2bc5dc")
+		)
+		(pin "3"
+			(uuid "3ee10132-b288-4109-8ec6-6030324f2d32")
+		)
+		(pin "5"
+			(uuid "8c1b917c-9012-417b-889a-b7a1868a2e7d")
+		)
+		(pin "4"
+			(uuid "b7073a21-a2b3-4f29-9c6f-f6581b95cb75")
+		)
+		(pin "2"
+			(uuid "2c148669-16fa-4f11-a608-297d53643092")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U704")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U704")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 375.92 384.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "719fa84e-ac88-42a7-9e18-2db0f99527fe")
+		(property "Reference" "C715"
+			(at 378.46 382.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 16V X7R"
+			(at 378.46 387.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 375.92 384.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5897,27 +5227,507 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 299.72 229.87 0)
+			(at 375.92 384.81 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Resistor"
-			(at 299.72 229.87 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 375.92 384.81 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "c12e1961-d6d7-4db9-bdda-306941a1747d")
+		)
+		(pin "2"
+			(uuid "89c45b84-14e4-4c65-9d04-c639e60090f8")
 		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "R704")
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C715")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C715")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G07")
+		(at 406.4 368.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "733a6a13-14c1-4ab8-a75c-9b9b40773607")
+		(property "Reference" "U714"
+			(at 417.83 355.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G07DBVR"
+			(at 417.83 359.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 406.4 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g07.pdf"
+			(at 406.4 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single Buffer Gate, Open Drain, Low-Voltage CMOS"
+			(at 406.4 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "30f3ef35-b186-427a-97d7-ac68ab11792f")
+		)
+		(pin "1"
+			(uuid "60191270-f799-4c8e-bbac-750fda226bc4")
+		)
+		(pin "3"
+			(uuid "edaa7970-c831-4a0e-a4f2-bcd6852e2833")
+		)
+		(pin "4"
+			(uuid "c9a9a19f-79f6-4521-b385-5890b3d44f58")
+		)
+		(pin "5"
+			(uuid "7fc02b70-0e3e-4498-b663-7de4c7273dde")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U714")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U714")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G08")
+		(at 393.7 114.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "77ae9ca0-30f4-4d12-9a1e-492c4dc011cb")
+		(property "Reference" "U707"
+			(at 405.13 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G08DBVR"
+			(at 405.13 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 393.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+			(at 393.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single AND Gate, Low-Voltage CMOS"
+			(at 393.7 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "5"
+			(uuid "86372b7c-4d63-4d98-a0f7-43ba26971a1a")
+		)
+		(pin "2"
+			(uuid "6619619e-74fe-4b87-8241-2bd2876f5390")
+		)
+		(pin "1"
+			(uuid "77177cdf-f9e4-453e-b7e1-773a5c2bbe17")
+		)
+		(pin "3"
+			(uuid "0a97839e-0594-4847-86ef-3e349acd5a25")
+		)
+		(pin "4"
+			(uuid "92767a75-6a8b-4871-bc31-2f144be65332")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U707")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U707")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 483.87 314.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7eda0e94-a2ad-4310-baef-eac954c473e1")
+		(property "Reference" "C713"
+			(at 486.41 312.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 16V X7R"
+			(at 486.41 317.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 483.87 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 483.87 314.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "e850399e-fcf4-4eed-9c88-f368a3ae9632")
+		)
+		(pin "1"
+			(uuid "116ad684-96a6-4bf2-ba8a-8ad34cdd06c5")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C713")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C713")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 64.77 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7f7a3d75-843e-4046-abfc-0456966af90d")
+		(property "Reference" "C703"
+			(at 67.31 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 16V X7R"
+			(at 67.31 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 64.77 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 64.77 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "5eb6e456-c705-4d78-8921-558f357f120a")
+		)
+		(pin "1"
+			(uuid "e0cff0ea-9172-4522-9625-7a7127b26704")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C703")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C703")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G08")
+		(at 95.25 247.65 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7f8d9092-92c8-476c-9450-6aa331fa9b82")
+		(property "Reference" "U708"
+			(at 106.68 234.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G08DBVR"
+			(at 106.68 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 95.25 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+			(at 95.25 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single AND Gate, Low-Voltage CMOS"
+			(at 95.25 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "4"
+			(uuid "4c8e4356-c9bf-47d4-b8ad-0c2b076a2184")
+		)
+		(pin "1"
+			(uuid "69e0cbe9-6e3a-4e62-b0ce-caf96af2ecd0")
+		)
+		(pin "5"
+			(uuid "0e1d6a7a-e78c-4e4a-bd9d-9725ec2f8167")
+		)
+		(pin "3"
+			(uuid "cf953128-4d7b-4a59-adc3-9e4d7ae10529")
+		)
+		(pin "2"
+			(uuid "598366c3-1079-4f70-9f42-77d6791fff9a")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U708")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U708")
 					(unit 1)
 				)
 			)
@@ -5925,31 +5735,40 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 544.83 229.87 0)
+		(at 440.69 142.24 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "847d1eb8-51c8-4dbd-b102-3c0a9bb7a778")
 		(property "Reference" "R705"
-			(at 546.862 229.87 90)
+			(at 444.5 140.335 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "10k"
-			(at 544.83 229.87 90)
+			(at 444.5 144.145 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 544.83 229.87 0)
+			(at 440.69 142.24 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5957,8 +5776,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 544.83 229.87 0)
+			(at 440.69 142.24 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5966,17 +5787,33 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 544.83 229.87 0)
+			(at 440.69 142.24 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "8dee43af-fcf1-4d19-aa6f-0832c3195bd6")
+		)
+		(pin "2"
+			(uuid "b18ad525-05a4-4efb-aa42-e3053e833031")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "R705")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
 					(reference "R705")
 					(unit 1)
 				)
@@ -5984,32 +5821,41 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 279.4 110.49 0)
+		(lib_id "Device:C")
+		(at 363.22 130.81 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e848e00d-d5cf-4c1a-a907-52cbdf5bf787")
-		(property "Reference" "TP700"
-			(at 279.4 103.632 0)
+		(uuid "8b9cd1bf-0555-4468-b717-ba48a611fc8e")
+		(property "Reference" "C708"
+			(at 365.76 128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "FAULTS_ACKED"
-			(at 279.4 105.41 0)
+		(property "Value" "100nF 16V X7R"
+			(at 365.76 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 279.4 110.49 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 363.22 130.81 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6017,27 +5863,681 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 279.4 110.49 0)
+			(at 363.22 130.81 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "test point"
-			(at 279.4 110.49 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 363.22 130.81 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "2deb46d7-1027-4f86-b722-22c17de0b113")
+		)
+		(pin "2"
+			(uuid "e779dc87-c967-4c39-abb6-42d818818e8e")
 		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "TP700")
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C708")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C708")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 419.1 279.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8f17df05-1f26-4b66-a804-a789593b9c3d")
+		(property "Reference" "C702"
+			(at 421.64 276.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 16V X7R"
+			(at 421.64 281.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 419.1 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 419.1 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 419.1 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "eba0ee28-d6da-4ffc-aed3-273dfa55bff7")
+		)
+		(pin "2"
+			(uuid "94d378d3-3f09-47db-a6fb-ed531fee41ae")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C702")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 232.41 368.3 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "99a08c8d-b8ff-498f-a225-1a132957f24e")
+		(property "Reference" "R701"
+			(at 236.22 366.395 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 236.22 370.205 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 232.41 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 232.41 368.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "ba292287-91ab-41ea-8aae-73b174bb0e91")
+		)
+		(pin "1"
+			(uuid "ff1be308-b22c-4f3d-b896-ba1ee65caa3e")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "R701")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "R701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 172.72 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9f0d84ee-d50d-4334-9f97-59f6dd13e4eb")
+		(property "Reference" "C705"
+			(at 175.26 179.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 16V X7R"
+			(at 175.26 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 172.72 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 172.72 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "d4cb3938-2f04-4c15-9a03-d5c314993b85")
+		)
+		(pin "2"
+			(uuid "ef38bea7-909a-40f2-9c88-1acbf9336cea")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C705")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C705")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G08")
+		(at 204.47 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c177097b-b287-47d1-a489-f7d726c19f48")
+		(property "Reference" "U706"
+			(at 215.9 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G08DBVR"
+			(at 215.9 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 204.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+			(at 204.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single AND Gate, Low-Voltage CMOS"
+			(at 204.47 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "87949440-f169-4013-8004-584116fcc3e7")
+		)
+		(pin "2"
+			(uuid "3597ef3e-af37-48fe-943c-b9ab38b859de")
+		)
+		(pin "4"
+			(uuid "81ef1e5a-9161-4377-9f1b-8d0f88d069c2")
+		)
+		(pin "3"
+			(uuid "360d4f0e-1ceb-4fa6-a505-efc9de4cd52c")
+		)
+		(pin "5"
+			(uuid "95e37e6c-9e21-4f9a-b0e7-43eaad69a2c7")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U706")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U706")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 425.45 290.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cfbcfda7-36fe-469f-8cca-0c2c8a69eabb")
+		(property "Reference" "R702"
+			(at 429.26 288.925 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 429.26 292.735 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 425.45 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 425.45 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 425.45 290.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "468d8b84-c116-4de0-9231-c8fc1c4da049")
+		)
+		(pin "2"
+			(uuid "0b7d1a8c-f51e-4199-867f-b1ab8763c5b0")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "R702")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "R702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G08")
+		(at 95.25 311.15 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d181258b-ec73-40b6-8807-7f2b281611fd")
+		(property "Reference" "U709"
+			(at 106.68 298.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G08DBVR"
+			(at 106.68 302.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 95.25 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+			(at 95.25 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single AND Gate, Low-Voltage CMOS"
+			(at 95.25 311.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "4"
+			(uuid "9dad4def-51a7-4a5c-9ea3-c4e63d2b2b31")
+		)
+		(pin "3"
+			(uuid "96bdf1f3-8935-470b-b0f9-43dddf42c48d")
+		)
+		(pin "2"
+			(uuid "96483218-bc01-46f7-9b7c-fc5e5d2f4f3c")
+		)
+		(pin "1"
+			(uuid "fe5e9f47-aa27-4fa6-bc22-cf68bd9a9a93")
+		)
+		(pin "5"
+			(uuid "bdb77697-62ab-4671-a35d-9b2d7f8e08bd")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U709")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U709")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G08")
+		(at 298.45 165.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e398ede0-80ab-48a1-8366-e30e74d87f41")
+		(property "Reference" "U705"
+			(at 309.88 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G08DBVR"
+			(at 309.88 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 298.45 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+			(at 298.45 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single AND Gate, Low-Voltage CMOS"
+			(at 298.45 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "4"
+			(uuid "7a0c45e5-ff84-4482-ba29-14c17fa4a5c9")
+		)
+		(pin "1"
+			(uuid "0a8fa97d-fa3e-4c68-8a63-1e1874ce432e")
+		)
+		(pin "2"
+			(uuid "4387e649-1f32-49e6-be79-8a623a0ed4ae")
+		)
+		(pin "3"
+			(uuid "aae2cba1-e4b2-4a9a-bade-6d92d1440be6")
+		)
+		(pin "5"
+			(uuid "47cb336c-fa1e-4816-b61a-50ce307dca06")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U705")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U705")
 					(unit 1)
 				)
 			)
@@ -6045,22 +6545,27 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 549.91 279.4 0)
+		(at 427.99 232.41 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4cbdc9ce-b035-4f21-9ea3-4f5d294efc09")
-		(property "Reference" "TP701"
-			(at 549.91 272.542 0)
+		(uuid "e848e00d-d5cf-4c1a-a907-52cbdf5bf787")
+		(property "Reference" "TP700"
+			(at 427.99 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "FAULT_CLEAR_OK"
-			(at 549.91 274.32 0)
+		(property "Value" "FAULTS_ACKED"
+			(at 427.99 229.235 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6068,8 +6573,10 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 549.91 279.4 0)
+			(at 427.99 232.41 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6077,8 +6584,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 549.91 279.4 0)
+			(at 427.99 232.41 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6086,18 +6595,491 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 549.91 279.4 0)
+			(at 427.99 232.41 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "b7991dcd-f159-4a79-87bd-8addde8b900f")
+		)
 		(instances
 			(project "faults"
-				(path "1672f42f-58bd-4981-aafc-648cb4aaee35"
-					(reference "TP701")
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "TP700")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "TP700")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 204.47 349.25 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ede7e3be-6861-4fd7-a15f-193d3c947b07")
+		(property "Reference" "R700"
+			(at 204.47 344.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1k"
+			(at 204.47 354.33 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 204.47 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 204.47 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 204.47 349.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "7a5c3b41-9a25-4e8b-b2c9-10ef076779bb")
+		)
+		(pin "2"
+			(uuid "65b17ef9-2e7c-4ef4-a68d-d5dcfa2d4e22")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "R700")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "R700")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 257.81 382.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f074469a-f2ea-4849-913b-c4ca4ea61ad4")
+		(property "Reference" "C701"
+			(at 260.35 379.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47pF 50V C0G 5%"
+			(at 260.35 384.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 257.81 382.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 382.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 257.81 382.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "4a036feb-8a28-4ae7-8631-c0d86101eb30")
+		)
+		(pin "2"
+			(uuid "c54806ac-2f4b-44f3-b682-c2f7f53ea02d")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C701")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "74xGxx:74LVC1G08")
+		(at 514.35 234.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f0b63ce7-09b1-4590-a9f8-3faa8e8412e2")
+		(property "Reference" "U711"
+			(at 525.78 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G08DBVR"
+			(at 525.78 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 514.35 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g08.pdf"
+			(at 514.35 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single AND Gate, Low-Voltage CMOS"
+			(at 514.35 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "5"
+			(uuid "151e4331-2ec8-43cf-a5fd-1b6d9c35376b")
+		)
+		(pin "1"
+			(uuid "9529dcb4-3876-4140-822d-0868738103c6")
+		)
+		(pin "2"
+			(uuid "c47e18b0-cc8b-4690-8a79-c628607cdce7")
+		)
+		(pin "4"
+			(uuid "c04ff27c-a536-4f90-b5f6-34077aed0de7")
+		)
+		(pin "3"
+			(uuid "66e3a3ba-9475-41cb-9bf1-b1b2502b16b9")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U711")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U711")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "odrive-power:74LVC1G74DCU")
+		(at 381 279.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f1f3e877-d470-459d-b639-641dab675ae7")
+		(property "Reference" "U701"
+			(at 392.43 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SN74LVC1G74DCUR"
+			(at 392.43 270.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "odrive-power:TI_DCU0008A"
+			(at 381 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g74.pdf"
+			(at 381 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 381 279.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "3"
+			(uuid "a0638bb9-f956-4cb3-85b4-0eac3de3d6e3")
+		)
+		(pin "1"
+			(uuid "90f6980d-8ecd-4655-9ec9-9de8fbb648dd")
+		)
+		(pin "2"
+			(uuid "6df8e8b1-5b02-46ed-b7f2-fbbaf2480641")
+		)
+		(pin "5"
+			(uuid "b3a6aa77-b6f8-4089-b668-4da843db2454")
+		)
+		(pin "8"
+			(uuid "fbf69ad9-b335-4727-92ab-d5a7de8fd3c1")
+		)
+		(pin "6"
+			(uuid "f0e33412-7e28-400b-9431-dd17807dd042")
+		)
+		(pin "7"
+			(uuid "0f9c9e7b-8408-4749-bd5e-741db5ed13e8")
+		)
+		(pin "4"
+			(uuid "0cb72f38-6fc9-40d6-98ab-ce584cddb086")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "U701")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "U701")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 173.99 111.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f74b4ed4-64ea-4ac0-949a-3344207fb670")
+		(property "Reference" "C707"
+			(at 176.53 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF 16V X7R"
+			(at 176.53 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 173.99 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 173.99 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "d415a505-eda1-481c-b6b1-bdb52675a47d")
+		)
+		(pin "1"
+			(uuid "19f4a6a1-0150-4ce6-bacc-daee85b430a2")
+		)
+		(instances
+			(project "faults"
+				(path "/1672f42f-58bd-4981-aafc-648cb4aaee35"
+					(reference "C707")
+					(unit 1)
+				)
+			)
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/edd189f4-4896-4f0b-826c-f027f58664a4"
+					(reference "C707")
 					(unit 1)
 				)
 			)

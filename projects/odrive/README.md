@@ -3,8 +3,8 @@
 The current development direction is a single-axis controller for a direct-drive
 sim-racing wheel, split into power and control boards. The power-board draft
 exists; the custom control board and G4 firmware port do not. Hardware remains
-incomplete and unvalidated on a bench. The present phase is documentation
-consolidation; implementation is paused.
+incomplete and unvalidated on a bench. The power schematic has been reorganized
+for human review; electrical completion and routing remain pending.
 
 ## Start here and maintain one source per topic
 

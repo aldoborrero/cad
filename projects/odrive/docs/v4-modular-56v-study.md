@@ -43,8 +43,7 @@ remains a family-level option pending an exact device and equivalent comparison.
 
 The original milestone requested review before implementation. A later phase
 created the incomplete power draft while the requirements below remained open.
-Close those gates before final sizing or release. The current documentation-only
-phase is defined in the [handoff](HANDOFF.md).
+Close those gates before final sizing or release. The current work scope is defined in the [handoff](HANDOFF.md).
 
 ## 2. Requirements register
 

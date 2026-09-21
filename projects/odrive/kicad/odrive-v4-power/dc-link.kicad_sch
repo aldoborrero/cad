@@ -1,10 +1,133 @@
 (kicad_sch
-	(version 20250610)
-	(generator "konnect")
+	(version 20260306)
+	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce")
 	(paper "A3")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Polarized"
 			(pin_numbers
 				(hide yes)
@@ -324,539 +447,324 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
+	)
+	(junction
+		(at 44.45 50.8)
+		(diameter 0)
+		(uuid "7d866bb6-2030-425d-8dba-0feb13c18b5e")
+	)
+	(junction
+		(at 44.45 120.65)
+		(diameter 0)
+		(uuid "ed0b321d-cde1-4fa4-b912-a3fb7b0c6720")
+	)
+	(junction
+		(at 82.55 50.8)
+		(diameter 0)
+		(uuid "b9205d13-2a62-44d3-8469-200201328951")
+	)
+	(junction
+		(at 82.55 120.65)
+		(diameter 0)
+		(uuid "03092f5d-dc74-46f8-984a-36cd4ea92645")
+	)
+	(junction
+		(at 120.65 50.8)
+		(diameter 0)
+		(uuid "585bab51-7d87-418b-869d-2baeaa7213bb")
+	)
+	(junction
+		(at 120.65 120.65)
+		(diameter 0)
+		(uuid "caa0b3ff-445d-4c9a-9159-cfceea1cdee9")
+	)
+	(junction
+		(at 158.75 50.8)
+		(diameter 0)
+		(uuid "e9394189-79f8-4229-a94c-b6ab11bc46a8")
+	)
+	(junction
+		(at 158.75 120.65)
+		(diameter 0)
+		(uuid "80980aa0-e628-44cb-9a3f-ff2a55f5aa48")
+	)
+	(junction
+		(at 196.85 50.8)
+		(diameter 0)
+		(uuid "41f24b77-2a41-45bd-bba4-1529c5135ed4")
+	)
+	(junction
+		(at 196.85 120.65)
+		(diameter 0)
+		(uuid "1fedd2b7-fc48-43d0-9f9b-3da44c98edcd")
+	)
+	(junction
+		(at 234.95 50.8)
+		(diameter 0)
+		(uuid "95dada55-e969-40d8-91f3-76a4f5c369c1")
+	)
+	(junction
+		(at 234.95 120.65)
+		(diameter 0)
+		(uuid "9964d81c-cc76-4567-af19-ad2f69b065c3")
+	)
+	(junction
+		(at 273.05 50.8)
+		(diameter 0)
+		(uuid "87444ce3-0439-4bff-b60b-1c04dd93f9f0")
+	)
+	(junction
+		(at 273.05 120.65)
+		(diameter 0)
+		(uuid "281f0324-a07b-4a41-a738-575386efea74")
+	)
+	(junction
+		(at 311.15 50.8)
+		(diameter 0)
+		(uuid "c84fb919-60e4-4dba-aade-1b273a4e0cd6")
+	)
+	(junction
+		(at 311.15 120.65)
+		(diameter 0)
+		(uuid "32564563-36a9-4542-b8f9-326ef268f7cf")
 	)
 	(wire
 		(pts
-			(xy 39.37 45.72)
-			(xy 39.37 43.18)
+			(xy 27.94 50.8)
+			(xy 351.79 50.8)
 		)
-		(uuid "fef6fecc-59e4-4000-a89d-df27fa7fe3d5")
+		(uuid "f97960a1-acdf-4148-adc8-ff0e53ace4ea")
 	)
 	(wire
 		(pts
-			(xy 39.37 53.34)
-			(xy 39.37 55.88)
+			(xy 27.94 120.65)
+			(xy 351.79 120.65)
 		)
-		(uuid "a22ac5fa-4dd9-4673-a521-939978465cfa")
+		(uuid "ce997d58-c80a-4096-9f91-d3bab2877a1d")
 	)
 	(wire
 		(pts
-			(xy 74.93 45.72)
-			(xy 74.93 43.18)
+			(xy 44.45 50.8)
+			(xy 44.45 78.74)
 		)
-		(uuid "87e2abe7-f1c9-492a-96ce-4300a591a5ea")
+		(uuid "69fd0188-7839-4392-92fb-d409b1a89038")
 	)
 	(wire
 		(pts
-			(xy 74.93 53.34)
-			(xy 74.93 55.88)
+			(xy 44.45 86.36)
+			(xy 44.45 120.65)
 		)
-		(uuid "2067c0fa-870b-4de1-bf63-5895893a75d4")
+		(uuid "8b097cd0-8f18-47e4-b7eb-8e2febef546e")
 	)
 	(wire
 		(pts
-			(xy 110.49 45.72)
-			(xy 110.49 43.18)
+			(xy 82.55 50.8)
+			(xy 82.55 78.74)
 		)
-		(uuid "a0563960-3881-4e30-8ff6-3193e110dad5")
+		(uuid "5d90dfe8-4d00-4884-a3f0-ff24786d27e3")
 	)
 	(wire
 		(pts
-			(xy 110.49 53.34)
-			(xy 110.49 55.88)
+			(xy 82.55 86.36)
+			(xy 82.55 120.65)
 		)
-		(uuid "e98c7009-5e03-4e2f-aea2-c30563313247")
+		(uuid "254199a8-37bd-4e20-8e86-00229dfbdcb6")
 	)
 	(wire
 		(pts
-			(xy 144.78 45.72)
-			(xy 144.78 43.18)
+			(xy 120.65 50.8)
+			(xy 120.65 78.74)
 		)
-		(uuid "e102c83b-0ef1-412b-8117-8ca5d2878d25")
+		(uuid "73974150-f5a1-47dc-877e-5a69f7517c99")
 	)
 	(wire
 		(pts
-			(xy 144.78 53.34)
-			(xy 144.78 55.88)
+			(xy 120.65 86.36)
+			(xy 120.65 120.65)
 		)
-		(uuid "6b9b773a-da31-463f-a2b5-ae263ff8d5dd")
+		(uuid "08850846-fef4-4d6a-8d68-6b80bf9035f9")
 	)
 	(wire
 		(pts
-			(xy 39.37 115.57)
-			(xy 39.37 113.03)
+			(xy 158.75 50.8)
+			(xy 158.75 78.74)
 		)
-		(uuid "88ac3b52-a01f-47eb-b8cb-c5825227738c")
+		(uuid "07a876e3-b508-4798-9b47-358944fdd631")
 	)
 	(wire
 		(pts
-			(xy 39.37 123.19)
-			(xy 39.37 125.73)
+			(xy 158.75 86.36)
+			(xy 158.75 120.65)
 		)
-		(uuid "2dc9caf7-b75b-42a8-90d1-e786139524f1")
+		(uuid "08861eac-c126-4c8a-8026-46d3ab585057")
 	)
 	(wire
 		(pts
-			(xy 74.93 115.57)
-			(xy 74.93 113.03)
+			(xy 196.85 50.8)
+			(xy 196.85 78.74)
 		)
-		(uuid "ea97bf0a-f21d-4ae4-8734-66508ac6942f")
+		(uuid "a0ffe0a3-f6ae-4b84-a584-331b6e68822f")
 	)
 	(wire
 		(pts
-			(xy 74.93 123.19)
-			(xy 74.93 125.73)
+			(xy 196.85 86.36)
+			(xy 196.85 120.65)
 		)
-		(uuid "2f212508-e74f-4cb3-903a-4b6d6efc2d51")
+		(uuid "17262484-ae8d-4b85-a058-f4990a6098aa")
 	)
 	(wire
 		(pts
-			(xy 110.49 115.57)
-			(xy 110.49 113.03)
+			(xy 234.95 50.8)
+			(xy 234.95 78.74)
 		)
-		(uuid "9da44272-a31d-49ee-a2cb-498104707f1f")
+		(uuid "81d09ab6-f463-490c-b840-d1d5ecfb27c5")
 	)
 	(wire
 		(pts
-			(xy 110.49 123.19)
-			(xy 110.49 125.73)
+			(xy 234.95 86.36)
+			(xy 234.95 120.65)
 		)
-		(uuid "0d770179-4041-4698-8b21-20fbbc2bd433")
+		(uuid "0ac45ddf-c136-4ee6-babe-d056b0cf0188")
 	)
 	(wire
 		(pts
-			(xy 144.78 115.57)
-			(xy 144.78 113.03)
+			(xy 273.05 50.8)
+			(xy 273.05 78.74)
 		)
-		(uuid "f234f5b7-334f-416a-b57e-b926d54b1850")
+		(uuid "82be64fa-4e21-4e38-8c40-d33d735467a5")
 	)
 	(wire
 		(pts
-			(xy 144.78 123.19)
-			(xy 144.78 125.73)
+			(xy 273.05 86.36)
+			(xy 273.05 120.65)
 		)
-		(uuid "bcc93254-a6da-4e73-9907-3a2633e4c3cb")
+		(uuid "5bd7f002-911e-4641-a261-c8e5319eef12")
 	)
 	(wire
 		(pts
-			(xy 229.87 60.96)
-			(xy 229.87 58.42)
+			(xy 311.15 50.8)
+			(xy 311.15 78.74)
 		)
-		(uuid "8a978574-e28a-472f-b884-feff9fb13f2e")
+		(uuid "bd8670c3-33ed-4d1c-8ee6-dd4b6dc7dabb")
 	)
 	(wire
 		(pts
-			(xy 229.87 68.58)
-			(xy 229.87 71.12)
+			(xy 311.15 86.36)
+			(xy 311.15 120.65)
 		)
-		(uuid "26333750-326e-47ad-a9a8-e2b0ed95c43b")
+		(uuid "5a52f5ee-51cc-465e-b585-1f80932bf3d0")
 	)
 	(wire
 		(pts
-			(xy 270.51 60.96)
-			(xy 270.51 58.42)
+			(xy 351.79 50.8)
+			(xy 351.79 63.5)
 		)
-		(uuid "e3631038-aa53-48f8-8f39-a80ae9a79d24")
+		(uuid "cd48e660-fded-4be1-beae-3f5649fc841c")
 	)
 	(wire
 		(pts
-			(xy 270.51 68.58)
-			(xy 270.51 71.12)
+			(xy 351.79 71.12)
+			(xy 351.79 95.25)
 		)
-		(uuid "fb2314ba-4fca-4c49-bf20-fbbdc99760fd")
+		(uuid "93bfce94-a7d4-412a-b445-cfac5035bd0d")
 	)
 	(wire
 		(pts
-			(xy 229.87 124.46)
-			(xy 229.87 127)
+			(xy 351.79 102.87)
+			(xy 351.79 120.65)
 		)
-		(uuid "8a316a71-3ef2-4594-8621-b5b4052c0991")
+		(uuid "d8c1a275-489d-4c66-87c7-1706c9825684")
 	)
 	(wire
 		(pts
-			(xy 270.51 124.46)
-			(xy 270.51 127)
+			(xy 27.94 38.1)
+			(xy 27.94 50.8)
 		)
-		(uuid "3983b6aa-426e-4598-91e2-0aaf3615b1a8")
+		(uuid "d60d60c7-c37c-4d65-9c47-6002f5f57bb9")
 	)
-	(label "BLEED_MID"
-		(at 229.87 71.12 270)
+	(wire
+		(pts
+			(xy 27.94 120.65)
+			(xy 27.94 129.54)
+		)
+		(uuid "4f92302f-5fb8-4d22-8347-2f2e19bbbb6c")
+	)
+	(text "DC LINK / STORED ENERGY"
+		(at 27.94 19.05 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2.4 2.4)
+				(bold yes)
 			)
-			(justify right bottom)
+			(justify left top)
 		)
-		(uuid "f8024ed6-0059-40e1-b0d5-6873b4f76f53")
+		(uuid "53cc75ce-b79d-41ab-9344-c2a998dbb68f")
+	)
+	(text "C100-C107: provisional 1.76 mF / 100 V bank"
+		(at 27.94 146.05 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "c8856657-5b5b-42a7-b4de-dbf01c091005")
+	)
+	(text "R100 + R101: parked-bus bleed only. This is not the regenerative brake.\nInput fuse, reverse-current/polarity protection, connectors and precharge are not implemented.\nRipple sharing, lifetime, discharge time and thermal behavior remain unqualified."
+		(at 27.94 162.56 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "e542afb4-f074-4d16-b774-0f1709f7fad6")
 	)
 	(label "BLEED_MID"
-		(at 270.51 58.42 90)
+		(at 351.79 82.55 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "ed62a808-f507-45fb-9551-4e96c802737f")
-	)
-	(global_label "DCBUS"
-		(shape input)
-		(at 39.37 43.18 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d563a071-979b-4850-b18f-80b030a8d5ed")
+		(uuid "15be25a2-ec76-4643-b390-8a49c50f7e7f")
 	)
 	(global_label "GND"
 		(shape input)
-		(at 39.37 55.88 270)
+		(at 27.94 120.65 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "9d7e7c07-3f77-4cd6-a545-a9ae4f716dd9")
+		(uuid "02f743a9-15a2-4dd4-8434-647cc7417e88")
 	)
-	(global_label "DCBUS"
-		(shape input)
-		(at 74.93 43.18 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0300018c-b1a4-4fc3-a2c0-0df0b8e23b20")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 74.93 55.88 270)
+	(hierarchical_label "DCBUS"
+		(shape passive)
+		(at 27.94 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "d92968d2-0c9f-4c93-a24f-9f640ead903a")
+		(uuid "155781c1-20a6-4adb-a436-628407c64cf0")
 	)
-	(global_label "DCBUS"
-		(shape input)
-		(at 110.49 43.18 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e0796936-86be-48da-9e43-95663697147c")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 110.49 55.88 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3654288c-e14e-4c14-8ffc-eb12efa75971")
-	)
-	(global_label "DCBUS"
-		(shape input)
-		(at 144.78 43.18 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "62c7fe61-91fe-4669-ab74-a174f686eac8")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 144.78 55.88 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "dd795bd7-dc44-4952-bcf5-63581dc638ea")
-	)
-	(global_label "DCBUS"
-		(shape input)
-		(at 39.37 113.03 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8cdf584e-5e46-4931-83b4-06404a6f5659")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 39.37 125.73 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6e4ee37a-6f18-4025-b446-23590a8aaec6")
-	)
-	(global_label "DCBUS"
-		(shape input)
-		(at 74.93 113.03 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0edc2e54-b4cd-4ab0-9ae3-a5edab853d3b")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 74.93 125.73 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f7365685-76eb-4c7f-a823-24e6601c841f")
-	)
-	(global_label "DCBUS"
-		(shape input)
-		(at 110.49 113.03 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "29f957cd-9ad2-47c6-8a5d-5c79fe479d77")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 110.49 125.73 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "523f0fbf-bb5e-4771-839c-05df85715da0")
-	)
-	(global_label "DCBUS"
-		(shape input)
-		(at 144.78 113.03 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "7e4d5a9c-01bc-4272-8c13-7c2cc084dc83")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 144.78 125.73 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "aa2d3417-4fcc-43eb-a5ee-3f3cc61e536a")
-	)
-	(global_label "DCBUS"
-		(shape input)
-		(at 229.87 58.42 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "824e1822-1bc9-4b19-8120-c0ba58c01383")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 270.51 71.12 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "3c86e1b9-d7f1-4523-b5ea-8728df136ff0")
-	)
-	(global_label "DCBUS"
-		(shape input)
-		(at 229.87 127 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6e06afb1-521f-4f78-8935-1aaf12dda516")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 270.51 127 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f6335110-1d17-43e1-9a09-b37eca69f22b")
-	)
-  (text "PROVISIONAL DC LINK — input fuse, polarity/reverse-current protection and precharge are not implemented.\n8 x 220 uF / 100 V: nominal 1.76 mF, minimum 1.408 mF from capacitance tolerance alone.\nNichicon UHW2A221MHD: body 12.5 x 25 mm, lead pitch 5 mm. Allow vent and enclosure clearance.\nBleed: 20 kohm total, 0.157 W at 56 V, nominal 56-to-5 V decay 85.1 s with source removed.\nThis bleed cannot absorb motor regeneration. No discharge time guarantee or safe-to-touch indication.\nBank ripple sharing, thermal/lifetime, precharge energy and fault energy remain to qualify."
-    (at 35 195 0)
-    (effects (font (size 1.3 1.3)) (justify left bottom))
-    (uuid "55c876ab-fc27-4b86-b1e4-f83463080e40")
-  )
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 39.37 49.53 0)
+		(at 196.85 82.55 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6656528d-1f55-458b-8418-b1249cbd6bc5")
-		(property "Reference" "C100"
-			(at 40.005 46.99 0)
+		(uuid "02908934-d348-4d5f-9749-a4691795994c")
+		(property "Reference" "C104"
+			(at 199.39 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -865,7 +773,9 @@
 			)
 		)
 		(property "Value" "220uF 100V"
-			(at 40.005 52.07 0)
+			(at 199.39 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -874,8 +784,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
-			(at 39.37 49.53 0)
+			(at 196.85 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -883,8 +795,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.nichicon.com/en-us/part/uhw2a221mhd/6250/"
-			(at 39.37 49.53 0)
+			(at 196.85 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -892,18 +806,116 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 39.37 49.53 0)
+			(at 196.85 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "44638e73-fe1c-4943-ab8a-75ee9d7fbe07")
+		)
+		(pin "1"
+			(uuid "62b30493-967c-4c0c-8964-222da666f17b")
+		)
 		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "C104")
+					(unit 1)
+				)
+			)
 			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
-					(reference "C100")
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+					(reference "C104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 27.94 38.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "133d5ac6-9541-4e20-8bc9-06ab1f6481bb")
+		(property "Reference" "TP100"
+			(at 27.94 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DCBUS"
+			(at 27.94 34.925 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 27.94 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "2254aa19-8d37-4e39-a256-6a698ec02658")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "TP100")
+					(unit 1)
+				)
+			)
+			(project "dc-link"
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+					(reference "TP100")
 					(unit 1)
 				)
 			)
@@ -911,14 +923,17 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 74.93 49.53 0)
+		(at 82.55 82.55 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "5188c772-b75b-404e-95d4-465252c04e84")
 		(property "Reference" "C101"
-			(at 75.565 46.99 0)
+			(at 85.09 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -927,7 +942,9 @@
 			)
 		)
 		(property "Value" "220uF 100V"
-			(at 75.565 52.07 0)
+			(at 85.09 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -936,8 +953,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
-			(at 74.93 49.53 0)
+			(at 82.55 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -945,8 +964,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.nichicon.com/en-us/part/uhw2a221mhd/6250/"
-			(at 74.93 49.53 0)
+			(at 82.55 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -954,17 +975,33 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 74.93 49.53 0)
+			(at 82.55 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "5f5734e6-0845-44bd-b60f-f1dc920dcc20")
+		)
+		(pin "1"
+			(uuid "63f86971-5c0d-40e4-9506-ce4a14d75cf4")
+		)
 		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "C101")
+					(unit 1)
+				)
+			)
 			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
 					(reference "C101")
 					(unit 1)
 				)
@@ -973,14 +1010,17 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 110.49 49.53 0)
+		(at 44.45 82.55 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c5465134-8fb2-404a-b26c-1cc7a636cc84")
-		(property "Reference" "C102"
-			(at 111.125 46.99 0)
+		(uuid "6656528d-1f55-458b-8418-b1249cbd6bc5")
+		(property "Reference" "C100"
+			(at 46.99 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -989,7 +1029,9 @@
 			)
 		)
 		(property "Value" "220uF 100V"
-			(at 111.125 52.07 0)
+			(at 46.99 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -998,8 +1040,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
-			(at 110.49 49.53 0)
+			(at 44.45 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1007,8 +1051,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.nichicon.com/en-us/part/uhw2a221mhd/6250/"
-			(at 110.49 49.53 0)
+			(at 44.45 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1016,18 +1062,121 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 110.49 49.53 0)
+			(at 44.45 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "ea526928-804e-4915-94e4-e3cc53362f63")
+		)
+		(pin "1"
+			(uuid "37b6c309-1174-49c4-8e8c-c3817e90f6db")
+		)
 		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "C100")
+					(unit 1)
+				)
+			)
 			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
-					(reference "C102")
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+					(reference "C100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 351.79 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8bd87871-c913-487a-b354-a7a935aafcda")
+		(property "Reference" "R100"
+			(at 355.6 65.405 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k 1% 1W"
+			(at 355.6 69.215 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+			(at 351.79 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 351.79 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "b8235dac-8313-4fec-80ad-7952e36bfe75")
+		)
+		(pin "2"
+			(uuid "0b114b02-615b-414f-9ca1-136a0c9e86f7")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "R100")
+					(unit 1)
+				)
+			)
+			(project "dc-link"
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -1035,14 +1184,17 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 144.78 49.53 0)
+		(at 311.15 82.55 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e039beb5-3497-4d62-a95c-09e6b8e8abe5")
-		(property "Reference" "C103"
-			(at 145.415 46.99 0)
+		(uuid "98aa9e7b-53dc-4caf-8c83-a8a68734b7fc")
+		(property "Reference" "C107"
+			(at 313.69 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1051,7 +1203,9 @@
 			)
 		)
 		(property "Value" "220uF 100V"
-			(at 145.415 52.07 0)
+			(at 313.69 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1060,8 +1214,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
-			(at 144.78 49.53 0)
+			(at 311.15 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1069,8 +1225,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.nichicon.com/en-us/part/uhw2a221mhd/6250/"
-			(at 144.78 49.53 0)
+			(at 311.15 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1078,80 +1236,116 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 144.78 49.53 0)
+			(at 311.15 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "1a79319b-3a67-40dd-a3f6-d5dc987e7f0d")
+		)
+		(pin "2"
+			(uuid "7a2d53cc-4ca7-4fea-9d92-177204ac77bb")
+		)
 		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "C107")
+					(unit 1)
+				)
+			)
 			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
-					(reference "C103")
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+					(reference "C107")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 39.37 119.38 0)
+		(lib_id "Connector:TestPoint")
+		(at 27.94 129.54 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "02908934-d348-4d5f-9749-a4691795994c")
-		(property "Reference" "C104"
-			(at 40.005 116.84 0)
+		(uuid "a1a3a979-33e8-4e95-9ee4-5fc40a78d1dd")
+		(property "Reference" "TP101"
+			(at 27.94 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "220uF 100V"
-			(at 40.005 121.92 0)
+		(property "Value" "GND"
+			(at 27.94 126.365 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
-			(at 39.37 119.38 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
+			(at 27.94 129.54 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Datasheet" "https://www.nichicon.com/en-us/part/uhw2a221mhd/6250/"
-			(at 39.37 119.38 0)
+		(property "Datasheet" ""
+			(at 27.94 129.54 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
-			(at 39.37 119.38 0)
+		(property "Description" "test point"
+			(at 27.94 129.54 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "f17a811e-ec1b-490b-991a-c37de6177373")
 		)
 		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "TP101")
+					(unit 1)
+				)
+			)
 			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
-					(reference "C104")
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+					(reference "TP101")
 					(unit 1)
 				)
 			)
@@ -1159,14 +1353,17 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 74.93 119.38 0)
+		(at 234.95 82.55 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "c4f07c12-1e16-4044-9143-9ef1ff840eb5")
 		(property "Reference" "C105"
-			(at 75.565 116.84 0)
+			(at 237.49 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1175,7 +1372,9 @@
 			)
 		)
 		(property "Value" "220uF 100V"
-			(at 75.565 121.92 0)
+			(at 237.49 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1184,8 +1383,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
-			(at 74.93 119.38 0)
+			(at 234.95 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1193,8 +1394,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.nichicon.com/en-us/part/uhw2a221mhd/6250/"
-			(at 74.93 119.38 0)
+			(at 234.95 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1202,17 +1405,33 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 74.93 119.38 0)
+			(at 234.95 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "eb33f829-30b8-49e0-be8d-0372eb85ea02")
+		)
+		(pin "2"
+			(uuid "8a5f8a2f-6029-474c-99c1-9245525f711a")
+		)
 		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "C105")
+					(unit 1)
+				)
+			)
 			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
 					(reference "C105")
 					(unit 1)
 				)
@@ -1221,14 +1440,17 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 110.49 119.38 0)
+		(at 120.65 82.55 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "cad5153a-6370-47d9-b8d6-f48ed71af5b9")
-		(property "Reference" "C106"
-			(at 111.125 116.84 0)
+		(uuid "c5465134-8fb2-404a-b26c-1cc7a636cc84")
+		(property "Reference" "C102"
+			(at 123.19 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1237,7 +1459,9 @@
 			)
 		)
 		(property "Value" "220uF 100V"
-			(at 111.125 121.92 0)
+			(at 123.19 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1246,8 +1470,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
-			(at 110.49 119.38 0)
+			(at 120.65 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1255,8 +1481,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.nichicon.com/en-us/part/uhw2a221mhd/6250/"
-			(at 110.49 119.38 0)
+			(at 120.65 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1264,17 +1492,120 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 110.49 119.38 0)
+			(at 120.65 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "b0699cfe-e429-40cd-a7b2-c300286bd1c4")
+		)
+		(pin "1"
+			(uuid "6c427d5c-bb77-4061-a518-27aed1207421")
+		)
 		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "C102")
+					(unit 1)
+				)
+			)
 			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+					(reference "C102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 273.05 82.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cad5153a-6370-47d9-b8d6-f48ed71af5b9")
+		(property "Reference" "C106"
+			(at 275.59 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "220uF 100V"
+			(at 275.59 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
+			(at 273.05 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.nichicon.com/en-us/part/uhw2a221mhd/6250/"
+			(at 273.05 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 273.05 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "7285ed61-6002-4a99-8e53-17e0729b47f3")
+		)
+		(pin "2"
+			(uuid "b3e0ba56-91b5-4bb3-907f-8bb6a1e1fecd")
+		)
+		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "C106")
+					(unit 1)
+				)
+			)
+			(project "dc-link"
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
 					(reference "C106")
 					(unit 1)
 				)
@@ -1283,14 +1614,17 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 144.78 119.38 0)
+		(at 158.75 82.55 0)
 		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "98aa9e7b-53dc-4caf-8c83-a8a68734b7fc")
-		(property "Reference" "C107"
-			(at 145.415 116.84 0)
+		(uuid "e039beb5-3497-4d62-a95c-09e6b8e8abe5")
+		(property "Reference" "C103"
+			(at 161.29 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1299,7 +1633,9 @@
 			)
 		)
 		(property "Value" "220uF 100V"
-			(at 145.415 121.92 0)
+			(at 161.29 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1308,8 +1644,10 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Radial_D12.5mm_P5.00mm"
-			(at 144.78 119.38 0)
+			(at 158.75 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1317,8 +1655,10 @@
 			)
 		)
 		(property "Datasheet" "https://www.nichicon.com/en-us/part/uhw2a221mhd/6250/"
-			(at 144.78 119.38 0)
+			(at 158.75 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1326,18 +1666,34 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 144.78 119.38 0)
+			(at 158.75 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "2"
+			(uuid "0caf38ce-98bd-47b6-88ea-4103b25e48a5")
+		)
+		(pin "1"
+			(uuid "d1614207-e0bc-48e8-ad9b-48588d7d1f4a")
+		)
 		(instances
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
+					(reference "C103")
+					(unit 1)
+				)
+			)
 			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
-					(reference "C107")
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+					(reference "C103")
 					(unit 1)
 				)
 			)
@@ -1345,91 +1701,40 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 229.87 64.77 0)
+		(at 351.79 99.06 0)
 		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "8bd87871-c913-487a-b354-a7a935aafcda")
-		(property "Reference" "R100"
-			(at 231.902 64.77 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10k 1% 1W"
-			(at 229.87 64.77 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
-			(at 229.87 64.77 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 229.87 64.77 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 229.87 64.77 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
-					(reference "R100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 270.51 64.77 0)
-		(unit 1)
+		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(uuid "fbf77041-eb2a-4460-990d-4734074003a9")
 		(property "Reference" "R101"
-			(at 272.542 64.77 90)
+			(at 355.6 97.155 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "10k 1% 1W"
-			(at 270.51 64.77 90)
+			(at 355.6 100.965 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
-			(at 270.51 64.77 0)
+			(at 351.79 99.06 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1437,8 +1742,10 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 64.77 0)
+			(at 351.79 99.06 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1446,138 +1753,34 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 270.51 64.77 0)
+			(at 351.79 99.06 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
+		(body_style 1)
+		(in_pos_files yes)
+		(pin "1"
+			(uuid "4f054f1b-760a-4cb0-995f-3f1f9e1893f0")
+		)
+		(pin "2"
+			(uuid "4e09f7a3-cfbb-4c8f-966a-ff6d64b1a8dd")
+		)
 		(instances
-			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+			(project "odrive-v4-power"
+				(path "/c29ece42-3112-4e5a-97b0-64cc82c3e81a/60c1aacd-56f2-4972-b8fa-40b143a41a46"
 					(reference "R101")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 229.87 124.46 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "133d5ac6-9541-4e20-8bc9-06ab1f6481bb")
-		(property "Reference" "TP100"
-			(at 229.87 117.602 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "DCBUS"
-			(at 229.87 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 229.87 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 229.87 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 229.87 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
 			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
-					(reference "TP100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 270.51 124.46 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a1a3a979-33e8-4e95-9ee4-5fc40a78d1dd")
-		(property "Reference" "TP101"
-			(at 270.51 117.602 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 270.51 119.38 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"
-			(at 270.51 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 270.51 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 270.51 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "dc-link"
-				(path "f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
-					(reference "TP101")
+				(path "/f4d7fe8b-b9a4-4b50-a716-bc419eb49dce"
+					(reference "R101")
 					(unit 1)
 				)
 			)

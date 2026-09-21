@@ -5,6 +5,48 @@ Newest first. Every working session appends here: attempts, dead ends, tool quir
 decisions reversed. Keep entries short; link files/commits/run IDs.
 
 
+## 2026-09-21 — Schematic readability, unchanged electrical connectivity
+
+The user requested a human-readable circuit after viewing the label-heavy
+schematic. Reorganized all power sheets, added visible overview connections and
+split U200 into functional drawing units. The
+[presentation review](v4-power-implementation.md#schematic-presentation-review)
+owns the results and remaining limitations. No missing brake/protection circuitry,
+routing or firmware was implemented.
+
+Preserved HEAD `3d18afe` in a verified complete-history `before.bundle` and saved
+the actual initial schematic/library/project files plus a tracked-file hash map.
+The initial schematics had Windows KiCad serialization changes; native netlists
+confirmed the same components and connectivity as HEAD. Those saved files were the
+redraw baseline, not discarded in favor of the commit. Windows process inspection
+confirmed the editor had closed before applying the reviewed temporary copy. Host
+process inspection and pre-apply hashes bounded the concurrency check; no claim
+of an exclusive worktree lock is made.
+
+All schematic mutations used Konnect MCP on an isolated copy. The packaged field
+reset placed some references/values inside symbols, and sheet resizing left
+filenames at their old coordinates. A temporary extension to the existing MCP
+handler added explicit Reference/Value and Sheetname/Sheetfile placement through
+the schematic editor API. The Nix override passed the package's build/check
+phases; no shared Nix package or tool source was changed. Preserve the local patch
+and journal as provenance, not a mandatory tool for editing the committed files.
+
+Two tool traps were caught by native exports: `add_sheet_pin` defaulted to a
+right-facing pin even when positioned on the left, so side-aware
+`import_sheet_pins` was used; `create_symbol` appended an existing name rather than
+replacing it, so the temporary library definition was replaced explicitly before
+refreshing U200. Intermediate misconnected layouts were rejected by native
+pin-membership comparisons. Contained duplicate wire segments were removed after
+ERC detected a label attached to overlapping wires. The final report retains the
+real power/external-signal findings, without new suppressions.
+
+Evidence lives in `.scratch/schematic-legibility-20260921/`: initial sources and
+bundle, before/after native XML/PDF and ERC JSON, arm/watchdog reports, source audit,
+mutation scripts/journal and the temporary field-placement patch. No previous
+scratch evidence, export or editor history was removed. The new PDF has a dated
+filename. The original September 9 checkpoint was kept historical rather than
+rewriting its source hashes to claim fresh hardware validation.
+
 ## 2026-09-16 — Correct footprint status after consolidation review
 
 Split the grouped geometry-specification row in

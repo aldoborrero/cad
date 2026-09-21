@@ -1,6 +1,6 @@
 # ODrive — current handoff
 
-Updated 2026-09-16. This is the only session handoff. Conversation: Spanish;
+Updated 2026-09-21. This is the only session handoff. Conversation: Spanish;
 repository documentation: English. Start with the [project map](../README.md),
 then the [power implementation status](v4-power-implementation.md).
 
@@ -27,12 +27,18 @@ or a package smoke test is not evidence of hardware correctness.
 
 ## Scope of this phase
 
-Consolidate documentation only. Schematics, PCB, CAD libraries, executable
-specifications, scripts and firmware behavior remain frozen. No routing,
-component adoption, architecture change, purchase, fabrication, flashing or PR
-merge is part of this phase. Earlier architecture-only prompts and later PCB
-implementation requests describe previous phases and do not authorize resuming
-implementation now. Existing mono work also remains stopped.
+Documentation consolidation is complete. The subsequent authorized schematic
+readability pass replaces many per-pin labels with local wires, functional
+layout and connected overview ports. Electrical connectivity is preserved;
+this does not close the missing protection, braking or physical-validation work.
+See the [presentation review](v4-power-implementation.md#schematic-presentation-review)
+for its evidence and remaining ERC findings.
+
+The PCB, firmware, executable specifications and other hardware variants were
+not changed. No routing, component adoption, architecture change, purchase,
+fabrication, flashing or PR merge belongs to this pass. Existing mono work
+remains stopped. Do not replay old construction scripts: their placement
+coordinates predate the revised schematic.
 
 The intended direction and alternatives are in the
 [architecture study](v4-modular-56v-study.md); implemented choices are in
