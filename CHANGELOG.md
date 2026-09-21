@@ -4,6 +4,13 @@ Notable changes to this repo. Newest first.
 
 ## Unreleased
 
+- Correct native DNP metadata for three optional ODrive sense capacitors in both
+  schematic and PCB, declare five internal ERC supply paths, and reconcile the
+  driver's isolated NC net names. Native checks preserve 382 components / 216
+  nets and all routing; strict parity passes 1,175 pads. ERC still reports two
+  errors and eleven warnings from unfinished interfaces. Protection and braking
+  remain incomplete; see the [review corrections](projects/odrive/docs/v4-power-implementation.md#review-corrections--2026-09-21).
+
 - Redraw the ODrive modular power schematic with wired local circuits, functional
   grouping and a connected overview. Split the driver into three drawing units
   without changing its pins or connectivity. Native netlist and logic checks

@@ -5,6 +5,44 @@ Newest first. Every working session appends here: attempts, dead ends, tool quir
 decisions reversed. Keep entries short; link files/commits/run IDs.
 
 
+## 2026-09-21 — Bounded review corrections, protection requirements still open
+
+Started from clean `a87b245` and preserved the complete history in a verified
+bundle before edits, with SHA-256 hashes of all 365 tracked files. The user
+requested fixing the reviewed findings. Source/motor/current/regeneration/cooling
+requirements were requested but not supplied during this pass; historical or
+illustrative limits were not adopted. The [current correction record](v4-power-implementation.md#review-corrections--2026-09-21)
+owns the results. Windows editor closure and unchanged initial file hashes were
+checked before installing the reviewed copy; other project worktrees were not edited.
+
+Schematic changes used Konnect MCP on a temporary copy. The packaged component
+editor lacked native DNP access, so a local extension exposed the schematic
+editor's existing `dnp` flag for every unit, separately from textual fields.
+Native exports confirm the three parts are omitted with `--exclude-dnp`.
+
+Backplane was run on the temporary PCB through a dedicated IPC socket. A sandboxed
+server could not publish its socket; opening only the project also lacked the
+required board handler. Opening the explicit board outside that isolation worked.
+Use a distinct socket when restarting: an exiting process can remove a successor's
+socket. No user editor was killed and no project lock/history was removed.
+
+The sync planner then rejected U200 because it read only the first exported unit
+UUID, whereas the footprint retained unit A's valid UUID. A second local extension
+preserves a board identity only if that exact sheet/unit path appears among the
+same reference's native exported timestamps. It does not match by reference alone
+or bypass a conflicting identity. Review the dry-run revision before applying;
+verify the saved board's geometry, metadata and every pad independently afterward.
+The one-off Nix override passed package build/check phases. Shared Nix/tool sources
+remain unchanged; keep both patches and the MCP journal as local provenance.
+
+All evidence and the initial backup live in `.scratch/schematic-corrections-20260921/`.
+Native schematic PDF, XML, ERC and BOM exports were checked, along with strict
+PCB parity and a semantic comparison allowing only the three DNP attributes and
+three isolated net names. Existing source, exports and evidence were preserved.
+The prior hardware checkpoint was not rewritten to imply a new powered test.
+`nix fmt` (no changes), `shellcheck bin/cad`, native STEP export, documentation
+links and diff whitespace also pass.
+
 ## 2026-09-21 — Schematic readability, unchanged electrical connectivity
 
 The user requested a human-readable circuit after viewing the label-heavy

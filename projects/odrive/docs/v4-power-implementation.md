@@ -2,8 +2,9 @@
 
 Status: **incomplete engineering draft**. Sources and recorded checks are from
 2026-09-09, with a connectivity-preserving schematic presentation review on
-2026-09-21. Documentation was reconciled against `dbed43c` on 2026-09-16. This is
-the primary implementation/evidence/open-work index; [HANDOFF](HANDOFF.md) owns
+2026-09-21, followed by the bounded corrections below. Documentation was reconciled
+against `dbed43c` on 2026-09-16. This is the primary implementation/evidence/open-work
+index; [HANDOFF](HANDOFF.md) owns
 session instructions. No custom control-board project or G474 firmware port exists.
 
 Project: [`odrive-v4-power.kicad_pro`](../kicad/odrive-v4-power/odrive-v4-power.kicad_pro).
@@ -108,7 +109,8 @@ On 2026-09-16 all 24 entries in its `source_sha256` map matched the saved files,
 including the PCB; its `native_connectivity_check.source_sha256` also matched.
 This established source correspondence on that date, not an independent rerun
 of the checks. The September 21 presentation changes invalidate the old schematic
-and symbol-library hashes; the PCB and executable specifications remain unchanged.
+and symbol-library hashes. The subsequent corrections also change PCB metadata;
+executable specifications remain unchanged.
 Do not rewrite that historical checkpoint to imply a fresh hardware-validation run.
 The nested connector/controller-supply geometry records carry earlier PCB hashes;
 they are incremental evidence, not fresh whole-board geometry passes. Keep each
@@ -200,6 +202,42 @@ inputs and may be absent in a fresh checkout. The committed schematic remains
 exportable with standard KiCad; the one-off field-placement tool extension and
 its limits are recorded in [LOG](LOG.md).
 
+## Review corrections — 2026-09-21
+
+After the presentation review, the user authorized correcting confirmed findings.
+Starting from `a87b245`, this pass changes assembly/ERC metadata and reconciles
+three isolated net names; it does not implement the missing protection circuits.
+
+- C300–C302 now have native DNP flags in both schematic and PCB. Footprints remain
+  available for qualification. Native `kicad-cli sch export bom --exclude-dnp`
+  emits 379 components, excluding exactly those three from the 382-component
+  design. A DNP note in a value field alone is not an assembly exclusion.
+- Five PWR_FLAG declarations identify VIN12 after R500, P12V after L500,
+  P5V after L501, A5V_IN after FB500 and VM after L200. These let ERC recognize
+  supplies through passive elements; they do not establish converter performance,
+  startup behavior or protection. No external DC input source was invented.
+- Full native ERC now reports **2 errors and 11 warnings**. The errors are the
+  external DCBUS/GND power-source declarations at U200 pins 43/1. Warnings cover
+  MOTOR_A/B/C at both child and overview levels, plus C_BRAKE_REQ, VBUS_A,
+  TEMP_PWR, BRK_OK and TEMP_BRK. Resolve their missing circuitry/interfaces before
+  calling the hierarchy complete. The four pre-existing ignored categories are
+  unchanged; no new exclusions were added.
+- Native XML exports preserve all 382 components, 216 nets and pin memberships;
+  reference/value/footprint/net checks against the circuit contract pass. Strict
+  saved PCB parity now passes all 1,175 numbered pads: the three U200 NC names
+  reflect drawing unit C, without connecting those unused outputs.
+- PCB changes are limited to the three DNP attributes and those three NC names.
+  All 740 segments, 113 vias, placements, pad geometry and footprint artwork are
+  unchanged. No routing, DRC rerun, physical test or new logic-model run is claimed.
+  Firmware, libraries, executable specifications and other variants are unchanged.
+
+Evidence: `.scratch/schematic-corrections-20260921/` contains the verified initial
+bundle, source hashes, native exports/ERC, population check, semantic comparisons
+and MCP journal. The updated native PDF is
+`exports/odrive-v4-power-corrections-20260921.pdf`. These are local ignored evidence,
+not build dependencies. Tool limitations and the isolated MCP extensions used for
+these changes are recorded in [LOG](LOG.md).
+
 ## Outstanding work
 
 The next implementation milestone, once implementation resumes, is a complete
@@ -217,11 +255,16 @@ switching tests, then control loops and full-envelope physical qualification.
 The presentation review did not implement those missing circuits or perform
 physical tests.
 
-C300–C302 are labelled DNP in their values and assembly notes, but the current
-Konnect component editor does not expose native schematic population flags.
-**Their native DNP flags are not set.** Resolve that through supported MCP
-capabilities before producing an assembly BOM; the notes alone are insufficient.
-The nominal 0 Ω input links and 47 Ω/470 pF output filters are provisional.
+C300–C302 remain intentionally unpopulated pending analog qualification; their
+native assembly flags are now set as described above. The nominal 0 Ω input
+links and 47 Ω/470 pF output filters are still provisional.
+
+CORE_PROTECTIONS_OK and WAKE_PROTECTIONS_OK currently have pull-downs and logic
+consumers but no implemented protective qualifiers that drive them high. The
+logic models inject these conditions; they do not prove a real shutdown path.
+VBUS_A, TEMP_PWR, TEMP_BRK, C_BRAKE_REQ and BRK_OK still terminate only at J601.
+The controller-supply PG threshold conflict below also remains open. None of
+these conditions is resolved by the corrected ERC declarations or assembly flags.
 
 Other remaining gates include exact passive MPNs and voltage-bias derating,
 procurement, force/Kelvin land qualification, board mounting, creepage/clearance,
@@ -238,7 +281,6 @@ motor test or 56 V energization is authorized by this checkpoint.
 | ICD 200 mA illustrative fan allowance vs this draft's 150 mA fan allocation | Different assumptions, neither measured or approved. Reconcile the auxiliary supply budget against the actual fan and transient loads. |
 | [CSS4J rating](v4-modular-56v-components.md#2-sensing-and-torque-accuracy): manufacturer 8 W vs cached 4 W description | Supplied revision/terminal-temperature derating remains unconfirmed; retain the conservative study screen without declaring a board rating. |
 | [Controller supply](v4-power-control-supply.md) vs ICD 4.75 V minimum | PG falling thresholds do not guarantee 4.75 V at C; OV recovery can require power removal. Qualify voltage drop, transients, thresholds and restart policy. |
-| C300–C302 DNP text vs native assembly flags | Sources retain ordinary population flags. Notes are not a valid assembly exclusion; resolve via supported CAD workflow before generating an assembly BOM. |
 | Application/protection choices | R1–R9, sensor/ADC/isolation choice, parallel FET count, current rating, source/brake/TVS/fuse coordination and passive backup energy are still open. Draft implementation does not approve them. |
 
 No conflict is resolved by choosing the newest prose. The U616 wake equation

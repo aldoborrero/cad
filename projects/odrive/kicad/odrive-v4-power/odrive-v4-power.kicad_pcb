@@ -17610,7 +17610,7 @@
 			(size 0.25 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U200-SOC-Pad23)")
+			(net "unconnected-(U200C-SOC-Pad23)")
 			(uuid "35ea779b-81cc-4a12-9d91-b2d072785489")
 		)
 		(pad "24" smd roundrect
@@ -17618,7 +17618,7 @@
 			(size 0.25 0.875)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U200-SOB-Pad24)")
+			(net "unconnected-(U200C-SOB-Pad24)")
 			(uuid "79dd15e4-19ef-4528-947e-2ba0366e8b04")
 		)
 		(pad "25" smd roundrect
@@ -17626,7 +17626,7 @@
 			(size 0.875 0.25)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U200-SOA-Pad25)")
+			(net "unconnected-(U200C-SOA-Pad25)")
 			(uuid "5a051922-930f-47c2-84a6-853d045767f9")
 		)
 		(pad "26" smd roundrect
@@ -52048,6 +52048,7 @@
 			)
 		)
 		(path "/6cb9e90e-af8e-478d-9f26-d288d96f65ff/688dc1b6-43ca-4d78-85b5-1d7f7f6f10c4")
+		(attr dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)
@@ -64571,6 +64572,7 @@
 			)
 		)
 		(path "/6cb9e90e-af8e-478d-9f26-d288d96f65ff/0ea22e87-fece-4640-8f34-2b808e124c11")
+		(attr dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)
@@ -77075,6 +77077,7 @@
 			)
 		)
 		(path "/6cb9e90e-af8e-478d-9f26-d288d96f65ff/a3d09d16-c111-4869-85b7-b6062620fb37")
+		(attr dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)

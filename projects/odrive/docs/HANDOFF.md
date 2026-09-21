@@ -27,18 +27,20 @@ or a package smoke test is not evidence of hardware correctness.
 
 ## Scope of this phase
 
-Documentation consolidation is complete. The subsequent authorized schematic
-readability pass replaces many per-pin labels with local wires, functional
-layout and connected overview ports. Electrical connectivity is preserved;
-this does not close the missing protection, braking or physical-validation work.
-See the [presentation review](v4-power-implementation.md#schematic-presentation-review)
-for its evidence and remaining ERC findings.
+Documentation consolidation and the connectivity-preserving readability pass are
+complete. The user subsequently authorized fixing review findings. The
+[review corrections](v4-power-implementation.md#review-corrections--2026-09-21)
+set native schematic/PCB DNP flags, declare five existing internal supply paths
+for ERC and reconcile three isolated driver NC names. ERC remains incomplete
+(2 errors / 11 warnings); strict saved PCB/netlist parity now passes.
 
-The PCB, firmware, executable specifications and other hardware variants were
-not changed. No routing, component adoption, architecture change, purchase,
-fabrication, flashing or PR merge belongs to this pass. Existing mono work
-remains stopped. Do not replay old construction scripts: their placement
-coordinates predate the revised schematic.
+PCB geometry/routing, firmware, executable specifications and other variants
+remain unchanged. Input protection, braking and analog fault qualification still
+need bounded application requirements before component/threshold implementation.
+Do not interpret authorization to fix findings as approval of illustrative
+current, voltage or thermal ratings. No routing, purchase, fabrication, flashing
+or PR merge was performed. Existing mono work remains stopped. Do not replay old
+construction scripts: their placement coordinates predate the revised schematic.
 
 The intended direction and alternatives are in the
 [architecture study](v4-modular-56v-study.md); implemented choices are in
