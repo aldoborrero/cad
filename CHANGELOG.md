@@ -4,6 +4,17 @@ Notable changes to this repo. Newest first.
 
 ## Unreleased
 
+- Update every flake input (nixpkgs 2026-07-26 → 2026-12-01: FreeCAD 1.1.4,
+  KiCad 10.0.8, OpenSCAD 2026.11 snapshot, OrcaSlicer 2.5.3). Three builds needed
+  fixes. Konnect now links the system AWS-LC and SQLite, because nixpkgs' cargo hook
+  stops `-sys` crates building their vendored copies. kicad-backplane carries its
+  own copy of nixpkgs' `writable.patch`: the new one is rebased on 10.0.8 and
+  still applies to the 10.0.6 fork, but into the wrong block of
+  `project_template.cpp`. openscad-unstable is built without its test suite:
+  about 150 of 2779 preview tests segfault in EGL inside the sandbox, a
+  different subset each run (one run here), and Hydra has no binary for it.
+  marble-run's `check` still reports 34/34 parts at their recorded volumes.
+
 - Add `bin/mw-export` to flatten marble-run into a single OpenSCAD file for
   MakerWorld, with a part selector and piece-scoped parameter overrides.
   Adapt the earlier exporter to the current `projects/marble-run/openscad`

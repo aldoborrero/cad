@@ -41,6 +41,8 @@ pkgs.rustPlatform.buildRustPackage {
     pkgs.protobuf
     # nng-sys builds NNG from C sources.
     pkgs.cmake
+    # aws-lc-sys finds the system AWS-LC below through its .pc files.
+    pkgs.pkg-config
   ];
 
   cargoBuildFlags = onlyTheServer;
@@ -61,6 +63,14 @@ pkgs.rustPlatform.buildRustPackage {
   preCheck = ''
     export HOME="$TMPDIR"
   '';
+
+  # nixpkgs' cargo setup hook makes -sys crates link system libraries instead of
+  # building their vendored copies: aws-lc-sys (under rustls) panics without an
+  # AWS-LC since 0.43, and libsqlite3-sys (under rusqlite) asks for -lsqlite3.
+  buildInputs = [
+    pkgs.aws-lc
+    pkgs.sqlite
+  ];
 
   env.PROTOC = "${pkgs.protobuf}/bin/protoc";
 

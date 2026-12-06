@@ -292,7 +292,7 @@ for what more than one project shares.
   attempts here blamed a preference key (autoload lists, tab bar, toolbar visibility) and
   the next run refuted each, because at a ~50 % failure rate three green runs happen 12 %
   of the time.
-- **FreeCAD in nixpkgs is stable 1.1.1**; upstream "latest" are weekly AppImages, which are
+- **FreeCAD in nixpkgs is stable 1.1.4**; upstream "latest" are weekly AppImages, which are
   sealed and do not compose with nix-managed addons — stay on `freecad-wayland` for that.
 - **Every 3D model in nixpkgs' KiCad library is a `.stpZ`, and FreeCAD cannot open one.**
   `pkgs/by-name/ki/kicad/libraries.nix` runs `stepreduce` and then

@@ -21,7 +21,13 @@ let
             pname = "kicad-backplane-base";
             # Bypass libstdc++'s direct RDSEED default for UUID entropy: the host
             # reproduced AMD-SB-7055-like zero output. Keep the OS RNG instead.
-            patches = old.patches ++ [ ./kicad-backplane-os-entropy.patch ];
+            # nixpkgs rebases writable.patch onto its own KiCad release; once that moved
+            # past 10.0.6 it still applied to this fork, with fuzz, into the wrong block
+            # of project_template.cpp. Carry the copy cut against 10.0.6 instead.
+            patches = builtins.filter (p: !(lib.hasSuffix "writable.patch" (toString p))) old.patches ++ [
+              ./kicad-backplane-writable.patch
+              ./kicad-backplane-os-entropy.patch
+            ];
             cmakeFlags = old.cmakeFlags ++ [ (lib.cmakeBool "KICAD_IPC_API" true) ];
             postInstall = (old.postInstall or "") + ''
               mkdir -p $out/share/doc/kicad-backplane

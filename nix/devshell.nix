@@ -46,7 +46,10 @@ pkgs.mkShellNoCC {
     # `openscad` in nixpkgs is still 2021.01, which predates the Manifold CSG backend.
     # marble-run's accelerator is a swept solid of a few hundred slabs: seconds under
     # Manifold, minutes under the old CGAL backend. Hence the unstable snapshot.
-    openscad-unstable
+    # Its ctest suite renders previews through EGL, which segfaults (exit -11) in
+    # the build sandbox for ~150 of 2779 tests, a different subset each run, so
+    # Hydra has no binary for it either. Skip the suite rather than the update.
+    (openscad-unstable.overrideAttrs { doCheck = false; })
     # freecad-wayland plus addons and preferences; still `freecad` and `freecadcmd`.
     perSystem.self.freecad
     # OrcaSlicer, which the slicercad workbench sends to when Bambu Studio is not
