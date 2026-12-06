@@ -30,3 +30,7 @@ __pycache__/
 
 # git worktrees created for feature work
 .claude/worktrees/
+.worktrees/
+
+# KiCad 10 local history
+.history/

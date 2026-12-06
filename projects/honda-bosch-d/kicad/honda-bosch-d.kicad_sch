@@ -1,0 +1,2993 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "efcc6574-7257-5db5-a77f-94af9a6ea8a9")
+	(paper "A3")
+	(title_block
+		(title "Honda Bosch D - cable assembly proposal")
+		(date "2026-09-22")
+		(rev "A - REVIEW")
+		(company "CR-V e:HEV Europe / comma hardware review")
+		(comment 1 "Document-checked wiring; vehicle validation pending")
+	)
+	(lib_symbols
+		(symbol "HarnessD:MX34M12"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MX34M12"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Logical pin order; see wire-entry cavity view. No PCB footprint."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MX34M12_0_1"
+				(rectangle
+					(start -2.54 2.54)
+					(end 2.54 -111.76)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "MX34M12_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name "P1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -63.5 0)
+					(length 5.08)
+					(name "P2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -40.64 0)
+					(length 5.08)
+					(name "P3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -20.32 0)
+					(length 5.08)
+					(name "P4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -99.06 0)
+					(length 5.08)
+					(name "P5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -109.22 0)
+					(length 5.08)
+					(name "P6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -10.16 0)
+					(length 5.08)
+					(name "P7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -71.12 0)
+					(length 5.08)
+					(name "P8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -50.8 0)
+					(length 5.08)
+					(name "P9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -30.48 0)
+					(length 5.08)
+					(name "P10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -78.74 0)
+					(length 5.08)
+					(name "P11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -86.36 0)
+					(length 5.08)
+					(name "P12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "HarnessD:Molex12"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Molex12"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Logical pin order; see wire-entry cavity view. No PCB footprint."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Molex12_0_1"
+				(rectangle
+					(start -2.54 2.54)
+					(end 2.54 -111.76)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Molex12_1_1"
+				(pin passive line
+					(at 7.62 -99.06 180)
+					(length 5.08)
+					(name "P1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -109.22 180)
+					(length 5.08)
+					(name "P2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -63.5 180)
+					(length 5.08)
+					(name "P3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 5.08)
+					(name "P4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -71.12 180)
+					(length 5.08)
+					(name "P5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -10.16 180)
+					(length 5.08)
+					(name "P6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -78.74 180)
+					(length 5.08)
+					(name "P7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -20.32 180)
+					(length 5.08)
+					(name "P8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -30.48 180)
+					(length 5.08)
+					(name "P9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -40.64 180)
+					(length 5.08)
+					(name "P10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -50.8 180)
+					(length 5.08)
+					(name "P11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -86.36 180)
+					(length 5.08)
+					(name "P12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "HarnessD:Molex18"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Molex18"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Logical pin order; see wire-entry cavity view. No PCB footprint."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Molex18_0_1"
+				(rectangle
+					(start -25.4 2.54)
+					(end 25.4 -81.28)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Molex18_1_1"
+				(pin passive line
+					(at -33.02 -10.16 0)
+					(length 7.62)
+					(name "P1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -33.02 0 0)
+					(length 7.62)
+					(name "P2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -33.02 -63.5 0)
+					(length 7.62)
+					(name "P3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -33.02 -20.32 0)
+					(length 7.62)
+					(name "P4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -33.02 -76.2 0)
+					(length 7.62)
+					(name "P5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -33.02 -30.48 0)
+					(length 7.62)
+					(name "P6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -33.02 -50.8 0)
+					(length 7.62)
+					(name "P7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -33.02 -40.64 0)
+					(length 7.62)
+					(name "P8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -40.64 180)
+					(length 7.62)
+					(name "P9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -88.9 90)
+					(length 7.62)
+					(name "P10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -50.8 180)
+					(length 7.62)
+					(name "P11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -88.9 90)
+					(length 7.62)
+					(name "P12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -63.5 180)
+					(length 7.62)
+					(name "P13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 0 180)
+					(length 7.62)
+					(name "P14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -76.2 180)
+					(length 7.62)
+					(name "P15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -20.32 180)
+					(length 7.62)
+					(name "P16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -10.16 180)
+					(length 7.62)
+					(name "P17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 33.02 -30.48 180)
+					(length 7.62)
+					(name "P18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "HarnessD:WireLinkOption"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "JP"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "WireLinkOption"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Logical pin order; see wire-entry cavity view. No PCB footprint."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "WireLinkOption_0_1"
+				(circle
+					(center -2.54 0)
+					(radius 0.5)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 0)
+					(radius 0.5)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "WireLinkOption_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 4.58)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 4.58)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Reused adapter is not a new PCB design. No Honda artwork or vehicle VIN included. See README and issue draft for evidence and limitations."
+		(exclude_from_sim no)
+		(at 20 279 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "054cc018-808c-5d42-87d0-bfd759e66f8b")
+	)
+	(text "10"
+		(exclude_from_sim no)
+		(at 212.4 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "08254b85-7f1c-5a80-855c-94b2166f35fe")
+	)
+	(text "6"
+		(exclude_from_sim no)
+		(at 46.2 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0832c237-a9c6-51f5-a8e3-4402253a487a")
+	)
+	(text "9"
+		(exclude_from_sim no)
+		(at 212.4 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0b30eb24-8ee0-5493-9caf-054938d67c8e")
+	)
+	(text "ACC-CAN L / CAN1 L"
+		(exclude_from_sim no)
+		(at 254.38 109.56 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "0c5b478d-4619-5e38-bbfa-0ace53bff501")
+	)
+	(text "13"
+		(exclude_from_sim no)
+		(at 198 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0cbac7cf-dfeb-5708-9a30-67ee6b8b6976")
+	)
+	(text "12"
+		(exclude_from_sim no)
+		(at 205.2 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0f030954-517e-5458-8f67-c44e4be718e7")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 241.2 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "11268b49-ece6-5c47-888b-0f0c6e0d47e5")
+	)
+	(text "ONE PHYSICAL\n18-WAY PLUG\n\nBox circuits are\nexternal to this\ncable schematic."
+		(exclude_from_sim no)
+		(at 191 88 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "15876e37-bd8e-53a0-97fa-0b7d8f3e47dd")
+	)
+	(text "ACC-CAN H / CAN1 H"
+		(exclude_from_sim no)
+		(at 254.38 99.4 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "1ce029ce-0a51-5644-a96b-ee4e111528eb")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 350.2 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "22e7effe-422c-52e1-869d-fa45a7974416")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 46.2 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2374141c-6f70-5e2f-a0f1-85feafc3b4d3")
+	)
+	(text "F-CAN L / CAN0 L"
+		(exclude_from_sim no)
+		(at 56.26 89.24 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "26523137-74b5-5f20-86fd-7aa76e14b3bf")
+	)
+	(text "F-CAN L / CAN2 L"
+		(exclude_from_sim no)
+		(at 254.38 89.24 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "274df582-187d-5c8d-80f8-fa0b256c0a86")
+	)
+	(text "Stock Bosch A pin 1 reaches CAN0_L.\nRemap before connecting vehicle power."
+		(exclude_from_sim no)
+		(at 23 255 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "28416839-951a-5546-87c8-143ad9afdcf0")
+	)
+	(text "J3 / to existing harness box v3"
+		(exclude_from_sim no)
+		(at 182 215 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "2a0bc00a-8e34-5f5c-ac7a-dedb2e33b716")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 234 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2db6f7aa-4fc3-5ed3-9bdc-3e93f5afc8d7")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 53.4 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3515ec1e-2eca-5b59-800e-de29c2cac695")
+	)
+	(text "1->4    2->3    3->10    4->8\n5->1    6->2    7->6     8->5\n9->11  10->9   11->7   12->12"
+		(exclude_from_sim no)
+		(at 23 240 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "3898cd45-5e27-597f-9a88-4b6ffb4e058d")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 60.6 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ccae838-cf51-5b57-8d06-9fc9588fcaa2")
+	)
+	(text "8"
+		(exclude_from_sim no)
+		(at 39 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "41eb30f4-edf7-57fe-90ea-8ad568ad8e0e")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 335.8 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "468c42f7-b3d3-5397-ae2b-91798a6e90b7")
+	)
+	(text "11"
+		(exclude_from_sim no)
+		(at 24.6 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c495e00-8ed0-5968-abee-4f8cda1e7c03")
+	)
+	(text "Sources: Honda E003909 (factual pin data only); JAE SJ115557 rev.3; commaai/hardware 530b7da (harness/v3)."
+		(exclude_from_sim no)
+		(at 20 273 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "4e7c7440-e4a4-5f4b-86d0-9f6693bee061")
+	)
+	(text "COMMA HARNESS BOX v3"
+		(exclude_from_sim no)
+		(at 178.36 38 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "4f3356e8-dce6-540d-a446-40c65d3a6d47")
+	)
+	(text "7"
+		(exclude_from_sim no)
+		(at 39 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "53228c8e-cb95-5498-aec0-a6babca22d2d")
+	)
+	(text "17"
+		(exclude_from_sim no)
+		(at 183.6 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "565d1d28-a37a-5cc0-aa13-94c9d394b192")
+	)
+	(text "6"
+		(exclude_from_sim no)
+		(at 226.8 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "57b47834-7be9-594b-9294-8a7d0697a502")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 56.26 68.92 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "5a1c7f88-bdca-51dc-a2b3-f18d8b56aa42")
+	)
+	(text "BUILD REVIEW: heater current, IGN load, wire/contact ratings, termination and vehicle cavity orientation remain to be verified."
+		(exclude_from_sim no)
+		(at 20 267 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "62ffde3a-f461-56d3-9e0e-d757ceb30320")
+	)
+	(text "12"
+		(exclude_from_sim no)
+		(at 364.6 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "695f163c-5471-50e8-b84d-361eee69541e")
+	)
+	(text "7"
+		(exclude_from_sim no)
+		(at 219.6 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6db686d1-deb6-5da2-90f6-569dd68d0824")
+	)
+	(text "TERMINATION / MEASURE BEFORE SELECTING"
+		(exclude_from_sim no)
+		(at 147 228 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "6ff1ade9-9ffd-5465-ace5-cb040b65de5b")
+	)
+	(text "10"
+		(exclude_from_sim no)
+		(at 350.2 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "72243c14-1db9-5252-843c-2cce3ba70c92")
+	)
+	(text "9"
+		(exclude_from_sim no)
+		(at 343 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "752be761-7421-520d-8799-7270a3552b8e")
+	)
+	(text "IG1 / 12V"
+		(exclude_from_sim no)
+		(at 254.38 58.76 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "753c3855-da8b-589a-aa82-4b13776b8c84")
+	)
+	(text "BOSCH A ADAPTER / MX34 -> J1"
+		(exclude_from_sim no)
+		(at 23 228 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7865178c-7e4c-5e1c-b293-41aac957445e")
+	)
+	(text "ACC-CAN H / CAN1 H"
+		(exclude_from_sim no)
+		(at 56.26 99.4 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "7c53f81c-b040-51fa-a92c-96fa02fdfe84")
+	)
+	(text "8"
+		(exclude_from_sim no)
+		(at 335.8 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7cb9bafb-a5bc-5f4b-a6cd-c05a8ba4898b")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 254.38 68.92 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "80733453-08c7-5c91-8238-6cf057f9f3d9")
+	)
+	(text "VEHICLE / BOSCH A ADAPTER"
+		(exclude_from_sim no)
+		(at 20.64 38 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "80772a45-dc52-5d43-a421-b292577d18ac")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 53.4 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8348a327-1fbf-5845-b1b1-caddeac92135")
+	)
+	(text "WIRE ENTRY VIEW / LATCH UP"
+		(exclude_from_sim no)
+		(at 23 190 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "89787d99-cf0e-5a63-bd49-4bcfb73092fa")
+	)
+	(text "15"
+		(exclude_from_sim no)
+		(at 190.8 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8e016756-46da-55c9-9296-dbd2b36581e9")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 60.6 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "96ac244d-f488-51e4-b3f3-d41f04073441")
+	)
+	(text "9"
+		(exclude_from_sim no)
+		(at 31.8 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "98f9b422-c250-540e-93c7-3b6f8f86ab1d")
+	)
+	(text "HONDA BOSCH D  |  CR-V e:HEV / 12-way camera"
+		(exclude_from_sim no)
+		(at 20 18 0)
+		(effects
+			(font
+				(size 2.4 2.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "9e9daf63-6e53-52bb-b567-0f1d09c36c02")
+	)
+	(text "6"
+		(exclude_from_sim no)
+		(at 364.6 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9fbac656-463d-5dc5-8ae4-29f37e9607d4")
+	)
+	(text "IG1 / 12V"
+		(exclude_from_sim no)
+		(at 56.26 58.76 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "a3e363cc-2d9a-5bdb-b1af-fa89004b3c65")
+	)
+	(text "10"
+		(exclude_from_sim no)
+		(at 31.8 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a8edf098-8da8-5824-bcec-698d697f8f4a")
+	)
+	(text "16"
+		(exclude_from_sim no)
+		(at 190.8 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "aba7049b-f722-54b5-81c2-7279dc43a3b1")
+	)
+	(text "14"
+		(exclude_from_sim no)
+		(at 198 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b79720be-e0d0-5646-9190-3fa63a7742a8")
+	)
+	(text "C_HTR_PWR / direct vehicle-to-camera conductor"
+		(exclude_from_sim no)
+		(at 105 167.98 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "b8760c0d-cadd-5acc-99ba-3e1edb75b88e")
+	)
+	(text "Direct: 1-17, 2-14, 7-11, 8-9.\nPowered bypass: 4-16, 6-18. Internal: 3-4, 13-18.\nIntercept separates CAN0 from CAN2; CAN1 passes.\nCAN2: switched 120R (60R with JP2).\nJP1 enables switched CAN0 termination."
+		(exclude_from_sim no)
+		(at 285 245 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left)
+		)
+		(uuid "b90e7ac8-8cf1-5519-93e4-fd9619bdf0ca")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 234 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bab6d167-7997-5188-8b10-ccf70a153096")
+	)
+	(text "F-CAN H / CAN0 H"
+		(exclude_from_sim no)
+		(at 56.26 79.08 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "be24b0be-54a5-5973-877c-ba97076bf183")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 357.4 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bebdfbb1-383e-5349-9874-5c2f1fa4e217")
+	)
+	(text "ACC-CAN L / CAN1 L"
+		(exclude_from_sim no)
+		(at 56.26 109.56 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "bf6a77d0-bc3f-53b6-b70f-9c0b6d0d4b80")
+	)
+	(text "CAMERA / 12P FEMALE"
+		(exclude_from_sim no)
+		(at 330.76 38 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "c38c4240-0400-5622-b4dd-b750af86fb55")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 328.6 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c4297494-ba22-5231-a8f7-c93f61737f72")
+	)
+	(text "Camera terminates split pair: consider JP1 (3-5).\nCamera is unterminated tap: consider JP2 (13-15).\nMeasure isolated camera AND vehicle segments.\nDo not fit both. Box supplies the resistors.\nBoth DNP here is not a validated build state."
+		(exclude_from_sim no)
+		(at 147 245 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "c61027af-25de-5829-85e9-e64cca2dd030")
+	)
+	(text "5"
+		(exclude_from_sim no)
+		(at 226.8 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c725b75f-635e-5936-8f85-8126d142a73a")
+	)
+	(text "J1 / to reused Bosch A PCB"
+		(exclude_from_sim no)
+		(at 23 215 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "cb20e47e-661c-561f-9750-b86bb3c7ca7d")
+	)
+	(text "REVIEW PROPOSAL - E003909 pin data + comma harness v3. Not vehicle-tested. Name subject to comma approval."
+		(exclude_from_sim no)
+		(at 20 25 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left)
+		)
+		(uuid "cbabb6d8-80d3-5aaf-9101-35dfbbce7105")
+	)
+	(text "12"
+		(exclude_from_sim no)
+		(at 24.6 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cd4504a3-3409-5942-9936-c5205a83dc1a")
+	)
+	(text "EXISTING BOX / REFERENCE ONLY"
+		(exclude_from_sim no)
+		(at 285 228 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d0698471-ea4e-5f12-b816-e552c1719728")
+	)
+	(text "7"
+		(exclude_from_sim no)
+		(at 328.6 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "db975db9-cf4c-5ad3-8b5d-8b26cdc52a94")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 241.2 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e2aed6a5-df4d-57ea-b375-5c7d3954b629")
+	)
+	(text "18"
+		(exclude_from_sim no)
+		(at 183.6 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e3a64867-ad6e-5a61-bae7-8ac6d184aad9")
+	)
+	(text "F-CAN H / CAN2 H"
+		(exclude_from_sim no)
+		(at 254.38 79.08 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "e3c334f4-d895-5f0f-bf4d-3499f27128f2")
+	)
+	(text "J2 / to camera"
+		(exclude_from_sim no)
+		(at 327 215 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "e4652389-aee9-57fb-89ce-83496ca7afb6")
+	)
+	(text "11"
+		(exclude_from_sim no)
+		(at 357.4 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f0c916e0-b7eb-5984-be73-fc50eb06cad6")
+	)
+	(text "8"
+		(exclude_from_sim no)
+		(at 219.6 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f0e196a9-0cf3-57dd-8cbf-ce17045b8450")
+	)
+	(text "WIRE ENTRY VIEW / LATCH UP"
+		(exclude_from_sim no)
+		(at 182 190 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f3a45209-9b3a-5269-850f-de325fff1411")
+	)
+	(text "11"
+		(exclude_from_sim no)
+		(at 205.2 205 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f50cb971-2f4d-5c6a-88a6-87b8eb7c3aa0")
+	)
+	(text "WIRE ENTRY VIEW / LATCH UP"
+		(exclude_from_sim no)
+		(at 327 190 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f5603489-013c-5030-87da-ea83b83b0755")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 343 199 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fa5a754d-c87d-59d1-b4b6-3c10c06f1281")
+	)
+	(text "Symbol pin order follows wires. X = no terminal fitted. JP1 / JP2: alternative links, both DNP pending termination measurements."
+		(exclude_from_sim no)
+		(at 20 181 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+			)
+			(justify left)
+		)
+		(uuid "fba66c50-5180-57e3-94dd-c0d35158c42f")
+	)
+	(text "C_HTR_GND / direct vehicle-to-camera conductor"
+		(exclude_from_sim no)
+		(at 105 157.82 0)
+		(effects
+			(font
+				(size 1.3 1.3)
+			)
+			(justify left)
+		)
+		(uuid "fd1cacf1-f912-5da8-a315-72c669d57796")
+	)
+	(no_connect
+		(at 48.26 124.46)
+		(uuid "02a2ac50-a78c-58b6-aa80-4a88cd1d90ee")
+	)
+	(no_connect
+		(at 358.14 147.32)
+		(uuid "11bf0c83-76f0-5b22-8b76-4cce76c52815")
+	)
+	(no_connect
+		(at 358.14 139.7)
+		(uuid "24278ae0-f5a3-58c5-9144-245734536c8b")
+	)
+	(no_connect
+		(at 48.26 139.7)
+		(uuid "5c09c02c-77d2-597f-b7ab-6932e1bb5e94")
+	)
+	(no_connect
+		(at 223.52 149.86)
+		(uuid "91fa8804-5524-5166-9f67-9ff452bcef74")
+	)
+	(no_connect
+		(at 48.26 147.32)
+		(uuid "931816bf-db62-58e6-b671-e0242348e0af")
+	)
+	(no_connect
+		(at 48.26 132.08)
+		(uuid "985ca9e6-bfd6-5bc8-a534-50f55357fa4e")
+	)
+	(no_connect
+		(at 358.14 124.46)
+		(uuid "b572d84f-741c-598f-b0b9-7356ebd9e38a")
+	)
+	(no_connect
+		(at 203.2 149.86)
+		(uuid "bf29d4e2-6ad7-50cd-8971-fa17970778a7")
+	)
+	(no_connect
+		(at 358.14 132.08)
+		(uuid "f464e28f-caf5-55d8-bb0b-8b6298a5cc23")
+	)
+	(wire
+		(pts
+			(xy 358.14 71.12) (xy 246.38 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01b8675c-ce65-5a06-891d-75936088a943")
+	)
+	(polyline
+		(pts
+			(xy 343.6 193) (xy 353.6 193)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "08a2d863-fd6a-54a4-a4f1-f76eaf7aed57")
+	)
+	(wire
+		(pts
+			(xy 302.26 124.46) (xy 302.26 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1904aa73-164d-5c65-af88-9475b081c3d7")
+	)
+	(wire
+		(pts
+			(xy 246.38 124.46) (xy 302.26 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1967161b-4bfd-58bc-998b-04943faf91b8")
+	)
+	(polyline
+		(pts
+			(xy 219.4 195) (xy 219.4 193)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "1f0c985f-a818-5725-8cf0-dc12df0a6346")
+	)
+	(wire
+		(pts
+			(xy 358.14 111.76) (xy 246.38 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23e5ea6d-3f22-56a4-874c-89cd9d24ba92")
+	)
+	(polyline
+		(pts
+			(xy 209.4 193) (xy 219.4 193)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "2fd3ca21-3416-5037-9090-9f97bff99913")
+	)
+	(polyline
+		(pts
+			(xy 23 195) (xy 23 209)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "34b78c0b-323c-53e7-88aa-348a8ff3749c")
+	)
+	(polyline
+		(pts
+			(xy 246.8 195) (xy 246.8 209)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "42e4b8f0-3218-5893-8337-ce7feddf4385")
+	)
+	(wire
+		(pts
+			(xy 48.26 81.28) (xy 180.34 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49a0015c-6194-5c87-ab8a-577bb3a0f82c")
+	)
+	(polyline
+		(pts
+			(xy 327 209) (xy 370.2 209)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "4a19af1c-8462-55d5-bc30-7f80cdf721a5")
+	)
+	(wire
+		(pts
+			(xy 48.26 91.44) (xy 180.34 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c1581c8-07fe-5732-b4b4-9670d397fe9f")
+	)
+	(wire
+		(pts
+			(xy 246.38 137.16) (xy 287.02 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51146a50-50be-563d-afe0-ea317eb7d43d")
+	)
+	(wire
+		(pts
+			(xy 48.26 60.96) (xy 180.34 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51d1e38d-75f6-50e7-ad1e-56c1277fc3dd")
+	)
+	(polyline
+		(pts
+			(xy 327 195) (xy 327 209)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "5aed7174-33de-5ca0-877c-fa4ea6b56e12")
+	)
+	(polyline
+		(pts
+			(xy 370.2 195) (xy 370.2 209)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "5bee22bf-93ba-5d4f-b3de-540f41b7ca7c")
+	)
+	(wire
+		(pts
+			(xy 180.34 137.16) (xy 139.7 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c1ac747-9f4a-50dd-8433-3a218d35d9a4")
+	)
+	(polyline
+		(pts
+			(xy 39.6 195) (xy 39.6 193)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "67685629-ac77-5d82-a852-31786f4c081e")
+	)
+	(polyline
+		(pts
+			(xy 182 209) (xy 246.8 209)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "6db1ad8f-b735-515e-9f25-6d0d87bc6f4a")
+	)
+	(polyline
+		(pts
+			(xy 182 195) (xy 182 209)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "768991f4-e562-5f15-b90b-2cccdf41fb51")
+	)
+	(polyline
+		(pts
+			(xy 343.6 195) (xy 343.6 193)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "7a1e0b6d-733b-53c0-b4e7-00355b90117f")
+	)
+	(polyline
+		(pts
+			(xy 66.2 195) (xy 66.2 209)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "864467ab-c39f-5de7-940b-86bca06bf788")
+	)
+	(wire
+		(pts
+			(xy 358.14 91.44) (xy 246.38 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ddd96d6-1774-50b2-88b9-119cdceafd73")
+	)
+	(polyline
+		(pts
+			(xy 49.6 195) (xy 49.6 193)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "a30d720e-eebc-5cdb-bb7b-58058aea2169")
+	)
+	(wire
+		(pts
+			(xy 358.14 101.6) (xy 246.38 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b15d9f10-4e99-55ad-a073-199f2d5e0078")
+	)
+	(wire
+		(pts
+			(xy 180.34 124.46) (xy 124.46 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4384867-2fe3-566f-9064-4763a6eae7b1")
+	)
+	(polyline
+		(pts
+			(xy 353.6 195) (xy 353.6 193)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "b44f4e17-7e98-583b-ae6a-2ae6d2a8c536")
+	)
+	(wire
+		(pts
+			(xy 48.26 160.02) (xy 358.14 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbe60407-4a39-5cea-a52e-08ae842527f5")
+	)
+	(wire
+		(pts
+			(xy 358.14 81.28) (xy 246.38 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc699d56-d331-55c8-b412-85ce20915c00")
+	)
+	(polyline
+		(pts
+			(xy 23 209) (xy 66.2 209)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "bc8d6ee1-df42-5e75-8667-1f7348732311")
+	)
+	(wire
+		(pts
+			(xy 48.26 170.18) (xy 358.14 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd8cd67e-de64-5f38-b263-81f86c7fcf2c")
+	)
+	(polyline
+		(pts
+			(xy 209.4 195) (xy 209.4 193)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "c15eb673-4c1d-5876-8f3b-e725ea44214b")
+	)
+	(wire
+		(pts
+			(xy 124.46 124.46) (xy 124.46 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6e9b380-d3c8-56c7-ad71-44fed3358a74")
+	)
+	(polyline
+		(pts
+			(xy 20 30) (xy 400 30)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "c8c9fded-9c99-52cf-b291-46638f72bdff")
+	)
+	(wire
+		(pts
+			(xy 48.26 101.6) (xy 180.34 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0301b05-bd7a-5b1d-85cd-42776ca39722")
+	)
+	(wire
+		(pts
+			(xy 358.14 60.96) (xy 246.38 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d549984f-80bb-5cd2-8864-cf7481a775bd")
+	)
+	(polyline
+		(pts
+			(xy 182 195) (xy 246.8 195)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "e16bb7a3-ad3f-5527-a374-44e3430f20e3")
+	)
+	(wire
+		(pts
+			(xy 48.26 111.76) (xy 180.34 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e22db329-933f-5673-807f-4f13ac2491b4")
+	)
+	(polyline
+		(pts
+			(xy 20 221) (xy 400 221)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "e2ade1bd-a52d-5da6-8c51-64270ebb66ee")
+	)
+	(polyline
+		(pts
+			(xy 39.6 193) (xy 49.6 193)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "e57efb6c-889f-5441-876a-6164b34d1c19")
+	)
+	(wire
+		(pts
+			(xy 48.26 71.12) (xy 180.34 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f40348e5-4940-5499-a473-0a72aac8a05b")
+	)
+	(polyline
+		(pts
+			(xy 327 195) (xy 370.2 195)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "fc8a6c9b-7e0c-5c19-b7ad-042311d2ef5a")
+	)
+	(polyline
+		(pts
+			(xy 23 195) (xy 66.2 195)
+		)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(uuid "fdcceeee-8697-53eb-a6fc-1dbff11e6aad")
+	)
+	(symbol
+		(lib_id "HarnessD:WireLinkOption")
+		(at 294.64 137.16 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "7720a29f-e89e-5abf-9755-1ed031fcb4b3")
+		(property "Reference" "JP2"
+			(at 294.64 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "13-15 / DNP"
+			(at 294.64 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Logical pin order; see wire-entry cavity view. No PCB footprint."
+			(at 294.64 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "36942a1a-0181-50c4-a3b0-4287f7991fc7")
+		)
+		(pin "2"
+			(uuid "172aba14-cc19-5ea3-8549-4226753e2199")
+		)
+		(instances
+			(project "honda-bosch-d"
+				(path "/efcc6574-7257-5db5-a77f-94af9a6ea8a9"
+					(reference "JP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HarnessD:Molex12")
+		(at 40.64 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "aa10a9a6-6bdc-5e7a-866f-1aceff22bee1")
+		(property "Reference" "J1"
+			(at 40.64 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "501646-1200"
+			(at 40.64 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Logical pin order; see wire-entry cavity view. No PCB footprint."
+			(at 40.64 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d2532bac-6c46-53e0-9bc4-9fb505844d7c")
+		)
+		(pin "2"
+			(uuid "941f958b-be91-5e34-a8cc-83663f8a0731")
+		)
+		(pin "3"
+			(uuid "1a31fc71-16e4-5964-83f6-53102c6867be")
+		)
+		(pin "4"
+			(uuid "9ca2a5fc-e5c7-5658-b963-c48ba3663b5d")
+		)
+		(pin "5"
+			(uuid "4cf03c99-cf87-5d4b-b65f-be6985872d71")
+		)
+		(pin "6"
+			(uuid "792293f6-5d59-54e2-8358-39ad9a4bd87a")
+		)
+		(pin "7"
+			(uuid "19f08ca8-9f6f-582b-b389-2e5f7279f1dc")
+		)
+		(pin "8"
+			(uuid "4789d7ec-6bae-516d-85b1-14212620a89c")
+		)
+		(pin "9"
+			(uuid "3381666e-74fc-5ca1-abc3-bf30e0b70186")
+		)
+		(pin "10"
+			(uuid "05279f9a-ae14-5ce6-a607-e111400e62d0")
+		)
+		(pin "11"
+			(uuid "c8dd1982-50ff-5b85-9839-20c3ad7445fb")
+		)
+		(pin "12"
+			(uuid "cde36572-7859-5173-a174-995449184b56")
+		)
+		(instances
+			(project "honda-bosch-d"
+				(path "/efcc6574-7257-5db5-a77f-94af9a6ea8a9"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HarnessD:Molex18")
+		(at 213.36 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b847dc3e-c4e3-549f-8cbb-84235cca9c71")
+		(property "Reference" "J3"
+			(at 213.36 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "501646-1800"
+			(at 213.36 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Logical pin order; see wire-entry cavity view. No PCB footprint."
+			(at 213.36 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdacb27e-3842-584f-b72c-fd2527d8aa93")
+		)
+		(pin "2"
+			(uuid "fbb607a3-b2e0-5bf7-94a1-d96ab4de4a4b")
+		)
+		(pin "3"
+			(uuid "abb8732b-3ee9-5d5a-ab4b-b1c535cbc964")
+		)
+		(pin "4"
+			(uuid "1f2d7edf-f7a6-5513-ac4a-b14b0a13cf8e")
+		)
+		(pin "5"
+			(uuid "8897475d-0b41-5b2a-9d84-d04af99b9c76")
+		)
+		(pin "6"
+			(uuid "7645cfdf-4620-547f-aaec-1bed97c9aff4")
+		)
+		(pin "7"
+			(uuid "a010a5f6-6810-51e6-90b8-cd29a0251988")
+		)
+		(pin "8"
+			(uuid "aa5bc934-1028-5b51-a914-94b5ae899947")
+		)
+		(pin "9"
+			(uuid "1979aeef-d8fb-53e8-a28f-ebb5d1064a4b")
+		)
+		(pin "10"
+			(uuid "0c8c7244-76f0-5735-bfd3-d551ff03f015")
+		)
+		(pin "11"
+			(uuid "5bcc15ad-ab94-543d-b7c2-d8abae5d5686")
+		)
+		(pin "12"
+			(uuid "0d3ba27a-8c60-5738-9277-aa4875ce6ebe")
+		)
+		(pin "13"
+			(uuid "4f595bad-0895-552b-abb8-196db1a8ac2c")
+		)
+		(pin "14"
+			(uuid "753eeb5b-58b4-55a1-a007-02f588dea2a1")
+		)
+		(pin "15"
+			(uuid "1c122839-f07e-512a-8d50-46afad89a572")
+		)
+		(pin "16"
+			(uuid "cafa1e22-eab6-51c6-9c26-1c0128cb15ae")
+		)
+		(pin "17"
+			(uuid "fec39d80-6a18-5a05-a425-8f58e300b11b")
+		)
+		(pin "18"
+			(uuid "f680c00c-825e-508a-84a7-f4c273d62105")
+		)
+		(instances
+			(project "honda-bosch-d"
+				(path "/efcc6574-7257-5db5-a77f-94af9a6ea8a9"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HarnessD:MX34M12")
+		(at 365.76 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d0a6699c-1858-5c3b-942f-c470e015941b")
+		(property "Reference" "J2"
+			(at 365.76 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX34M12SF1"
+			(at 365.76 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 365.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 365.76 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Logical pin order; see wire-entry cavity view. No PCB footprint."
+			(at 365.76 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97439241-8a0f-546e-bba5-5fdbe86d9da8")
+		)
+		(pin "2"
+			(uuid "cd3e6d02-f1ee-5cf8-913b-b6ca10894cd9")
+		)
+		(pin "3"
+			(uuid "e51505ab-c1cd-5465-8d00-4fb5aaa8d442")
+		)
+		(pin "4"
+			(uuid "f037f586-b3c7-5b4c-8d4f-c8951c4ab12e")
+		)
+		(pin "5"
+			(uuid "334aba57-3bac-54bf-a186-ab2c583a641f")
+		)
+		(pin "6"
+			(uuid "8703e99e-6719-589c-9adb-96db408cc550")
+		)
+		(pin "7"
+			(uuid "ff546a30-7253-5840-96b2-90bbd2923979")
+		)
+		(pin "8"
+			(uuid "0768430c-c178-5e1f-8741-e12f35081e34")
+		)
+		(pin "9"
+			(uuid "e0d517ad-5187-5932-8882-bc846cc73daf")
+		)
+		(pin "10"
+			(uuid "d951f979-762a-55ab-9068-e184c695f285")
+		)
+		(pin "11"
+			(uuid "331eebe3-2493-5efe-ad59-e569e0e20af2")
+		)
+		(pin "12"
+			(uuid "714cb435-2c72-54e0-8913-0596216fd8ba")
+		)
+		(instances
+			(project "honda-bosch-d"
+				(path "/efcc6574-7257-5db5-a77f-94af9a6ea8a9"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HarnessD:WireLinkOption")
+		(at 132.08 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "dabdb021-8164-56ab-a9c4-a4c272817943")
+		(property "Reference" "JP1"
+			(at 132.08 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3-5 / DNP"
+			(at 132.08 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Logical pin order; see wire-entry cavity view. No PCB footprint."
+			(at 132.08 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d03f5120-5b36-5e63-b3fe-d192c2de88b9")
+		)
+		(pin "2"
+			(uuid "5c68cbca-16f8-573a-979c-564e6193c5b4")
+		)
+		(instances
+			(project "honda-bosch-d"
+				(path "/efcc6574-7257-5db5-a77f-94af9a6ea8a9"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

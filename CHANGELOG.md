@@ -4,6 +4,12 @@ Notable changes to this repo. Newest first.
 
 ## Unreleased
 
+- Add a KiCad review proposal for the European CR-V e:HEV 12-pin camera
+  harness, provisionally named Honda Bosch D. Include the verified Bosch A
+  adapter remap, wire list, review BOM, issue draft and exported-netlist checks.
+  Vehicle fit, termination selection, electrical loading and EU CAN/control
+  compatibility remain unvalidated; no Honda PDF originals are included.
+
 - Add `bin/mw-export` to flatten marble-run into a single OpenSCAD file for
   MakerWorld, with a part selector and piece-scoped parameter overrides.
   Adapt the earlier exporter to the current `projects/marble-run/openscad`

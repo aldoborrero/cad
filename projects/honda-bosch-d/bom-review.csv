@@ -1,0 +1,11 @@
+item,quantity,part_or_spec,status,notes
+J1,1,Molex 501646-1200,PROPOSED_CONFIRMED_INTERFACE,12P iGrid housing mating to reused Bosch A adapter header
+J2,1,JAE MX34M12SF1,PROPOSED_CONFIRM_VEHICLE_FIT,12P female camera housing; check molded cavity orientation
+J3,1,Molex 501646-1800,PROPOSED_CONFIRMED_INTERFACE,18P iGrid housing mating to harness box v3
+ADAPTER,1,Existing comma Bosch A adapter PCB,REUSE_REVIEW_CURRENT,MX34M12NF1 to 501876-1240; mapping shown; not a new PCB
+BOX,1,Existing comma harness box v3,EXTERNAL_EXISTING,Not part of cable manufacture
+JAE_CONTACTS,8,M34S75C4F5 or appropriate terminal for selected wire,REVIEW_WIRE_AND_CRIMP,F5 for CHFUS 0.13 mm2; F1 only with specified larger wire; do not assume heater rating
+MOLEX_CONTACTS,22,501648-1000 or 501647-1000 as appropriate,REVIEW_WIRE_AND_CRIMP,8 in J1 and 14 in J3 including exactly one selected loop; wire and insulation ranges differ
+FIXED_WIRES,14,Wire specification and lengths to be selected,REVIEW_CURRENT_TEMPERATURE_AND_LENGTH,Donor Bosch A drawing references UL1007 26 AWG; not validation of this heater or supply circuit
+TERMINATION_LOOP,1,Crimped wire loop for JP1 OR JP2,UNSELECTED_DNP_IN_SCHEMATIC,Select only after isolated camera and vehicle topology checks; never fit both
+RETENTION_AND_WRAP,1,Appropriate retention and harness protection,REVIEW,Inspect recovered terminal locking features and select strain relief/protection
