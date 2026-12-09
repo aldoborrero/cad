@@ -8,11 +8,11 @@
         "systems": "systems"
       },
       "locked": {
-        "lastModified": 1776249299,
-        "narHash": "sha256-Dt9t1TGRmJFc0xVYhttNBD6QsAgHOHCArqGa0AyjrJY=",
+        "lastModified": 1791920352,
+        "narHash": "sha256-Zbd0CGR2Dh9USbYglGXQ09FJXxxKkD5w5vi99nlz1yE=",
         "owner": "numtide",
         "repo": "blueprint",
-        "rev": "56131e8628f173d24a27f6d27c0215eff57e40dd",
+        "rev": "2bf123541bd5024046f32299c9f8a6cc6bdd8a9f",
         "type": "github"
       },
       "original": {
@@ -24,11 +24,11 @@
     "bosl2": {
       "flake": false,
       "locked": {
-        "lastModified": 1784064269,
-        "narHash": "sha256-J0dkeHYlh2UFiAwubVvV8gx03RJ1BPBfqkn6Y4qUEVI=",
+        "lastModified": 1796389908,
+        "narHash": "sha256-AwtYd6w2HbHXHvf25Q0eDlubQxn3iw5Qu/i0tntee7M=",
         "owner": "BelfrySCAD",
         "repo": "BOSL2",
-        "rev": "afe82db884ee4409aa76ecfcfbbf54d446964af1",
+        "rev": "8158a70535ac09fd6d84235a168610f941e10217",
         "type": "github"
       },
       "original": {
@@ -40,11 +40,11 @@
     "curves": {
       "flake": false,
       "locked": {
-        "lastModified": 1785590593,
-        "narHash": "sha256-SMJd5UJfjM5/e28f8dFh51sWMUSzljfI6Kr2lhFsrHQ=",
+        "lastModified": 1796232456,
+        "narHash": "sha256-KC1bEl9Cyf2AjBu/uGICGzHX3a2b6rJTRPm5AA5miJg=",
         "owner": "tomate44",
         "repo": "CurvesWB",
-        "rev": "5ce4d932a16f738afa30a8f883519ef1a92c1433",
+        "rev": "304dec2999b252d04a03ce0976675f84b9636c9b",
         "type": "github"
       },
       "original": {
@@ -56,11 +56,11 @@
     "freecad-mcp": {
       "flake": false,
       "locked": {
-        "lastModified": 1785551116,
-        "narHash": "sha256-c6eyJPQzRV/ajIFhEmdXb+Y5LQiZj714yuJd5UDfnhw=",
+        "lastModified": 1795967615,
+        "narHash": "sha256-WdQmclRIo+WxQqwe8oonG09Q6fFpVkm7Xy8WBgGGXCc=",
         "owner": "neka-nat",
         "repo": "freecad-mcp",
-        "rev": "6de952ae923e68af236f40570ae06b1a37994592",
+        "rev": "72ec8af8c2dd44455532c2aed643e93ff9cb7512",
         "type": "github"
       },
       "original": {
@@ -105,11 +105,11 @@
     "kicad-stepup": {
       "flake": false,
       "locked": {
-        "lastModified": 1784824150,
-        "narHash": "sha256-BNTbdrCjoOzSu6AtPvfTp8e6Bl5N3ZXwbjlx3DefSpA=",
+        "lastModified": 1788536326,
+        "narHash": "sha256-VXhrY+lF5/9iToU1RYYzE90oPjiPbpVJ84B5WZtK4Xg=",
         "owner": "easyw",
         "repo": "kicadStepUpMod",
-        "rev": "e4ce894538c35ca820ef7d7b8f45ee62be88f0c2",
+        "rev": "3db98be23aae40413eab041f19de5ab2e168157e",
         "type": "github"
       },
       "original": {
@@ -137,11 +137,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1785090369,
-        "narHash": "sha256-m0pDuRJG7EDo9ri+4Ksu83VsI+PlxNC9lNBfydejce4=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "624af665418d3c65d544145b4d34ad696439570e",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {
@@ -204,11 +204,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1784369104,
-        "narHash": "sha256-47cxbcZODibHv3rELFQ9vZly0vUNkND/atn/U7HLeb0=",
+        "lastModified": 1796276933,
+        "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
         "owner": "numtide",
         "repo": "treefmt-nix",
-        "rev": "df3c0640565d04a0261253cdd89fce78ec50168a",
+        "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
         "type": "github"
       },
       "original": {
