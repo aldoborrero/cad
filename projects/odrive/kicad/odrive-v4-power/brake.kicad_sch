@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "de0b6ede-fe25-404b-b3a6-7de8721003d8")
+	(paper "A4")
+	(lib_symbols)
+	(text "REGENERATIVE BRAKE — NOT IMPLEMENTED\nNo brake circuit or load interface is present in this draft."
+		(at 30 30 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left top)
+		)
+		(uuid "fe8cddb3-0953-4e0b-873d-2215afb13168")
+	)
+)
